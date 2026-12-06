@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Why Is Data Erasure Important? | Saving Tech</title>
+    <meta name="description" content="Why deleting and formatting are not enough, and how certified data erasure protects your business data, compliance and hardware value when you retire IT equipment.">
+    <link rel="canonical" href="https://savingtech.co.uk/WhyDataErasureMatters.html">
+
+    <!-- Share previews (LinkedIn, Teams, WhatsApp, Facebook, X) -->
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Saving Tech">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:title" content="Why Is Data Erasure Important?">
+    <meta property="og:description" content="Why deleting and formatting are not enough, and how certified data erasure protects your business data, compliance and hardware value when you retire IT equipment.">
+    <meta property="og:url" content="https://savingtech.co.uk/WhyDataErasureMatters.html">
+    <meta property="og:image" content="https://savingtech.co.uk/Images/article-how-to-catalogue.jpeg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta name="theme-color" content="#2E8B57">
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Styles used only on this page -->
+    <style>
+        :root {
+            --cream-bg: #fff9ed;
+        }
+
+        body {
+            background-color: var(--cream-bg);
+        }
+
+        /* Lime Button Class */
+        .btn-lime {
+            background-color: var(--lime-accent);
+            color: var(--dark-grey);
+            padding: 0.85rem 1.75rem;
+            border-radius: 0.25rem;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 1.1rem;
+            display: inline-block;
+            border: none;
+            cursor: pointer;
+            text-transform: uppercase;
+            transition: background 0.2s;
+            margin: 1rem 0;
+        }
+
+        .btn-lime:hover {
+            background-color: #C3E239;
+        }
+
+        /* Article Hero Header */
+        .article-hero-container {
+            max-width: 68.75rem;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 2.5rem;
+            align-items: center;
+        }
+
+        .breadcrumbs {
+            font-size: 0.9rem;
+            color: #b2dfdb;
+            margin-bottom: 1.2rem;
+        }
+
+        .breadcrumbs a {
+            color: #b2dfdb;
+            text-decoration: none;
+        }
+
+        .article-hero h1 {
+            font-size: clamp(1.75rem, 1.81vw + 1.343rem, 2.5rem);
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+            color: #ffffff;
+        }
+
+        .article-hero p.subtitle {
+            font-size: 1.1rem;
+            color: #e0f2f1;
+            line-height: 1.5;
+            margin-bottom: 1.5rem;
+        }
+
+        .read-time {
+            font-size: 0.9rem;
+            color: #b2dfdb;
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        .hero-image-wrapper {
+            width: 100%;
+            height: 17.5rem;
+            border-radius: 0.75rem;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+        }
+
+        .hero-image-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Article Main Content Layout */
+        .article-container {
+            max-width: 53.75rem;
+            margin: 0 auto;
+            padding: 3rem 1.5rem;
+        }
+
+        .key-takeaways {
+            background-color: #f1f8e9;
+            border: 1px solid #c8e6c9;
+            border-radius: 0.375rem;
+            padding: 1rem 1.25rem;
+            margin-bottom: 2.5rem;
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: #2e7d32;
+            cursor: pointer;
+        }
+
+        .article-content h2 {
+            font-size: clamp(1.5rem, 0.72vw + 1.337rem, 1.8rem);
+            font-weight: 800;
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--dark-grey);
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 0.4rem;
+        }
+
+        .article-content h3 {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-top: 1.8rem;
+            margin-bottom: 0.75rem;
+            color: var(--dark-grey);
+        }
+
+        .article-content p {
+            margin-bottom: 1.2rem;
+            font-size: 1.05rem;
+            color: var(--text-grey);
+            line-height: 1.7;
+        }
+
+        .table-scroll {
+            overflow-x: auto;
+            margin-bottom: 1.5rem;
+        }
+
+        .flow {
+            font-weight: 600;
+            color: var(--dark-grey);
+        }
+
+        .article-content ol {
+            margin-left: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .article-content ol li {
+            margin-bottom: 0.5rem;
+            font-size: 1.05rem;
+            color: var(--text-grey);
+        }
+
+        .article-content ul {
+            margin-left: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .article-content li {
+            margin-bottom: 0.5rem;
+            font-size: 1.05rem;
+            color: var(--text-grey);
+        }
+
+        /* Policy Requirement Callout Box */
+        .policy-requirement {
+            background-color: #ffffff;
+            border-left: 0.25rem solid var(--primary-green);
+            padding: 1rem 1.25rem;
+            margin: 1.2rem 0 2rem 0;
+            font-style: italic;
+            color: #1f2937;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+            border-radius: 0 0.375rem 0.375rem 0;
+        }
+
+        .policy-requirement strong {
+            font-style: normal;
+            color: var(--primary-green-text);
+        }
+
+        .divider {
+            height: 1px;
+            background-color: #e5e7eb;
+            margin: 3rem 0;
+        }
+
+        /* FAQ Section */
+        .faq-section {
+            margin-top: 3.5rem;
+        }
+
+        .faq-section h2 {
+            font-size: clamp(1.5rem, 1.2vw + 1.229rem, 2rem);
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            border-bottom: none;
+        }
+
+        .faq-card {
+            background-color: #ffffff;
+            border-radius: 0.5rem;
+            padding: 1.5rem;
+            margin-bottom: 1.2rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            border: 1px solid #f3f4f6;
+        }
+
+        .faq-card h3 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            margin-top: 0;
+            margin-bottom: 0.75rem;
+            color: var(--dark-grey);
+        }
+
+        .faq-card p {
+            margin-bottom: 0;
+            font-size: 1rem;
+            color: #4b5563;
+        }
+
+        /* Newsletter Section */
+        .newsletter-box {
+            background-color: var(--dark-teal);
+            color: var(--white);
+            border-radius: 0.5rem;
+            padding: 2.5rem 2rem;
+            margin: 3.5rem 0;
+        }
+
+        .newsletter-box h3 {
+            font-size: 1.6rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+            color: #ffffff;
+        }
+
+        .newsletter-box p {
+            color: #b2dfdb;
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .newsletter-form {
+            display: grid;
+            grid-template-columns: 1fr 1fr auto;
+            gap: 1rem;
+        }
+
+        .newsletter-form input {
+            padding: 0.8rem 1rem;
+            border-radius: 0.25rem;
+            border: none;
+            font-size: 0.95rem;
+            width: 100%;
+        }
+
+        .btn-subscribe {
+            background-color: var(--lime-accent);
+            color: var(--dark-grey);
+            font-weight: 800;
+            padding: 0.8rem 1.5rem;
+            border-radius: 0.25rem;
+            border: none;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: background-color 0.2s;
+        }
+
+        .btn-subscribe:hover {
+            background-color: var(--lime-accent);
+        }
+
+        /* Footer */
+        @media (max-width: 768px) {
+            .article-hero-container {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-image-wrapper {
+                height: 13.75rem;
+            }
+
+            .newsletter-form {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .share-bar {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 4rem;
+            font-size: 0.95rem;
+            color: #4B5563;
+        }
+
+        .share-bar a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 2rem;
+            height: 2rem;
+            background-color: #0077B5;
+            color: var(--white);
+            border-radius: 0.25rem;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Formerly inline styles */
+        .share-bar a[data-share="teams"] {
+            background-color: #5B5FC7;
+        }
+
+        .share-bar a[data-share="whatsapp"] {
+            background-color: #25D366;
+        }
+
+        .share-bar a[data-share="copy"] {
+            background-color: #6B7280;
+        }
+
+        /* Phones */
+        @media (max-width: 600px) {
+            .btn-lime {
+                padding: 0.85rem 1rem;
+            }
+
+            .article-hero-container {
+                gap: 1.5rem;
+            }
+
+            .article-container {
+                padding: 2rem 1.5rem;
+            }
+
+            .newsletter-box {
+                padding: 2.5rem 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Site header (identical on every page) -->
+    <header class="site-header">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="Images/saving-tech-logo.png" alt="Saving Tech" width="200" height="40">
+            </a>
+            <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="site-nav" id="site-nav" aria-label="Main">
+                <div class="nav-item has-menu">
+                    <a href="FreeITDisposal.html" class="nav-link">Free IT Disposal</a>
+                    <div class="nav-menu">
+                        <a href="Computerrecycling.html">Computer recycling</a>
+                        <a href="Laptoprecycling.html">Laptop recycling</a>
+                        <a href="Mobiledevicerecycling.html">Mobile device recycling</a>
+                        <a href="Monitorscreenrecycling.html">Monitor &amp; screen recycling</a>
+                        <a href="ServerRecycling.html">Server recycling</a>
+                    </div>
+                </div>
+                <div class="nav-item has-menu">
+                    <a href="index.html#services" class="nav-link">Our Services</a>
+                    <div class="nav-menu">
+                        <a href="Assetswecollectrecycle.html">Assets we collect &amp; recycle</a>
+                        <a href="Documentscertificates.html">Documents &amp; certificates</a>
+                        <a href="FAQs.html">FAQs</a>
+                    </div>
+                </div>
+                <div class="nav-item has-menu">
+                    <a href="DataDestruction.html" class="nav-link">Data Destruction</a>
+                    <div class="nav-menu">
+                        <a href="DataDestructionMethods.html">Secure data erasure</a>
+                        <a href="DataSecurityArticles.html">Data security articles</a>
+                        <a href="Harddrivemediadestruction.html">Hard drive &amp; media destruction</a>
+                        <a href="SecureDataDestruction.html">Secure data destruction</a>
+                    </div>
+                </div>
+                <a href="Book.html#form-section" class="nav-cta">Book a Collection</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Article Hero Header Banner -->
+        <section class="article-hero">
+            <div class="article-hero-container">
+                <div>
+                    <div class="breadcrumbs">
+                        <a href="index.html">Home</a> &rsaquo; <a href="DataDestruction.html">Data Destruction</a> &rsaquo; <a href="DataSecurityArticles.html">Data Security Articles</a> &rsaquo; Why Is Data Erasure Important? Protecting Business Data When Disposing of IT Equipment
+                    </div>
+                    <h1>Why Is Data Erasure Important? Protecting Business Data When Disposing of IT Equipment</h1>
+                    <p class="subtitle">Why data erasure is essential when disposing of or retiring IT equipment.</p>
+                    <div class="read-time">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                        <span>Estimated reading time: 5 minutes</span>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <img src="Images/article-how-to-catalogue.webp" alt="Bright office desk with a laptop beside floor-to-ceiling windows" width="1200" height="800" srcset="Images/article-how-to-catalogue-400.webp 400w, Images/article-how-to-catalogue-800.webp 800w, Images/article-how-to-catalogue.webp 1200w" sizes="(max-width: 600px) 92vw, (max-width: 1080px) 92vw, (max-width: 1920px) 424px, 23vw" fetchpriority="high">
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Article Body -->
+        <div class="article-container">
+
+
+            <article class="article-content">
+                <p>When replacing business laptops, upgrading servers or decommissioning old storage drives, removing the hardware is only half the job. The most critical step is making sure the data on those devices can never be recovered.</p>
+                <p>For modern businesses, data erasure&mdash;the software-based method of permanently overwriting data across every part of a drive&mdash;is a basic requirement for risk management, regulatory compliance and security.</p>
+                <p>Here is why data erasure is essential when disposing of or retiring IT equipment.</p>
+                <div class="divider"></div>
+                <h2>1. Deletion and Formatting Are Not Data Destruction</h2>
+                <p>A common misconception is that emptying the recycle bin, repartitioning a drive or running a standard format removes data.</p>
+                <p>In reality:</p>
+                <ul>
+                    <li><strong>Standard deletion</strong> only removes the file pointers, leaving the underlying data intact on the drive until it is overwritten by new files.</li>
+                    <li><strong>Formatting</strong> rebuilds the file system but leaves existing data recoverable with simple, widely available recovery software.</li>
+                </ul>
+                <p>Professional data erasure overwrites every sector of a drive with set patterns (such as zeros, ones or random characters) and verifies the result, so the previous data cannot be recovered from any addressable location.</p>
+                <div class="divider"></div>
+                <h2>2. Preventing Data Breaches and Intellectual Property Theft</h2>
+                <p>Unwiped hardware leaving your premises is an unmonitored security risk. Retired hard drives, solid state drives (SSDs) and NVMe storage often contain:</p>
+                <ul>
+                    <li>Proprietary source code and intellectual property</li>
+                    <li>Financial statements, bank details and payroll information</li>
+                    <li>Business plans, client lists and company emails</li>
+                    <li>Passwords, access keys and configuration files</li>
+                </ul>
+                <p>If an unwiped drive falls into the wrong hands&mdash;whether through theft in transit or careless resale&mdash;the financial and reputational damage from the resulting breach can be severe.</p>
+                <div class="divider"></div>
+                <h2>3. Compliance with UK Data Protection Law</h2>
+                <p>Data protection law requires businesses to protect personal data throughout its whole lifecycle, including when hardware is retired.</p>
+                <p>Key requirements include:</p>
+                <ul>
+                    <li><strong>UK GDPR:</strong> personal data must be kept secure until it is destroyed, and the ICO can issue heavy fines for breaches caused by improper disposal.</li>
+                    <li><strong>Data Protection Act 2018:</strong> sets out how UK GDPR applies in the UK and the accountability you must be able to show.</li>
+                    <li><strong>PCI DSS (Payment Card Industry Data Security Standard):</strong> requires cardholder data on electronic media to be securely removed before disposal.</li>
+                </ul>
+                <p>Verified data erasure helps you meet these requirements and gives you documented evidence for audits.</p>
+                <div class="divider"></div>
+                <h2>4. Enabling Safe Reuse</h2>
+                <p>Unlike physical destruction (such as drilling), software-based data erasure removes the data without damaging the drive, so working equipment can be refurbished and reused instead of scrapped.</p>
+                <div class="divider"></div>
+                <h2>5. Supporting Sustainability and the Circular Economy</h2>
+                <p>Physically destroyed drives can only be recycled for raw materials. Data erasure supports a circular economy by extending the life of working hardware.</p>
+                <p>Benefits include:</p>
+                <ul>
+                    <li>Less electronic waste going for processing or to landfill.</li>
+                    <li>Less demand for the raw materials needed to manufacture new hardware.</li>
+                    <li>Helping businesses meet their Environmental, Social and Governance (ESG) goals by choosing reuse over destruction.</li>
+                </ul>
+                <div class="divider"></div>
+                <h2>Recognised Standards for Data Erasure</h2>
+                <p>To be thorough, professional data erasure should follow recognised standards. We work to these two:</p>
+                <div class="table-scroll">
+                    <table class="legal-table">
+                        <thead><tr><th scope="col">Standard</th><th scope="col">Description</th><th scope="col">Key Features</th></tr></thead>
+                        <tbody>
+                        <tr><td>NIST SP 800-88 Rev. 2</td><td>The widely used international standard for media sanitisation, published by the US National Institute of Standards and Technology.</td><td>Defines Clear (overwriting), Purge (firmware-level commands like ATA Secure Erase / NVMe Format) and Destroy methods.</td></tr>
+                        <tr><td>HMG Infosec Standard 5 (IS5)</td><td>The UK government standard for overwriting data on magnetic media.</td><td>Overwrites the drive and verifies the result, with baseline and enhanced levels.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>We wipe drives in line with NIST SP 800-88 Rev. 2 and HMG Infosec Standard 5. <a href="Harddrivemediadestruction.html" class="inline-link">Find out how our hard drive wiping and destruction works</a>.</p>
+                <div class="divider"></div>
+                <h2>The Importance of Records and Certificates</h2>
+                <p>Data erasure is only complete when it is documented. A professional erasure process should give you records you can keep on file.</p>
+                <p>A good erasure record shows:</p>
+                <ul>
+                    <li>The serial number, asset tag, make and model of each device and its drive.</li>
+                    <li>The erasure standard applied (for example, NIST SP 800-88 Rev. 2).</li>
+                    <li>Whether the erasure passed verification.</li>
+                    <li>The date the work was carried out.</li>
+                </ul>
+                <p>Every SavingTech job comes with a Certificate of Erasure or Certificate of Destruction and a Data Sanitisation Summary listing each device, its drive serial, the method used and the result. Individual certificates for each drive are available for &pound;5 + VAT per drive. <a href="Documentscertificates.html" class="inline-link">See examples of our certificates</a>.</p>
+                <p>These records are your proof that data was properly destroyed, protecting your business in the event of an audit or legal enquiry.</p>
+            </article>
+
+            <!-- Newsletter Subscription Box -->
+            <div class="newsletter-box">
+                <h3>Join our email list for occasional updates on secure IT recycling, data destruction best practices, &amp; e-waste sustainability.</h3>
+                <p>Occasional messages, unsubscribe at any time. See our <a href="PrivacyNotice.html" class="privacy-link" target="_blank" rel="noopener">Privacy Notice</a>.</p>
+                <form class="newsletter-form" action="https://formsubmit.co/contact@savingtech.co.uk" method="POST">
+                    <!-- Sent by FormSubmit (formsubmit.co) to Saving Tech by email; see js/main.js -->
+                    <input type="hidden" name="_subject" value="New email list sign-up (savingtech.co.uk)">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_next" value="https://savingtech.co.uk/ThankYou.html?form=newsletter">
+                    <input type="hidden" name="sent_from" value="savingtech.co.uk/WhyDataErasureMatters.html">
+                    <div class="form-honeypot" aria-hidden="true"><label>Leave this field empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+                    <div>
+                        <input type="text" placeholder="First name *" required name="first_name" autocomplete="given-name" aria-label="First name">
+                    </div>
+                    <div>
+                        <input type="email" placeholder="Email: *" required name="email" autocomplete="email" aria-label="Email address">
+                    </div>
+                    <button type="submit" class="btn-subscribe">SUBSCRIBE</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Ready to book: the ITAD process box (the same on every page, styled in css/styles.css) -->
+        <section class="book-cta" id="book">
+            <h2 class="book-cta-title">Ready to book?</h2>
+
+            <div class="cta-banner">
+                <h2>Our ITAD Process is simple!</h2>
+                <p class="sub-heading">We make sustainable IT disposal simple for all businesses &amp; institutions.</p>
+
+                <div class="cta-grid">
+                    <!-- Card 1 -->
+                    <div class="cta-card">
+                        <svg class="cta-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M2 12h20"/>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                        </svg>
+                        <h3>Book</h3>
+                        <p>Fill in the form and book a collection date. Free qualifying collections for 10+ devices.</p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="cta-card">
+                        <svg class="cta-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M1 3h15v13H1z"/>
+                            <path d="M16 8h4l3 3v5h-7V8z"/>
+                            <circle cx="5.5" cy="18.5" r="2.5"/>
+                            <circle cx="18.5" cy="18.5" r="2.5"/>
+                        </svg>
+                        <h3>Collect</h3>
+                        <p>We securely collect your IT equipment directly from your premises, ensuring every device is handled safely and transported.</p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="cta-card">
+                        <svg class="cta-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                        </svg>
+                        <h3>We handle the data</h3>
+                        <p>All <a href="SecureDataDestruction.html" class="inline-link">data is securely erased.</a> Devices that cannot be securely erased are <a href="DataDestructionMethods.html" class="inline-link">securely destroyed</a> and disposed of responsibly.</p>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="cta-card">
+                        <svg class="cta-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22 4 12 14.01 9 11.01"/>
+                        </svg>
+                        <h3>Certifications provided</h3>
+                        <p>We provide <a href="Documentscertificates.html" class="inline-link">all the certificates and records</a> for your compliance.</p>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="cta-card">
+                        <svg class="cta-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M7 19H3v-4"/>
+                            <path d="M21 12a9 9 0 0 0-15-6.7L3 9"/>
+                            <path d="M3 5v4h4"/>
+                            <path d="M17 5h4v4"/>
+                            <path d="M3 12a9 9 0 0 0 15 6.7l3-3.7"/>
+                            <path d="M21 19v-4h-4"/>
+                        </svg>
+                        <h3>Recycle & Reuse</h3>
+                        <p>Suitable equipment is refurbished, reused or responsibly recycled.</p>
+                    </div>
+                </div>
+
+                <p class="cta-footer-text">Book your collection today and let us take care of compliance, security, and sustainability with transparent, certified recycling:</p>
+
+                <div class="cta-actions">
+                    <a href="Book.html#form-section" class="btn-lime">BOOK A COLLECTION</a>
+                    <a href="tel:07904010708" class="btn-phone">07904010708</a>
+                </div>
+            </div>
+
+            <div class="share-bar">
+                <span>Share this:</span>
+                <a href="#" data-share="linkedin" title="Share on LinkedIn">in</a>
+                <a href="#" data-share="teams" title="Share on Teams">T</a>
+                <a href="#" data-share="whatsapp" title="Share on WhatsApp">WA</a>
+                <a href="#" data-share="copy" role="button" title="Copy Link">&#128279;</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Site footer (identical on every page) -->
+    <footer class="site-footer">
+        <nav class="footer-sitemap" aria-label="Site map">
+            <a href="index.html" class="sitemap-home"><svg class="sitemap-home-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3 10.5 12 3l9 7.5M5.5 8.5V21h5v-6h3v6h5V8.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Home</a>
+            <ul class="sitemap-branches">
+                <li class="sitemap-branch">
+                    <a href="FreeITDisposal.html" class="sitemap-node">Free IT Disposal</a>
+                    <ul class="sitemap-pages">
+                        <li><a href="Computerrecycling.html">Computer recycling</a></li>
+                        <li><a href="Laptoprecycling.html">Laptop recycling</a></li>
+                        <li><a href="Mobiledevicerecycling.html">Mobile device recycling</a></li>
+                        <li><a href="Monitorscreenrecycling.html">Monitor &amp; screen recycling</a></li>
+                        <li><a href="ServerRecycling.html">Server recycling</a></li>
+                    </ul>
+                </li>
+                <li class="sitemap-branch">
+                    <a href="index.html#services" class="sitemap-node">Our Services</a>
+                    <ul class="sitemap-pages">
+                        <li><a href="Assetswecollectrecycle.html">Assets we collect &amp; recycle</a></li>
+                        <li><a href="Documentscertificates.html">Documents &amp; certificates</a></li>
+                        <li><a href="FAQs.html">FAQs</a></li>
+                    </ul>
+                </li>
+                <li class="sitemap-branch">
+                    <a href="DataDestruction.html" class="sitemap-node">Data Destruction</a>
+                    <ul class="sitemap-pages">
+                        <li><a href="DataDestructionMethods.html">Secure data erasure</a></li>
+                        <li><a href="DataSecurityArticles.html">Data security articles</a></li>
+                        <li><a href="Harddrivemediadestruction.html">Hard drive &amp; media destruction</a></li>
+                        <li><a href="SecureDataDestruction.html">Secure data destruction</a></li>
+                    </ul>
+                </li>
+                <li class="sitemap-branch sitemap-branch-book">
+                    <a href="Book.html#form-section" class="sitemap-node">Book a Collection</a>
+                    <ul class="sitemap-pages">
+                        <li class="sitemap-call">Call us on <a href="tel:07904010708">07904010708</a><br>or Email <a href="mailto:contact@savingtech.co.uk">contact@savingtech.co.uk</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+        <nav class="footer-links" aria-label="Legal">
+            <a href="PrivacyNotice.html">Privacy Notice</a>
+            <a href="TermsAndConditions.html">Terms and Conditions</a>
+        </nav>
+        <p>&copy; <span id="year">2026</span> Saving Tech. All rights reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

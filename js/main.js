@@ -34,16 +34,16 @@
     }
 
     // Website forms: booking, enquiry and email list sign-up forms.
-    // Each form posts to FormSubmit (formsubmit.co), which emails the
+    // Each form posts to Web3Forms (web3forms.com), which emails the
     // submission to Saving Tech and then sends the visitor to ThankYou.html
-    // (the form's hidden _next field). The forms work without this script;
+    // (the form's hidden redirect field). The forms work without this script;
     // it shows "Sending..." on the button so a form isn't sent twice, and when
     // the site is tested on this computer (localhost) it brings the visitor
     // back to the local thank-you page instead of the live one.
-    var sendForms = document.querySelectorAll('form[action^="https://formsubmit.co/"]');
+    var sendForms = document.querySelectorAll('form[action^="https://api.web3forms.com/"]');
     var testingLocally = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
     sendForms.forEach(function (form) {
-        var next = form.querySelector('input[name="_next"]');
+        var next = form.querySelector('input[name="redirect"]');
         if (next && testingLocally) {
             next.value = location.origin + location.pathname.replace(/[^\/]*$/, '') + next.value.split('/').pop();
         }

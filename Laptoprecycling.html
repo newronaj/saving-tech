@@ -513,14 +513,13 @@
                     <h2>Arrange a laptop collection</h2>
                     <div class="form-subtitle">A quick form. We'll reply by email or phone.</div>
                     <p class="form-desc">Let us know roughly what you have. We can collect from you, or you can post smaller batches to us.</p>
-                                        <form id="laptopCollectionForm" action="https://formsubmit.co/contact@savingtech.co.uk" method="POST">
-                        <!-- Sent by FormSubmit (formsubmit.co) to Saving Tech by email; see js/main.js -->
-                        <input type="hidden" name="_subject" value="New laptop recycling enquiry (savingtech.co.uk)">
-                        <input type="hidden" name="_template" value="table">
-                        <input type="hidden" name="_captcha" value="false">
-                        <input type="hidden" name="_next" value="https://savingtech.co.uk/ThankYou.html">
+                                        <form id="laptopCollectionForm" action="https://api.web3forms.com/submit" method="POST">
+                        <!-- Sent by Web3Forms (web3forms.com) to Saving Tech by email; see js/main.js -->
+                        <input type="hidden" name="access_key" value="4b8b0edb-919c-42de-971a-48db93dd1a23">
+                        <input type="hidden" name="subject" value="New laptop recycling enquiry (savingtech.co.uk)">
+                        <input type="hidden" name="redirect" value="https://savingtech.co.uk/ThankYou.html">
                         <input type="hidden" name="sent_from" value="savingtech.co.uk/Laptoprecycling.html">
-                        <div class="form-honeypot" aria-hidden="true"><label>Leave this field empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+                        <div class="form-honeypot" aria-hidden="true"><label>Leave this box unticked <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></div>
                         <div class="form-group">
                             <label>Enquiry type *</label>
                             <div class="radio-group">

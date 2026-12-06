@@ -639,14 +639,13 @@
                 </div>
 
                 <!-- Form 1: IT Collection -->
-                <form class="booking-form form-content active" id="form-it-collection" action="https://formsubmit.co/contact@savingtech.co.uk" method="POST" enctype="multipart/form-data">
-                    <!-- Sent by FormSubmit (formsubmit.co) to Saving Tech by email; see js/main.js -->
-                    <input type="hidden" name="_subject" value="New IT collection request (savingtech.co.uk)">
-                    <input type="hidden" name="_template" value="table">
-                    <input type="hidden" name="_captcha" value="false">
-                    <input type="hidden" name="_next" value="https://savingtech.co.uk/ThankYou.html">
+                <form class="booking-form form-content active" id="form-it-collection" action="https://api.web3forms.com/submit" method="POST">
+                    <!-- Sent by Web3Forms (web3forms.com) to Saving Tech by email; see js/main.js -->
+                    <input type="hidden" name="access_key" value="4b8b0edb-919c-42de-971a-48db93dd1a23">
+                    <input type="hidden" name="subject" value="New IT collection request (savingtech.co.uk)">
+                    <input type="hidden" name="redirect" value="https://savingtech.co.uk/ThankYou.html">
                     <input type="hidden" name="sent_from" value="savingtech.co.uk/Book.html">
-                    <div class="form-honeypot" aria-hidden="true"><label>Leave this field empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+                    <div class="form-honeypot" aria-hidden="true"><label>Leave this box unticked <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></div>
                     <h3 class="form-section-title">IT collection</h3>
                     <p class="form-subtitle">A few details about you and your equipment.</p>
 
@@ -691,13 +690,7 @@
 
                     <div class="form-group">
                         <label class="group-title">IT Asset Checklist</label>
-                        <div class="file-upload-box">
-                            <input type="file" class="file-input file-input-hidden" name="asset_checklist" aria-label="IT asset checklist file">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
-                            <p>Drag & Drop a File, <span class="upload-link">Choose a File to Upload</span></p>
-                            <p class="file-name-display file-name-text" aria-live="polite"></p>
-                        </div>
-                        <p class="input-hint">Already filled in our <a href="downloads/asset-tracking.xlsx" download>IT recycling checklist</a>? Attach it here.</p>
+                        <p class="input-hint">Have a list of your equipment? Fill in our <a href="downloads/asset-tracking.xlsx" download>IT recycling checklist</a> and email it to <a href="mailto:contact@savingtech.co.uk">contact@savingtech.co.uk</a> after you book.</p>
                     </div>
 
                     <div class="form-group">
@@ -728,14 +721,13 @@
                 </form>
 
                 <!-- Form 2: On-site IT Recycling -->
-                <form class="booking-form form-content" id="form-onsite-recycling" action="https://formsubmit.co/contact@savingtech.co.uk" method="POST">
-                    <!-- Sent by FormSubmit (formsubmit.co) to Saving Tech by email; see js/main.js -->
-                    <input type="hidden" name="_subject" value="New on-site Saving Bin order (savingtech.co.uk)">
-                    <input type="hidden" name="_template" value="table">
-                    <input type="hidden" name="_captcha" value="false">
-                    <input type="hidden" name="_next" value="https://savingtech.co.uk/ThankYou.html?form=order">
+                <form class="booking-form form-content" id="form-onsite-recycling" action="https://api.web3forms.com/submit" method="POST">
+                    <!-- Sent by Web3Forms (web3forms.com) to Saving Tech by email; see js/main.js -->
+                    <input type="hidden" name="access_key" value="4b8b0edb-919c-42de-971a-48db93dd1a23">
+                    <input type="hidden" name="subject" value="New on-site Saving Bin order (savingtech.co.uk)">
+                    <input type="hidden" name="redirect" value="https://savingtech.co.uk/ThankYou.html?form=order">
                     <input type="hidden" name="sent_from" value="savingtech.co.uk/Book.html">
-                    <div class="form-honeypot" aria-hidden="true"><label>Leave this field empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+                    <div class="form-honeypot" aria-hidden="true"><label>Leave this box unticked <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></div>
                     <h3 class="form-section-title">On-site IT recycling</h3>
                     <p class="form-subtitle">Order a Saving Bin for your site.</p>
 
@@ -846,14 +838,13 @@
                 </form>
 
                 <!-- Form 3: Send IT by Post -->
-                <form class="booking-form form-content" id="form-send-post" action="https://formsubmit.co/contact@savingtech.co.uk" method="POST" enctype="multipart/form-data">
-                    <!-- Sent by FormSubmit (formsubmit.co) to Saving Tech by email; see js/main.js -->
-                    <input type="hidden" name="_subject" value="New send IT by post enquiry (savingtech.co.uk)">
-                    <input type="hidden" name="_template" value="table">
-                    <input type="hidden" name="_captcha" value="false">
-                    <input type="hidden" name="_next" value="https://savingtech.co.uk/ThankYou.html">
+                <form class="booking-form form-content" id="form-send-post" action="https://api.web3forms.com/submit" method="POST">
+                    <!-- Sent by Web3Forms (web3forms.com) to Saving Tech by email; see js/main.js -->
+                    <input type="hidden" name="access_key" value="4b8b0edb-919c-42de-971a-48db93dd1a23">
+                    <input type="hidden" name="subject" value="New send IT by post enquiry (savingtech.co.uk)">
+                    <input type="hidden" name="redirect" value="https://savingtech.co.uk/ThankYou.html">
                     <input type="hidden" name="sent_from" value="savingtech.co.uk/Book.html">
-                    <div class="form-honeypot" aria-hidden="true"><label>Leave this field empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+                    <div class="form-honeypot" aria-hidden="true"><label>Leave this box unticked <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></div>
                     <h3 class="form-section-title">Send IT by post</h3>
                     <p class="form-subtitle">Get prepaid labels for a small batch of equipment.</p>
 
@@ -909,13 +900,7 @@
 
                     <div class="form-group">
                         <label class="group-title">IT Asset Checklist</label>
-                        <div class="file-upload-box">
-                            <input type="file" class="file-input file-input-hidden" name="asset_checklist" aria-label="IT asset checklist file">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
-                            <p>Drag & Drop a File, <span class="upload-link">Choose a File to Upload</span></p>
-                            <p class="file-name-display file-name-text" aria-live="polite"></p>
-                        </div>
-                        <p class="input-hint">Already filled in our <a href="downloads/asset-tracking.xlsx" download>IT recycling checklist</a>? Attach it here.</p>
+                        <p class="input-hint">Have a list of your equipment? Fill in our <a href="downloads/asset-tracking.xlsx" download>IT recycling checklist</a> and email it to <a href="mailto:contact@savingtech.co.uk">contact@savingtech.co.uk</a> after you book.</p>
                     </div>
 
                     <div class="form-group">

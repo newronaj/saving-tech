@@ -41,6 +41,7 @@
             box-shadow: 0 10px 25px rgba(0,0,0,0.2);
             margin-left: max(2rem, calc((100vw - 75rem) / 2));
             border-radius: 0.25rem;
+            border-top: 0.3rem solid var(--primary-green);
         }
 
         .hero-content-box h1 {
@@ -67,8 +68,8 @@
 
         .hero-badges {
             display: flex;
-            flex-direction: column;
-            gap: 0.75rem;
+            flex-wrap: wrap;
+            gap: 0.75rem 1.75rem;
             padding-top: 1rem;
             border-top: 1px solid #E5E7EB;
         }
@@ -161,7 +162,7 @@
 
         .service-links-grid {
             display: grid;
-            grid-template-columns: 1fr;
+            grid-template-columns: 1fr 1fr;
             gap: 1rem;
         }
 
@@ -193,8 +194,9 @@
 
         /* Trust Section */
         .trust-section {
-            background-color: var(--dark-teal);
-            color: var(--white);
+            background-color: var(--white);
+            color: var(--dark-grey);
+            border-top: 1px solid #E5E7EB;
             padding: 4rem 2rem;
         }
 
@@ -211,13 +213,13 @@
         .trust-header h2 {
             font-size: clamp(1.5rem, 1.69vw + 1.12rem, 2.2rem);
             font-weight: 800;
-            color: var(--lime-accent);
+            color: var(--dark-grey);
             margin-bottom: 0.5rem;
         }
 
         .trust-header p {
             font-size: 1.1rem;
-            color: #e5e7eb;
+            color: #4B5563;
         }
 
         .trust-grid {
@@ -228,16 +230,17 @@
         }
 
         .trust-card {
-            background-color: #fff9ed;
+            background-color: #EEF6F1;
             color: var(--dark-grey);
             padding: 2rem;
             border-radius: 0.5rem;
+            border-left: 0.25rem solid var(--primary-green);
         }
 
         .trust-card svg {
             width: 2.25rem;
             height: 2.25rem;
-            stroke: var(--dark-grey);
+            stroke: var(--primary-green-text);
             margin-bottom: 1rem;
         }
 
@@ -254,11 +257,11 @@
 
         .trust-footer-text {
             font-size: 0.95rem;
-            color: #d1d5db;
+            color: #4B5563;
         }
 
         .trust-footer-text a {
-            color: #ffffff;
+            color: var(--primary-green-text);
             text-decoration: underline;
         }
 
@@ -460,6 +463,10 @@
                 gap: 1.5rem;
             }
 
+            .service-links-grid {
+                grid-template-columns: 1fr;
+            }
+
             .trust-section {
                 padding: 2.5rem 1rem;
             }
@@ -579,7 +586,7 @@
 
                 <div class="hero-actions">
                     <a href="Book.html#form-section" class="btn-primary">Book a Collection</a>
-                    <a href="#services" class="btn-secondary-outline">WHAT WE RECYCLE</a>
+                    <a href="#services" class="btn-secondary-outline">See what we recycle</a>
                 </div>
 
                 <div class="hero-badges">
@@ -599,13 +606,13 @@
         <section class="recycling-overview">
             <div class="overview-grid">
                 <div class="overview-left">
-                    <h2>Effortless &amp; Secure UK IT Recycling</h2>
-                    <p>Clear out office space and protect your business data with UK-wide IT asset recycling. We collect, sanitise, and recycle redundant tech—with full data security, certificates for every job, and reuse put first.</p>
+                    <h2>Simple, secure IT recycling</h2>
+                    <p>Free up office space and keep your data safe. We collect unwanted IT from anywhere in the UK, remove the data, and reuse or recycle the equipment.</p>
                     <ul class="overview-points">
-                        <li><strong>Guaranteed Data Sanitisation:</strong> Advanced data erasure and physical media destruction to ensure total data security.</li>
-                        <li><strong>Reuse First:</strong> Working equipment is refurbished and reused, and the rest is recycled in the UK.</li>
-                        <li><strong>Complete Audit Trail:</strong> Waste Transfer Notes and certified Certificates of Destruction provided as standard with every collection.</li>
-                        <li><strong>Free Nationwide Collection:</strong> Available when recycling 10 or more qualifying units (PCs, laptops, or servers).</li>
+                        <li><strong>Data removed properly:</strong> Drives are wiped with certified software, or drilled if they can't be wiped.</li>
+                        <li><strong>Reuse first:</strong> Working equipment is refurbished and reused, and the rest is recycled in the UK.</li>
+                        <li><strong>Paperwork included:</strong> A certificate and a device-by-device summary with every collection, plus a Waste Transfer Note where one applies.</li>
+                        <li><strong>Free collection:</strong> When you have 10 or more laptops, PCs or servers.</li>
                     </ul>
                     <div class="overview-buttons">
                         <a href="Book.html#form-section" class="btn-primary">Book a Collection</a>
@@ -658,27 +665,27 @@
         <section class="trust-section">
             <div class="trust-container">
                 <div class="trust-header">
-                    <h2>Why businesses trust us with their IT</h2>
-                    <p>Secure IT recycling with free qualifying collections, certified data destruction and full documentation provided for every asset.</p>
+                    <h2>What you get with every job</h2>
+                    <p>No hidden extras. Each collection includes the following as standard.</p>
                 </div>
                 <div class="trust-grid">
                     <div class="trust-card">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13" rx="2"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
-                        <h3>Free qualifying collections</h3>
-                        <p>For 10 or more laptops, PCs or servers.</p>
+                        <h3>Free collection for 10+ items</h3>
+                        <p>Any mix of laptops, PCs or servers.</p>
                     </div>
                     <div class="trust-card">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/><circle cx="12" cy="16" r="1"/></svg>
-                        <h3>Secure data destruction</h3>
-                        <p>Guaranteed <a href="DataDestructionMethods.html" class="inline-link">data erasure</a>, or <a href="Harddrivemediadestruction.html" class="inline-link">physical media destruction</a></p>
+                        <h3>Data wiped or destroyed</h3>
+                        <p>Certified <a href="DataDestructionMethods.html" class="inline-link">data erasure</a>, or <a href="Harddrivemediadestruction.html" class="inline-link">drilling</a> for drives that can't be wiped.</p>
                     </div>
                     <div class="trust-card">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                        <h3>Certificates provided</h3>
-                        <p><a href="Documentscertificates.html" class="inline-link">Waste Transfer Notes</a> and <a href="Documentscertificates.html" class="inline-link">Certificates of Destruction</a></p>
+                        <h3>Certificates for your records</h3>
+                        <p>A <a href="Documentscertificates.html" class="inline-link">Certificate of Erasure or Destruction</a> and a Data Sanitisation Summary.</p>
                     </div>
                 </div>
-                <p class="trust-footer-text">Certificates come with every job. <a href="Documentscertificates.html">See examples</a>.</p>
+                <p class="trust-footer-text">Want to see what you'll receive? <a href="Documentscertificates.html">Look at our example certificates</a>.</p>
             </div>
         </section>
 
@@ -688,42 +695,42 @@
 
                 <div class="service-card">
                     <h3>IT Asset Disposal (ITAD) Services</h3>
-                    <p>Audited end-to-end ITAD for regulated industries - chain of custody and certificates of destruction for every collection.</p>
+                    <p>End-to-end disposal with a chain of custody and certificates of destruction for every collection.</p>
                 </div>
 
                 <div class="service-card">
                     <h3>Remarketing & Value Recovery</h3>
-                    <p>Refurbish and remarket healthy IT through vetted B2B channels, recover commodity value from the rest, returned as a transparent rebate.</p>
+                    <p>Working equipment is refurbished and resold, and the value we recover is passed back to you.</p>
                 </div>
 
                 <div class="service-card">
                     <h3>Asset Tracking & Reporting</h3>
-                    <p>Per-asset chain of custody, serial-level scans and audit-ready certificates - the paperwork your auditors actually want.</p>
+                    <p>Each item is logged by serial number from collection to its final result, ready for your auditors.</p>
                 </div>
 
                 <div class="service-card">
                     <h3>Data Centre & Server Decommissioning</h3>
-                    <p>Plan your data centre decommissioning with confidence. Safe rack pull, drive destruction and disposal of business server hardware, with full chain of custody and certified reporting.</p>
+                    <p>Racks taken down, drives wiped or destroyed and server hardware removed, all documented.</p>
                 </div>
 
                 <div class="service-card">
                     <h3>Computer & Laptop Recycling</h3>
-                    <p>Secure and effective computer recycling, with destruction services that ensure total erasure. Secure laptop collection, data wiping and reuse where it's safe to do so. Customers throughout the UK can benefit from our secure and free laptop recycling services.</p>
+                    <p>Desktops and laptops wiped to recognised standards, with reuse wherever it's safe to do so. Free collection for 10 or more.</p>
                 </div>
 
                 <div class="service-card">
                     <h3>Mobile Phone & Tablet Recycling</h3>
-                    <p>Mobile phone recycling and tablet disposal for business across the UK. Secure, compliant and fully certified with data erasure and nationwide collection.</p>
+                    <p>Business mobiles and tablets erased, certified and collected from anywhere in the UK.</p>
                 </div>
 
                 <div class="service-card">
                     <h3>Product Destruction</h3>
-                    <p>WEEE-compliant destruction of faulty, recalled and pre-launch electronics - witnessed and certified.</p>
+                    <p>Faulty, recalled or unreleased electronics destroyed in line with the WEEE Regulations, with a certificate.</p>
                 </div>
 
                 <div class="service-card">
                     <h3>WEEE Recycling Bins</h3>
-                    <p>Our WEEE recycling service helps businesses dispose of electronic waste across the UK with compliant disposal and destruction. Reliable WEEE bin and e-waste collection services. Choose from 240L to 1100L bins for safe, eco-friendly disposal.</p>
+                    <p>On-site bins from 240L to 1100L for ongoing electrical waste, emptied when you need them.</p>
                 </div>
 
             </div>
@@ -736,7 +743,7 @@
 
                 <ul class="recycle-checklist">
                     <li>Free collections are available when recycling at least 10 combined laptops, desktop PCs, and servers.</li>
-                    <li>Complete data security is ensured through <a href="Documentscertificates.html">fully certificated</a> and WEEE & GDPR compliant destruction.</li>
+                    <li>Your data is removed in line with UK GDPR and the WEEE Regulations, and you get <a href="Documentscertificates.html">certificates</a> to prove it.</li>
                 </ul>
 
                 <div class="process-vertical-stack">
@@ -748,7 +755,7 @@
                         </div>
                         <div class="content-box">
                             <h3>Book a collection</h3>
-                            <p>We retrieve redundant IT directly from your premises at a convenient time. Services are fully tracked, secure, and certified, with no charges for batches of 10 or more qualifying devices.</p>
+                            <p>We collect unwanted IT from your premises at a time that suits you. It's free for 10 or more laptops, PCs or servers.</p>
                             <div class="process-links">
                                 <a href="Book.html#form-section" class="process-link">→ Arrange a business collection</a>
                                 <a href="Book.html#form-section" class="process-link">→ Arrange a home collection</a>
@@ -763,7 +770,7 @@
                         </div>
                         <div class="content-box">
                             <h3>Saving Bin</h3>
-                            <p>An on-site container designed for managing e-waste at your location. You cover the initial cost of the bin, and processing is free once it holds 10 or more qualifying items.</p>
+                            <p>A bin kept on site for e-waste as it builds up. You pay for the bin, and processing is free once it holds 10 or more qualifying items.</p>
                             <div class="process-links">
                                 <a href="Book.html#form-section" class="process-link">→ Purchase a Saving Bin</a>
                                 <a href="Book.html#form-section" class="process-link">→ Schedule bin clearance</a>
@@ -778,7 +785,7 @@
                         </div>
                         <div class="content-box">
                             <h3>Saving Post</h3>
-                            <p>Utilize Saving Post, our secure mail-in recycling service. We provide a shipping label, you box your equipment, hand it to our trusted courier, and we take care of the rest.</p>
+                            <p>For a few items. We send you a prepaid label, you pack the equipment, and a courier brings it to us.</p>
                             <div class="process-links">
                                 <a href="Book.html#form-section" class="process-link">→ Mail-in IT recycling</a>
                             </div>

@@ -510,11 +510,16 @@
                 "logo": "https://savingtech.co.uk/Images/saving-tech-logo-square.png",
                 "email": "contact@savingtech.co.uk",
                 "telephone": "+44 7904 010708",
-                "areaServed": "GB",
+                "areaServed": [{"@type": "City", "name": "Birmingham"}, {"@type": "AdministrativeArea", "name": "West Midlands"}, {"@type": "Country", "name": "United Kingdom"}],
+                "image": "https://savingtech.co.uk/Images/share-image.jpg",
+                "knowsAbout": ["IT recycling", "IT asset disposal", "Data destruction", "Data erasure", "WEEE recycling"],
                 "description": "Birmingham-based IT recycling and data destruction company collecting business IT from across the UK.",
                 "address": {
                     "@type": "PostalAddress",
+                    "streetAddress": "84 Ventnor Avenue",
                     "addressLocality": "Birmingham",
+                    "addressRegion": "West Midlands",
+                    "postalCode": "B19 2JG",
                     "addressCountry": "GB"
                 },
                 "openingHoursSpecification": {
@@ -550,7 +555,7 @@
     <!-- Site header (identical on every page) -->
     <header class="site-header">
         <div class="nav-container">
-            <a href="index.html" class="logo">
+            <a href="/" class="logo">
                 <img src="Images/saving-tech-logo.png" alt="SavingTech" width="200" height="40">
             </a>
             <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
@@ -565,14 +570,16 @@
                         <a href="Mobiledevicerecycling.html">Mobile device recycling</a>
                         <a href="Monitorscreenrecycling.html">Monitor &amp; screen recycling</a>
                         <a href="ServerRecycling.html">Server recycling</a>
+                        <a href="SavingBin.html">Saving Bin recycling bins</a>
                     </div>
                 </div>
                 <div class="nav-item has-menu">
-                    <a href="index.html#services" class="nav-link">Our Services</a>
+                    <a href="/#services" class="nav-link">Our Services</a>
                     <div class="nav-menu">
                         <a href="Assetswecollectrecycle.html">Assets we collect &amp; recycle</a>
                         <a href="Documentscertificates.html">Documents &amp; certificates</a>
                         <a href="FAQs.html">FAQs</a>
+                        <a href="ITRecyclingBirmingham.html">IT recycling in Birmingham</a>
                     </div>
                 </div>
                 <div class="nav-item has-menu">
@@ -618,8 +625,8 @@
         <section class="recycling-overview">
             <div class="overview-grid">
                 <div class="overview-left">
-                    <h2>Simple, secure IT recycling</h2>
-                    <p>Free up office space and keep your data safe. From our base in Birmingham, we collect unwanted IT from anywhere in the UK, remove the data, and reuse or recycle the equipment.</p>
+                    <h2>Simple, secure IT recycling for businesses</h2>
+                    <p>Free up office space and keep your data safe. From our base in <a href="ITRecyclingBirmingham.html">Birmingham</a>, we collect unwanted IT from anywhere in the UK, remove the data, and reuse or recycle the equipment.</p>
                     <ul class="overview-points">
                         <li><strong>Data removed properly:</strong> Drives are wiped with certified software, or drilled if they can't be wiped.</li>
                         <li><strong>Reuse first:</strong> Working equipment is refurbished and reused, and the rest is recycled in the UK.</li>
@@ -632,6 +639,7 @@
                     </div>
                 </div>
                 <div class="overview-right">
+                    <img class="overview-van" src="Images/savingtech-van-side.webp" alt="SavingTech collection van with the website and phone number on the side" width="1200" height="663" loading="lazy" decoding="async" srcset="Images/savingtech-van-side-400.webp 400w, Images/savingtech-van-side-800.webp 800w, Images/savingtech-van-side.webp 1200w" sizes="(max-width: 900px) 92vw, 560px">
                     <div class="service-links-grid">
                         <a href="Computerrecycling.html" class="service-link-card">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
@@ -702,7 +710,7 @@
         </section>
 
         <section id="services" class="services">
-            <h2>What We Do</h2>
+            <h2>Our IT recycling and data destruction services</h2>
             <div class="services-grid">
 
                 <div class="service-card">
@@ -741,7 +749,7 @@
                 </div>
 
                 <div class="service-card">
-                    <h3>WEEE Recycling Bins</h3>
+                    <h3><a href="SavingBin.html">WEEE Recycling Bins</a></h3>
                     <p>On-site bins from 240L to 1100L for ongoing electrical waste, emptied when you need them.</p>
                 </div>
 
@@ -751,7 +759,7 @@
         <!-- Simplifying e-waste recycling (Vertical Layout with Stacked Links & Larger Icons) -->
         <section class="easy-recycle-section">
             <div class="easy-recycle-container">
-                <h2>Simplifying e-waste recycling</h2>
+                <h2>Three ways to recycle your business IT</h2>
 
                 <ul class="recycle-checklist">
                     <li>Free collections are available when recycling at least 10 combined laptops, desktop PCs, and servers.</li>
@@ -781,7 +789,7 @@
                             <img src="Icons/bin.jpg" alt="Bin Icon" class="icon" width="263" height="256" loading="lazy" decoding="async">
                         </div>
                         <div class="content-box">
-                            <h3>Saving Bin</h3>
+                            <h3><a href="SavingBin.html">Saving Bin</a></h3>
                             <p>A bin kept on site for e-waste as it builds up. You pay for the bin, and processing is free once it holds 10 or more qualifying items.</p>
                             <div class="process-links">
                                 <a href="Book.html#form-section" class="process-link">→ Purchase a Saving Bin</a>
@@ -812,7 +820,7 @@
     <!-- Site footer (identical on every page) -->
     <footer class="site-footer">
         <nav class="footer-sitemap" aria-label="Site map">
-            <a href="index.html" class="sitemap-home" aria-current="page"><svg class="sitemap-home-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3 10.5 12 3l9 7.5M5.5 8.5V21h5v-6h3v6h5V8.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Home</a>
+            <a href="/" class="sitemap-home" aria-current="page"><svg class="sitemap-home-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3 10.5 12 3l9 7.5M5.5 8.5V21h5v-6h3v6h5V8.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Home</a>
             <ul class="sitemap-branches">
                 <li class="sitemap-branch">
                     <a href="FreeITDisposal.html" class="sitemap-node">Free IT Disposal</a>
@@ -822,15 +830,17 @@
                         <li><a href="Mobiledevicerecycling.html">Mobile device recycling</a></li>
                         <li><a href="Monitorscreenrecycling.html">Monitor &amp; screen recycling</a></li>
                         <li><a href="ServerRecycling.html">Server recycling</a></li>
+                        <li><a href="SavingBin.html">Saving Bin recycling bins</a></li>
                     </ul>
                 </li>
                 <li class="sitemap-branch">
-                    <a href="index.html#services" class="sitemap-node">Our Services</a>
+                    <a href="/#services" class="sitemap-node">Our Services</a>
                     <ul class="sitemap-pages">
                         <li><a href="AboutUs.html">About us</a></li>
                         <li><a href="Assetswecollectrecycle.html">Assets we collect &amp; recycle</a></li>
                         <li><a href="Documentscertificates.html">Documents &amp; certificates</a></li>
                         <li><a href="FAQs.html">FAQs</a></li>
+                        <li><a href="ITRecyclingBirmingham.html">IT recycling in Birmingham</a></li>
                     </ul>
                 </li>
                 <li class="sitemap-branch">
@@ -854,7 +864,7 @@
             <a href="PrivacyNotice.html">Privacy Notice</a>
             <a href="TermsAndConditions.html">Terms and Conditions</a>
         </nav>
-        <p>&copy; <span id="year">2026</span> SavingTech. All rights reserved.</p>
+        <p>&copy; <span id="year">2026</span> SavingTech, Birmingham. IT recycling and data destruction for businesses across the UK.</p>
     </footer>
 
     <script src="js/main.js"></script>

@@ -1283,3 +1283,60 @@ a.privacy-link:hover {
         height: 0.8125rem;
     }
 }
+
+/* Further reading links at the end of service pages */
+.related-reading {
+    background: #fff;
+    padding: 3rem 2rem;
+    border-top: 1px solid #e5e7eb;
+}
+
+.related-reading-inner {
+    max-width: 60rem;
+    margin: 0 auto;
+}
+
+.related-reading h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.related-reading ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 0.75rem;
+}
+
+.related-reading li a {
+    font-weight: 700;
+    color: var(--primary-green-text);
+}
+
+.related-reading li span {
+    display: block;
+    color: #4B5563;
+    font-size: 0.95rem;
+}
+
+/* Photos placed inside page content */
+.content-figure {
+    margin: 1.75rem 0;
+}
+
+.content-figure img {
+    display: block;
+    width: 100%;
+    max-width: 50rem;
+    height: auto;
+    border-radius: 0.5rem;
+}
+
+/* Van photo above the homepage service links */
+.overview-van {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 1.25rem;
+}

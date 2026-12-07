@@ -342,6 +342,9 @@
 
 
 
+
+
+
     <!-- page-schema -->
     <script type="application/ld+json">
 {
@@ -433,6 +436,34 @@
   ]
 }
     </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Phone and tablet recycling for businesses",
+  "serviceType": "Mobile phone and tablet recycling",
+  "description": "Free mobile phone, tablet and handheld device recycling across the UK, with secure data destruction and WEEE-compliant processing.",
+  "url": "https://savingtech.co.uk/Mobiledevicerecycling.html",
+  "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://savingtech.co.uk/#organization",
+    "name": "SavingTech",
+    "url": "https://savingtech.co.uk/",
+    "telephone": "+44 7904 010708",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "84 Ventnor Avenue",
+      "addressLocality": "Birmingham",
+      "postalCode": "B19 2JG",
+      "addressCountry": "GB"
+    }
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "United Kingdom"
+  }
+}
+    </script>
     <!-- /page-schema -->
 </head>
 <body>
@@ -441,7 +472,7 @@
     <!-- Site header (identical on every page) -->
     <header class="site-header">
         <div class="nav-container">
-            <a href="index.html" class="logo">
+            <a href="/" class="logo">
                 <img src="Images/saving-tech-logo.png" alt="SavingTech" width="200" height="40">
             </a>
             <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
@@ -456,14 +487,16 @@
                         <a href="Mobiledevicerecycling.html">Mobile device recycling</a>
                         <a href="Monitorscreenrecycling.html">Monitor &amp; screen recycling</a>
                         <a href="ServerRecycling.html">Server recycling</a>
+                        <a href="SavingBin.html">Saving Bin recycling bins</a>
                     </div>
                 </div>
                 <div class="nav-item has-menu">
-                    <a href="index.html#services" class="nav-link">Our Services</a>
+                    <a href="/#services" class="nav-link">Our Services</a>
                     <div class="nav-menu">
                         <a href="Assetswecollectrecycle.html">Assets we collect &amp; recycle</a>
                         <a href="Documentscertificates.html">Documents &amp; certificates</a>
                         <a href="FAQs.html">FAQs</a>
+                        <a href="ITRecyclingBirmingham.html">IT recycling in Birmingham</a>
                     </div>
                 </div>
                 <div class="nav-item has-menu">
@@ -485,7 +518,7 @@
         <section class="hero-section">
             <div class="hero-content-box">
                 <p class="breadcrumb">
-                    <a href="index.html" class="inline-link">Home</a> &rarr;
+                    <a href="/" class="inline-link">Home</a> &rarr;
                     <a href="FreeITDisposal.html" class="inline-link">Free IT Disposal</a> &rarr;
                     Mobile device recycling
                 </p>
@@ -672,12 +705,21 @@
                 </div>
             </div>
         </div>
+        <!-- Further reading -->
+        <section class="related-reading" aria-labelledby="related-reading-title">
+            <div class="related-reading-inner">
+                <h2 id="related-reading-title">Further reading</h2>
+                <ul>
+                    <li><a href="WhyDataErasureMatters.html">Why data erasure matters when you dispose of IT</a><span>Why deleting and formatting are not enough, and what certified erasure protects you from.</span></li>
+                </ul>
+            </div>
+        </section>
     </main>
 
     <!-- Site footer (identical on every page) -->
     <footer class="site-footer">
         <nav class="footer-sitemap" aria-label="Site map">
-            <a href="index.html" class="sitemap-home"><svg class="sitemap-home-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3 10.5 12 3l9 7.5M5.5 8.5V21h5v-6h3v6h5V8.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Home</a>
+            <a href="/" class="sitemap-home"><svg class="sitemap-home-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3 10.5 12 3l9 7.5M5.5 8.5V21h5v-6h3v6h5V8.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Home</a>
             <ul class="sitemap-branches">
                 <li class="sitemap-branch">
                     <a href="FreeITDisposal.html" class="sitemap-node">Free IT Disposal</a>
@@ -687,15 +729,17 @@
                         <li><a href="Mobiledevicerecycling.html" aria-current="page">Mobile device recycling</a></li>
                         <li><a href="Monitorscreenrecycling.html">Monitor &amp; screen recycling</a></li>
                         <li><a href="ServerRecycling.html">Server recycling</a></li>
+                        <li><a href="SavingBin.html">Saving Bin recycling bins</a></li>
                     </ul>
                 </li>
                 <li class="sitemap-branch">
-                    <a href="index.html#services" class="sitemap-node">Our Services</a>
+                    <a href="/#services" class="sitemap-node">Our Services</a>
                     <ul class="sitemap-pages">
                         <li><a href="AboutUs.html">About us</a></li>
                         <li><a href="Assetswecollectrecycle.html">Assets we collect &amp; recycle</a></li>
                         <li><a href="Documentscertificates.html">Documents &amp; certificates</a></li>
                         <li><a href="FAQs.html">FAQs</a></li>
+                        <li><a href="ITRecyclingBirmingham.html">IT recycling in Birmingham</a></li>
                     </ul>
                 </li>
                 <li class="sitemap-branch">
@@ -719,7 +763,7 @@
             <a href="PrivacyNotice.html">Privacy Notice</a>
             <a href="TermsAndConditions.html">Terms and Conditions</a>
         </nav>
-        <p>&copy; <span id="year">2026</span> SavingTech. All rights reserved.</p>
+        <p>&copy; <span id="year">2026</span> SavingTech, Birmingham. IT recycling and data destruction for businesses across the UK.</p>
     </footer>
 
     <script src="js/main.js"></script>

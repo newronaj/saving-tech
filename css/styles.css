@@ -1478,8 +1478,8 @@ body.lightbox-open {
 }
 
 .doc-card .doc-zoom {
-    width: fit-content;
-    max-width: 100%;
+    width: 100%;
     margin: 0 auto 1.5rem;
 }
-.doc-card .doc-zoom img { margin: 0 auto; }
+.doc-card .doc-zoom img { width: 100%; margin: 0; }
+.doc-card .doc-zoom.doc-zoom-tall { max-width: 28rem; }

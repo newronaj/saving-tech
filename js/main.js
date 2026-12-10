@@ -216,18 +216,29 @@
     dialog.className = 'doc-lightbox';
     dialog.setAttribute('aria-label', 'Enlarged document');
     dialog.innerHTML = '<button type="button" class="doc-lightbox-close" aria-label="Close">&times;</button>' +
-        '<figure><img alt=""><figcaption></figcaption></figure>';
+        '<figure><img alt=""><figcaption></figcaption><span class="doc-lightbox-tip">Click the document to zoom in</span></figure>';
     document.body.appendChild(dialog);
 
     var img = dialog.querySelector('img');
     var caption = dialog.querySelector('figcaption');
+    var tip = dialog.querySelector('.doc-lightbox-tip');
+
+    // Click the document to zoom in, click again to fit it back on screen
+    img.addEventListener('click', function () {
+        var zoomed = dialog.classList.toggle('is-zoomed');
+        tip.textContent = zoomed ? 'Click the document to zoom out' : 'Click the document to zoom in';
+        if (!zoomed) dialog.scrollTop = 0;
+    });
 
     buttons.forEach(function (button) {
         button.addEventListener('click', function () {
             img.src = button.getAttribute('data-zoom-src');
             img.alt = button.querySelector('img').alt;
             caption.textContent = button.getAttribute('data-zoom-caption');
+            dialog.classList.remove('is-zoomed');
+            tip.textContent = 'Click the document to zoom in';
             dialog.showModal();
+            dialog.scrollTop = 0;
             document.body.classList.add('lightbox-open');
         });
     });

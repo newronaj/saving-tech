@@ -206,3 +206,43 @@
         });
     }
 })();
+
+/* Click a document or certificate example to see it full size */
+(function () {
+    var buttons = document.querySelectorAll('.doc-zoom');
+    if (!buttons.length || typeof HTMLDialogElement === 'undefined') return;
+
+    var dialog = document.createElement('dialog');
+    dialog.className = 'doc-lightbox';
+    dialog.setAttribute('aria-label', 'Enlarged document');
+    dialog.innerHTML = '<button type="button" class="doc-lightbox-close" aria-label="Close">&times;</button>' +
+        '<figure><img alt=""><figcaption></figcaption></figure>';
+    document.body.appendChild(dialog);
+
+    var img = dialog.querySelector('img');
+    var caption = dialog.querySelector('figcaption');
+
+    buttons.forEach(function (button) {
+        button.addEventListener('click', function () {
+            img.src = button.getAttribute('data-zoom-src');
+            img.alt = button.querySelector('img').alt;
+            caption.textContent = button.getAttribute('data-zoom-caption');
+            dialog.showModal();
+            document.body.classList.add('lightbox-open');
+        });
+    });
+
+    dialog.querySelector('.doc-lightbox-close').addEventListener('click', function () {
+        dialog.close();
+    });
+
+    // Clicking the dark area around the document closes it
+    dialog.addEventListener('click', function (e) {
+        if (e.target === dialog || e.target.tagName === 'FIGURE') dialog.close();
+    });
+
+    dialog.addEventListener('close', function () {
+        document.body.classList.remove('lightbox-open');
+        img.removeAttribute('src');
+    });
+})();

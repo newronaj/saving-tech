@@ -20,7 +20,7 @@
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <meta name="theme-color" content="#2E8B57">
     <link rel="preload" as="image" href="Images/laptop-recycling-hero.webp" fetchpriority="high">
-    <link rel="stylesheet" href="css/styles.css?v=20261213f">
+    <link rel="stylesheet" href="css/styles.css?v=20261213h">
 
     <!-- Styles used only on this page -->
     <style>
@@ -440,6 +440,101 @@
                 padding: 1.75rem 1rem;
             }
         }
+    
+        /* --- Page improvements --- */
+        .info-side .info-lead { font-size: 1.1rem; color: var(--text-grey); }
+        .laptop-steps { list-style: none; margin: 1.75rem 0 1.25rem; padding: 0; display: grid; gap: 1rem; }
+        .laptop-steps li { display: flex; gap: 1rem; align-items: flex-start; padding: 1.1rem 1.25rem; border: 1px solid #E5E7EB; border-radius: 0.75rem; background: var(--white); box-shadow: 0 4px 12px rgba(17,24,39,0.04); }
+        .laptop-step-num { flex-shrink: 0; width: 2.25rem; height: 2.25rem; border-radius: 50%; background: var(--dark-teal); color: var(--lime-accent); font-weight: 800; display: flex; align-items: center; justify-content: center; }
+        .info-side .laptop-steps h3 { margin: 0 0 0.2rem; font-size: 1.1rem; }
+        .info-side .laptop-steps p { margin: 0; font-size: 0.98rem; color: var(--text-grey); }
+        .info-side .laptop-tagline { font-weight: 700; color: var(--primary-green-text); }
+        .post-callout { display: flex; gap: 1rem; padding: 1.5rem; border-radius: 0.75rem; background: #EAF6EF; border-left: 0.3rem solid var(--primary-green); }
+        .post-callout-icon { flex-shrink: 0; width: 2.75rem; height: 2.75rem; border-radius: 50%; background: var(--white); color: var(--primary-green-text); display: flex; align-items: center; justify-content: center; }
+        .post-callout-icon svg { width: 1.4rem; height: 1.4rem; }
+        .info-side .post-callout h3 { margin-top: 0; }
+        .info-side .post-callout p { margin-bottom: 0; font-size: 1rem; }
+
+        .laptop-accept { margin-bottom: 4rem; padding: 2.25rem; border-radius: 0.75rem; background: var(--dark-teal); color: var(--white); }
+        .laptop-accept h2 { color: var(--white); font-size: clamp(1.4rem, 1.2vw + 1rem, 1.9rem); font-weight: 800; margin-bottom: 0.4rem; }
+        .laptop-accept > p { color: #E5F0EF; margin-bottom: 1.25rem; }
+        .accept-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.6rem; }
+        .accept-chips li { padding: 0.5rem 1rem 0.5rem 2.1rem; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(212,243,74,0.35); font-weight: 600; font-size: 0.95rem; position: relative; }
+        .accept-chips li::before { content: ""; position: absolute; left: 0.75rem; top: 50%; width: 0.95rem; height: 0.95rem; transform: translateY(-50%); border-radius: 50%; background: var(--lime-accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23084C53' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E") center / 0.6rem no-repeat; }
+
+        .risk-intro { color: var(--text-grey); }
+        .risk-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 1.5rem; }
+        .risk-card { padding: 1.75rem; border: 1px solid #E5E7EB; border-top: 0.3rem solid var(--primary-green); border-radius: 0.75rem; background: var(--white); box-shadow: 0 6px 18px rgba(17,24,39,0.05); transition: transform 0.25s ease, box-shadow 0.25s ease; }
+        .risk-card:hover { transform: translateY(-0.25rem); box-shadow: 0 14px 28px rgba(17,24,39,0.1); }
+        .risk-card h3.content-subheading { margin-top: 0.75rem; font-size: 1.2rem; }
+        .section-header-block .risk-card p { font-size: 1rem; margin-bottom: 0; color: var(--text-grey); }
+        .risk-icon { width: 3rem; height: 3rem; border-radius: 50%; background: #EAF6EF; color: var(--primary-green-text); display: flex; align-items: center; justify-content: center; }
+        .risk-icon svg { width: 1.5rem; height: 1.5rem; }
+        .risk-icon-warn { background: #FEF3C7; color: #B45309; }
+
+        details.faq-item { padding: 0; }
+        details.faq-item summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.4rem 1.75rem; }
+        details.faq-item summary::-webkit-details-marker { display: none; }
+        details.faq-item summary h3 { margin: 0; }
+        details.faq-item summary::after { content: "+"; flex-shrink: 0; width: 2rem; height: 2rem; border-radius: 50%; background: var(--white); color: var(--primary-green-text); font-size: 1.4rem; font-weight: 700; line-height: 2rem; text-align: center; transition: transform 0.2s ease; }
+        details.faq-item[open] summary::after { transform: rotate(45deg); }
+        details.faq-item > p { padding: 0 1.75rem 1.5rem; }
+        details.faq-item summary:focus-visible { outline: 3px solid var(--primary-green); outline-offset: 2px; border-radius: 0.5rem; }
+
+        @media (max-width: 900px) {
+            .risk-grid { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 600px) {
+            .laptop-accept { padding: 1.5rem 1.25rem; }
+            .post-callout { flex-direction: column; }
+            details.faq-item summary { padding: 1.2rem 1rem; }
+            details.faq-item > p { padding: 0 1rem 1.25rem; }
+        }
+    
+        /* Right column: extra cards, and it follows you down past the form */
+        @media (min-width: 993px) {
+            .info-side { position: sticky; top: 7.5rem; align-self: start; }
+        }
+        .side-card { margin-top: 1.5rem; padding: 1.5rem; border: 1px solid #E5E7EB; border-radius: 0.75rem; background: var(--white); box-shadow: 0 4px 12px rgba(17,24,39,0.04); }
+        .info-side .side-card h3 { display: flex; align-items: center; gap: 0.6rem; margin: 0 0 0.75rem; font-size: 1.15rem; }
+        .side-card h3 svg { width: 1.35rem; height: 1.35rem; color: var(--primary-green-text); flex-shrink: 0; }
+        .side-list { list-style: none; margin: 0 0 1rem; padding: 0; }
+        .side-list li { position: relative; padding-left: 1.6rem; margin-bottom: 0.5rem; color: var(--text-grey); }
+        .side-list li::before { content: ""; position: absolute; left: 0; top: 0.45rem; width: 0.6rem; height: 0.6rem; border-radius: 50%; background: var(--primary-green); }
+        .side-link { color: var(--primary-green-text); font-weight: 700; text-decoration: none; }
+        .side-link:hover { text-decoration: underline; }
+        .side-card-dark { background: var(--dark-teal); border-color: var(--dark-teal); color: var(--white); }
+        .info-side .side-card-dark h3 { color: var(--white); }
+        .info-side .side-card-dark p { color: #E5F0EF; margin-bottom: 1rem; font-size: 1rem; }
+        .side-contact { display: flex; align-items: center; gap: 0.6rem; margin-top: 0.5rem; color: var(--white); font-weight: 700; text-decoration: none; word-break: break-word; }
+        .side-contact svg { width: 1.2rem; height: 1.2rem; color: var(--lime-accent); flex-shrink: 0; }
+        .side-contact:hover { color: var(--lime-accent); }
+    
+        /* Lighter look: fewer dark blocks on the page */
+        .laptop-accept { background: #EAF6EF; color: var(--dark-grey); border: 1px solid #CFE8DA; }
+        .laptop-accept h2 { color: var(--dark-grey); }
+        .laptop-accept > p { color: var(--text-grey); }
+        .accept-chips li { background: var(--white); border-color: #CFE8DA; color: var(--dark-grey); }
+        .accept-chips li::before { background-color: var(--primary-green); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FFFFFF' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E"); }
+        .side-card-dark { background: var(--white); border-color: #E5E7EB; border-left: 0.3rem solid var(--primary-green); color: var(--dark-grey); }
+        .info-side .side-card-dark h3 { color: var(--dark-grey); }
+        .info-side .side-card-dark p { color: var(--text-grey); }
+        .side-contact { color: var(--dark-grey); }
+        .side-contact svg { color: var(--primary-green-text); }
+        .side-contact:hover { color: var(--primary-green-text); }
+    
+        /* Booking form: light card instead of dark blue */
+        .form-card { background: var(--white); color: var(--dark-grey); border: 1px solid #E5E7EB; border-top: 0.35rem solid var(--primary-green); box-shadow: 0 10px 25px rgba(17,24,39,0.08); }
+        .form-card h2 { color: var(--dark-grey); }
+        .form-card .form-subtitle { color: var(--primary-green-text); }
+        .form-card .form-desc { color: var(--text-grey); }
+        .form-card .form-group label { color: var(--dark-grey); }
+        .form-card .form-hint { color: #6B7280; }
+        .form-card .form-control { border-color: #D1D5DB; background-color: #F9FAFB; }
+        .form-card .form-control:focus { border-color: var(--primary-green); background-color: var(--white); outline: 2px solid rgba(46,139,87,0.25); }
+        .form-card .checkbox-group label { color: var(--text-grey); }
+        .form-card .checkbox-group label a { color: var(--primary-green-text); }
+        .form-card label, .form-card legend, .form-card p, .form-card span { color: inherit; }
     </style>
 
 
@@ -601,7 +696,6 @@
                         <a href="Mobiledevicerecycling.html">Mobile device recycling</a>
                         <a href="Monitorscreenrecycling.html">Monitor &amp; screen recycling</a>
                         <a href="ServerRecycling.html">Server recycling</a>
-                        <a href="SavingBin.html">Saving Bin recycling bins</a>
                     </div>
                 </div>
                 <div class="nav-item has-menu">
@@ -629,19 +723,24 @@
 
     <main id="main-content">
         <!-- Hero Section with Consistent Theme & Sizing -->
-        <section class="hero-section">
-            <div class="hero-content-box">
-                <p class="breadcrumb">
-                    <a href="/" class="inline-link">Home</a> &rarr;
-                    <a href="FreeITDisposal.html" class="inline-link">Free IT Disposal</a> &rarr;
-                    Laptop recycling
+        <section class="hero-v2 hero-v2-page" style="--hero-image: url('/Images/laptop-recycling-hero.webp')">
+            <div class="hero-v2-inner">
+                <p class="breadcrumb hero-v2-crumbs">
+                <a href="/" class="inline-link">Home</a> &rarr;
+                <a href="FreeITDisposal.html" class="inline-link">Free IT Disposal</a> &rarr;
+                Laptop recycling
                 </p>
                 <h1>Laptop recycling for businesses</h1>
-                <p>Replacing your team's laptops? We'll take the old ones away, remove every trace of data and send you the certificates. If you have 10 or more laptops, PCs or servers, collection is free.</p>
+                <p class="hero-v2-text">Replacing your team's laptops? We'll take the old ones away, remove every trace of data and send you the certificates.</p>
 
-                <a href="#book" class="btn-lime">BOOK A FREE LAPTOP COLLECTION</a>
+                <div class="hero-v2-actions"><a href="#book" class="hero-v2-btn hero-v2-btn-solid">Book a free laptop collection <span aria-hidden="true">&rarr;</span></a><a href="tel:07904010708" class="hero-v2-btn hero-v2-btn-outline">Call 07904010708</a></div>
 
-                <p class="hero-note">Collection is free for 10 or more laptops, PCs or servers, mixed however you like. Most other business IT can be <a href="FreeITDisposal.html" class="inline-link">recycled free of charge</a> too.</p>
+                <p class="hero-note hero-v2-note">Collection is free for 10 or more laptops, PCs or servers, mixed however you like. Most other business IT can be <a href="FreeITDisposal.html" class="inline-link">recycled free of charge</a> too.</p>
+                <ul class="hero-v2-badges">
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><span>Wiped to NIST SP 800-88 Rev. 1</span></li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg><span>Certificates always provided</span></li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 4h13v11H1z"/><path d="M14 8h4l4 4v3h-8z"/><circle cx="5.5" cy="17.5" r="2"/><circle cx="17.5" cy="17.5" r="2"/></svg><span>Nationwide collection</span></li>
+                </ul>
             </div>
         </section>
 
@@ -729,33 +828,78 @@
                 <!-- Right Column: Info Content -->
                 <div class="info-side">
                     <h2>Laptops piling up in a cupboard?</h2>
-                    <h3>We'll clear them out and deal with the data.</h3>
+                    <p class="info-lead">We'll clear them out and deal with the data. Five laptops or five hundred, the process is the same: one booking, one collection and one set of paperwork.</p>
 
-                    <p>Five laptops or five hundred, the process is the same: one booking, one collection and one set of paperwork.</p>
+                    <ol class="laptop-steps">
+                        <li><span class="laptop-step-num">1</span><div><h3>We collect</h3><p>From your office, anywhere in the UK, at a time that suits you.</p></div></li>
+                        <li><span class="laptop-step-num">2</span><div><h3>We remove the data</h3><p>Each laptop is wiped, or has its drive destroyed if it can't be wiped.</p></div></li>
+                        <li><span class="laptop-step-num">3</span><div><h3>We find it a next step</h3><p>Machines that still work are prepared for a new owner. The rest are recycled.</p></div></li>
+                    </ol>
 
-                    <p>Once they're with us, each laptop is wiped or has its drive destroyed. Then we decide what happens next: machines that still work are prepared for a new owner, and the rest are recycled.</p>
+                    <p class="laptop-tagline">No data left behind, and no laptops left in storage.</p>
 
-                    <h3>No data left behind, and no laptops left in storage.</h3>
-                    <h3>Just a few laptops? Post them</h3>
-                    <p>
-                        Returning laptops from staff who work from home, or only have a couple to get rid of? Use
-                        <a href="Book.html#form-section" class="inline-link">Saving Post</a>, our free postal option. We email you a prepaid label,
-                        you pack the laptops, and a courier brings them to us. We wipe them to NIST SP 800-88 Rev. 1 and send you a certificate.
-                    </p>
+                    <div class="post-callout">
+                        <div class="post-callout-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></div>
+                        <div>
+                            <h3>Just a few laptops? Post them</h3>
+                            <p>Returning laptops from staff who work from home, or only have a couple to get rid of? Use <a href="Book.html#form-section" class="inline-link">Saving Post</a>, our free postal option. We email you a prepaid label, you pack the laptops, and a courier brings them to us. We wipe them to NIST SP 800-88 Rev. 1 and send you a certificate.</p>
+                        </div>
+                    </div>
 
+                    <div class="side-card">
+                        <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg>What you get back</h3>
+                        <ul class="side-list">
+                            <li>A Certificate of Erasure or Destruction</li>
+                            <li>A Data Sanitisation Summary listing each laptop</li>
+                            <li>Per-drive certificates if you need them, £5 + VAT per drive</li>
+                        </ul>
+                        <a href="Documentscertificates.html" class="side-link">See example certificates <span aria-hidden="true">&rarr;</span></a>
+                    </div>
+
+                    <div class="side-card side-card-dark">
+                        <h3>Prefer to talk?</h3>
+                        <p>Tell us what you have and we'll tell you what happens next.</p>
+                        <a href="tel:07904010708" class="side-contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>07904010708</a>
+                        <a href="mailto:contact@savingtech.co.uk" class="side-contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>contact@savingtech.co.uk</a>
+                    </div>
                 </div>
             </section>
 
             <!-- Data Risk & Process Section -->
+            <section class="laptop-accept" aria-labelledby="accept-title">
+                <h2 id="accept-title">Laptops we take</h2>
+                <p>Every brand and model, working or not.</p>
+                <ul class="accept-chips">
+                    <li>Windows laptops</li>
+                    <li>MacBooks</li>
+                    <li>Chromebooks</li>
+                    <li>Convertibles &amp; 2-in-1s</li>
+                    <li>Rugged laptops</li>
+                    <li>Damaged or dead laptops</li>
+                    <li>Chargers &amp; docks</li>
+                </ul>
+            </section>
+
             <section class="section-header-block">
                 <h2>An old laptop is a data risk</h2>
-                <p>A retired laptop can still hold emails, saved passwords, customer details and staff files, even after a reset. If it's lost or sold on without being wiped, that data can be recovered. That's why getting rid of laptops is a security job as much as a recycling one.</p>
-
-                <h3 class="content-subheading">How we remove the data</h3>
-                <p>Working drives are overwritten with certified erasure software and checked. Drives that are faulty or can't be wiped are drilled. You receive a certificate and a summary listing each laptop, and individual per-drive certificates are available for £5 + VAT per drive.</p>
-
-                <h3 class="content-subheading">A second life where possible</h3>
-                <p>Plenty of business laptops have years of use left in them. After wiping, we check each one and refurbish it if we can, or salvage useful parts. Only what's left is sent for materials recycling.</p>
+                <p class="risk-intro">That's why getting rid of laptops is a security job as much as a recycling one.</p>
+                <div class="risk-grid">
+                    <div class="risk-card">
+                        <div class="risk-icon risk-icon-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></div>
+                        <h3 class="content-subheading">What's still on it</h3>
+                        <p>A retired laptop can still hold emails, saved passwords, customer details and staff files, even after a reset. If it's lost or sold on without being wiped, that data can be recovered.</p>
+                    </div>
+                    <div class="risk-card">
+                        <div class="risk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/><path d="m9 10 2 2 4-4"/></svg></div>
+                        <h3 class="content-subheading">How we remove the data</h3>
+                        <p>Working drives are overwritten with certified erasure software and checked. Drives that are faulty or can't be wiped are drilled. You receive a certificate and a summary listing each laptop, and individual per-drive certificates are available for £5 + VAT per drive.</p>
+                    </div>
+                    <div class="risk-card">
+                        <div class="risk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M21 3v5h-5"/><path d="M3 21v-5h5"/></svg></div>
+                        <h3 class="content-subheading">A second life where possible</h3>
+                        <p>Plenty of business laptops have years of use left in them. After wiping, we check each one and refurbish it if we can, or salvage useful parts. Only what's left is sent for materials recycling.</p>
+                    </div>
+                </div>
             </section>
         </div>
 
@@ -764,7 +908,7 @@
             <h2 class="book-cta-title">Ready to book?</h2>
 
             <div class="cta-banner">
-                <h2>Our ITAD Process is simple!</h2>
+                <h2>Our IT disposal process, step by step</h2>
                 <p class="sub-heading">Getting rid of old business IT, done properly and without the hassle.</p>
 
                 <div class="cta-grid">
@@ -776,7 +920,7 @@
                             <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
                         </svg>
                         <h3>Book</h3>
-                        <p>Fill in the form and book a collection date. Free qualifying collections for 10+ devices.</p>
+                        <p>Fill in the form and choose a collection date. Free for 10 or more laptops, PCs or servers.</p>
                     </div>
 
                     <!-- Card 2 -->
@@ -788,7 +932,7 @@
                             <circle cx="18.5" cy="18.5" r="2.5"/>
                         </svg>
                         <h3>Collect</h3>
-                        <p>We securely collect your IT equipment directly from your premises, ensuring every device is handled safely and transported.</p>
+                        <p>We collect your IT equipment from your premises and transport every device securely.</p>
                     </div>
 
                     <!-- Card 3 -->
@@ -807,7 +951,7 @@
                             <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
                             <polyline points="22 4 12 14.01 9 11.01"/>
                         </svg>
-                        <h3>Certifications provided</h3>
+                        <h3>Certificates provided</h3>
                         <p>We provide <a href="Documentscertificates.html" class="inline-link">all the certificates and records</a> for your compliance.</p>
                     </div>
 
@@ -821,7 +965,7 @@
                             <path d="M3 12a9 9 0 0 0 15 6.7l3-3.7"/>
                             <path d="M21 19v-4h-4"/>
                         </svg>
-                        <h3>Recycle & Reuse</h3>
+                        <h3>Reuse &amp; recycle</h3>
                         <p>Suitable equipment is refurbished, reused or responsibly recycled.</p>
                     </div>
                 </div>
@@ -829,7 +973,7 @@
                 <p class="cta-footer-text">Tell us what you have and we'll handle the collection, the data and the paperwork:</p>
 
                 <div class="cta-actions">
-                    <a href="#book" class="btn-lime">BOOK A COLLECTION</a>
+                    <a href="#book" class="btn-lime">Book a collection <span aria-hidden="true">&rarr;</span></a>
                     <a href="tel:07904010708" class="btn-phone">07904010708</a>
                 </div>
             </div>
@@ -841,40 +985,40 @@
                 <h2 class="faq-title">Frequently asked questions</h2>
 
                 <div class="faq-list">
-                    <div class="faq-item">
-                        <h3>Is laptop recycling free?</h3>
+                    <details class="faq-item" open>
+                        <summary><h3>Is laptop recycling free?</h3></summary>
                         <p>Collection is free once you have 10 or more laptops, PCs or servers between them. For fewer items, we'll tell you the price before you book, or you can use our free postal option.</p>
-                    </div>
+                    </details>
 
-                    <div class="faq-item">
-                        <h3>Do the laptops need to work?</h3>
+                    <details class="faq-item">
+                        <summary><h3>Do the laptops need to work?</h3></summary>
                         <p>No. We take laptops in any condition, including ones that won't turn on or are badly damaged.</p>
-                    </div>
+                    </details>
 
-                    <div class="faq-item">
-                        <h3>What happens to the data?</h3>
+                    <details class="faq-item">
+                        <summary><h3>What happens to the data?</h3></summary>
                         <p>We wipe each drive with certified software. If a drive can't be wiped, we drill it. Either way, you get a certificate to prove it.</p>
-                    </div>
+                    </details>
 
-                    <div class="faq-item">
-                        <h3>Do you take MacBooks and Chromebooks?</h3>
+                    <details class="faq-item">
+                        <summary><h3>Do you take MacBooks and Chromebooks?</h3></summary>
                         <p>Yes, along with Windows laptops of every brand, convertibles and rugged models.</p>
-                    </div>
+                    </details>
 
-                    <div class="faq-item">
-                        <h3>Where do the laptops end up?</h3>
+                    <details class="faq-item">
+                        <summary><h3>Where do the laptops end up?</h3></summary>
                         <p>Once wiped, working laptops are refurbished for reuse. Those that can't be saved are recycled for their materials here in the UK.</p>
-                    </div>
+                    </details>
 
-                    <div class="faq-item">
-                        <h3>What paperwork do I get?</h3>
+                    <details class="faq-item">
+                        <summary><h3>What paperwork do I get?</h3></summary>
                         <p>A Certificate of Erasure or Destruction and a Data Sanitisation Summary.</p>
-                    </div>
+                    </details>
 
-                    <div class="faq-item">
-                        <h3>Can I add other equipment to the collection?</h3>
+                    <details class="faq-item">
+                        <summary><h3>Can I add other equipment to the collection?</h3></summary>
                         <p>Of course. Add desktops, monitors, phones, cables or anything else on our list, and we'll take it all in one trip.</p>
-                    </div>
+                    </details>
                 </div>
             </section>
 
@@ -913,7 +1057,6 @@
                         <li><a href="Mobiledevicerecycling.html">Mobile device recycling</a></li>
                         <li><a href="Monitorscreenrecycling.html">Monitor &amp; screen recycling</a></li>
                         <li><a href="ServerRecycling.html">Server recycling</a></li>
-                        <li><a href="SavingBin.html">Saving Bin recycling bins</a></li>
                     </ul>
                 </li>
                 <li class="sitemap-branch">
@@ -950,6 +1093,6 @@
         <p>&copy; <span id="year">2026</span> SavingTech Ltd, Birmingham. Registered in England and Wales, company number 17621927. IT recycling and data destruction for businesses across the UK.</p>
     </footer>
 
-    <script src="js/main.js?v=20261213f"></script>
+    <script src="js/main.js?v=20261213h"></script>
 </body>
 </html>

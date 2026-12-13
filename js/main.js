@@ -257,3 +257,58 @@
         img.removeAttribute('src');
     });
 })();
+
+/* Fade content in as it scrolls into view.
+   Only content below the first screen is animated, so the top of each page
+   shows straight away. Skipped for people who turn off motion. */
+(function () {
+    var main = document.querySelector('main');
+    if (!main || !('IntersectionObserver' in window)) return;
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    var selector = 'h2, h3, p, ul, ol, figure, img, table, blockquote, details, ' +
+        '[class*="-card"], .card, .faq-item, .doc-item, .cta-actions, .hero-actions, .btn-lime';
+    var sections = main.querySelectorAll('section');
+    var targets = [];
+
+    sections.forEach(function (section, index) {
+        // Leave the hero at the top of the page alone
+        if (index === 0 || section.matches('.hero-section, .page-hero')) return;
+        section.querySelectorAll(selector).forEach(function (el) {
+            if (el.closest('form, .hero-section, .page-hero')) return;
+            // Animate the outermost match only, so cards fade in as one piece
+            var parent = el.parentElement.closest(selector);
+            if (parent && section.contains(parent)) return;
+            targets.push(el);
+        });
+    });
+
+    var screenBottom = window.innerHeight;
+    var delays = new Map();
+    targets.forEach(function (el) {
+        if (el.getBoundingClientRect().top < screenBottom) return; // already on screen
+        // Items side by side in a grid or list come in one after another
+        var count = delays.get(el.parentElement) || 0;
+        delays.set(el.parentElement, count + 1);
+        el.style.setProperty('--reveal-delay', Math.min(count * 90, 360) + 'ms');
+        el.classList.add('reveal');
+        if (el.matches('img, figure')) el.classList.add('reveal-zoom');
+    });
+
+    var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            var el = entry.target;
+            el.classList.add('is-visible');
+            observer.unobserve(el);
+            // Once it has arrived, hand the element back to its normal styles
+            // so hover effects on cards keep working
+            setTimeout(function () {
+                el.classList.remove('reveal', 'reveal-zoom', 'is-visible');
+                el.style.removeProperty('--reveal-delay');
+            }, 1300);
+        });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach(function (el) { observer.observe(el); });
+})();

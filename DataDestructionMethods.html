@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Data Wiping &amp; Drive Drilling Methods Explained | SavingTech</title>
-    <meta name="description" content="The wiping and drilling methods we use for each type of device, following UK HMG IS5 and NIST SP 800-88 Rev 1 standards.">
+    <meta name="description" content="The wiping and drilling methods we use for each type of device, following UK HMG IS5 and NIST SP 800-88 Rev. 1 standards.">
     <link rel="canonical" href="https://savingtech.co.uk/DataDestructionMethods.html">
 
     <!-- Share previews (LinkedIn, Teams, WhatsApp, Facebook, X) -->
@@ -12,7 +12,7 @@
     <meta property="og:site_name" content="SavingTech">
     <meta property="og:locale" content="en_GB">
     <meta property="og:title" content="Data Wiping &amp; Drive Drilling Methods Explained">
-    <meta property="og:description" content="The wiping and drilling methods we use for each type of device, following UK HMG IS5 and NIST SP 800-88 Rev 1 standards.">
+    <meta property="og:description" content="The wiping and drilling methods we use for each type of device, following UK HMG IS5 and NIST SP 800-88 Rev. 1 standards.">
     <meta property="og:url" content="https://savingtech.co.uk/DataDestructionMethods.html">
     <meta property="og:image" content="https://savingtech.co.uk/Images/share-image.jpg">
     <meta name="twitter:card" content="summary_large_image">
@@ -298,6 +298,61 @@
                 padding: 1.5rem 1rem;
             }
         }
+    
+        /* --- Page improvements --- */
+        .content-container { max-width: 64rem; }
+        .content-container h2 { margin-top: 0; }
+        .er-intro { margin-bottom: 2.75rem; }
+        .content-container .er-intro h2 { margin-bottom: 0.9rem; }
+        .content-container .er-intro p { color: var(--text-grey); margin: 0 0 1rem; line-height: 1.65; }
+        .content-container .er-intro p:last-child { margin-bottom: 0; }
+        .content-container .er-intro .er-lead { font-size: 1.12rem; color: var(--dark-grey); }
+
+        .er-methods { margin-bottom: 1rem; }
+        .er-compare { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin-top: 1.25rem; }
+        .er-method { display: flex; flex-direction: column; padding: 1.6rem; border-radius: 0.75rem; background: #FFFFFF; border: 1px solid #E5E7EB; border-top: 0.3rem solid var(--primary-green); box-shadow: 0 6px 18px rgba(17,24,39,0.05); }
+        .er-method-red { border-top-color: #DC2626; }
+        .er-top { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; }
+        .content-container .er-method h3 { margin: 0.9rem 0 0.4rem; font-size: 1.25rem; }
+        .content-container .er-method p { font-size: 1rem; line-height: 1.6; color: var(--text-grey); margin: 0 0 0.85rem; }
+        .content-container .er-method .er-cert { display: flex; align-items: center; gap: 0.5rem; margin: auto 0 0; padding-top: 0.9rem; border-top: 1px solid #F0F1F3; color: var(--dark-grey); }
+        .er-cert svg { width: 1.2rem; height: 1.2rem; color: var(--primary-green-text); flex-shrink: 0; }
+        .er-icon { width: 2.75rem; height: 2.75rem; border-radius: 50%; background: #EAF6EF; color: var(--primary-green-text); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .er-icon svg { width: 1.4rem; height: 1.4rem; }
+        .er-icon-red { background: #FEE2E2; color: #B91C1C; }
+        .er-tag { padding: 0.25rem 0.75rem; border-radius: 999px; background: #EAF6EF; color: var(--primary-green-text); font-size: 0.8rem; font-weight: 700; text-align: right; }
+        .er-tag-red { background: #FEE2E2; color: #B91C1C; }
+
+        .er-docs { padding: 2rem 2.25rem; border-radius: 0.75rem; background: #EAF6EF; border: 1px solid #CFE8DA; }
+        .content-container .er-docs > p { color: var(--text-grey); margin-bottom: 1.25rem; }
+        .er-doc-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+        .er-doc-list li { display: flex; gap: 0.9rem; align-items: flex-start; padding: 1.2rem; border-radius: 0.75rem; background: #FFFFFF; border: 1px solid #CFE8DA; }
+        .er-doc-extra { border-style: dashed !important; }
+        .er-doc-icon { width: 2.4rem; height: 2.4rem; border-radius: 50%; background: #EAF6EF; color: var(--primary-green-text); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .er-doc-icon svg { width: 1.2rem; height: 1.2rem; }
+        .content-container .er-doc-list h3 { margin: 0 0 0.25rem; font-size: 1.05rem; }
+        .content-container .er-doc-list p { margin: 0; font-size: 0.95rem; color: var(--text-grey); }
+        .er-optional { display: inline-block; margin-left: 0.35rem; padding: 0.1rem 0.5rem; border-radius: 999px; background: #F3F4F6; color: #4B5563; font-size: 0.72rem; font-weight: 700; vertical-align: middle; }
+        .content-container .er-docs .er-docs-link { margin: 1.1rem 0 0; font-weight: 700; }
+
+        details.faq-item { padding: 0; }
+        details.faq-item summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.3rem 1.75rem; }
+        details.faq-item summary::-webkit-details-marker { display: none; }
+        details.faq-item summary h3 { margin: 0; }
+        details.faq-item summary::after { content: "+"; flex-shrink: 0; width: 2rem; height: 2rem; border-radius: 50%; background: var(--white); color: var(--primary-green-text); font-size: 1.4rem; font-weight: 700; line-height: 2rem; text-align: center; transition: transform 0.2s ease; }
+        details.faq-item[open] summary::after { transform: rotate(45deg); }
+        details.faq-item > p { padding: 0 1.75rem 1.4rem; }
+        details.faq-item summary:focus-visible { outline: 3px solid var(--primary-green); outline-offset: 2px; border-radius: 0.5rem; }
+
+        @media (max-width: 900px) {
+            .er-compare, .er-doc-list { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 600px) {
+            .er-docs { padding: 1.5rem 1.25rem; }
+            .er-top { flex-direction: column; align-items: flex-start; }
+            details.faq-item summary { padding: 1.2rem 1rem; }
+            details.faq-item > p { padding: 0 1rem 1.25rem; }
+        }
     </style>
 
 
@@ -316,7 +371,7 @@
       "name": "How do data wiping and drilling differ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Wiping using erasure methods such as UK HMG IS5 and NIST SP 800-88 Rev 1 is done so healthy drives can be reused. Drilling physically pierces the drive to permanently disable it when wiping isn't suitable or reuse isn't possible."
+        "text": "Wiping overwrites a healthy drive using methods aligned with UK HMG IS5 and NIST SP 800-88 Rev. 1, and leaves the drive working. Drilling physically pierces the drive to disable it, and is used when wiping isn't suitable or physical destruction is requested."
       }
     },
     {
@@ -324,7 +379,7 @@
       "name": "Can data be recovered after wiping?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Erasure software overwrites addressable sectors to UK HMG IS5 and NIST SP 800-88 Rev 1 standards while leaving the drive usable."
+        "text": "No. Erasure software overwrites the addressable areas of the drive to UK HMG IS5 and NIST SP 800-88 Rev. 1 standards, so the original data can't be recovered."
       }
     },
     {
@@ -332,7 +387,7 @@
       "name": "Do you provide proof of erasure?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Wiped drives can generate erasure reports, and we provide a Certificate of Data Erasure."
+        "text": "Yes. You get a Certificate of Erasure for wiped drives, a Certificate of Destruction for drilled drives and a Data Sanitisation Summary. Erasure reports can also be produced for each wiped device."
       }
     },
     {
@@ -340,7 +395,7 @@
       "name": "What happens to drives that can't be wiped?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Drives that can't be wiped—or where physical destruction is requested—are drilled to damage internal components."
+        "text": "Drives that can't be wiped, or where physical destruction is requested, are drilled to damage the internal storage parts."
       }
     },
     {
@@ -348,7 +403,7 @@
       "name": "Are your methods suitable for regulated organisations?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Our erasure processes follow UK HMG IS5 and NIST SP 800-88 Rev 1 standards, backed by erasure reports and a Certificate of Data Erasure."
+        "text": "Yes. Our erasure follows UK HMG IS5 and NIST SP 800-88 Rev. 1, backed by certificates and a Data Sanitisation Summary. If you need a certificate for each drive, we offer serial-tracked per-drive certificates for £5 + VAT per drive."
       }
     },
     {
@@ -364,7 +419,7 @@
       "name": "Do you offer free collections?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Collections are free with 10+ laptops, PCs, or servers (any mix), and most IT recycling is free. Book a Collection to arrange pickup."
+        "text": "Yes. Collection is free for 10 or more laptops, PCs or servers, in any mix, and most other business IT can be recycled free of charge. Book a collection to arrange a pickup."
       }
     }
   ]
@@ -402,7 +457,7 @@
   "@type": "Service",
   "name": "Data wiping and drive drilling methods",
   "serviceType": "Data erasure",
-  "description": "The wiping and drilling methods we use for each type of device, following UK HMG IS5 and NIST SP 800-88 Rev 1 standards.",
+  "description": "The wiping and drilling methods we use for each type of device, following UK HMG IS5 and NIST SP 800-88 Rev. 1 standards.",
   "url": "https://savingtech.co.uk/DataDestructionMethods.html",
   "provider": {
     "@type": "LocalBusiness",
@@ -492,72 +547,59 @@
                 <a href="/">Home</a> → <a href="DataDestruction.html">Data Destruction</a> → Secure data erasure
                 </div>
                 <h1>Data wiping and drive drilling methods</h1>
-                <p class="hero-text hero-v2-text">We wipe or drill your drives depending on the device, following UK HMG IS5 and NIST SP 800-88 Rev 1 standards, backed by certificates.</p>
+                <p class="hero-text hero-v2-text">We wipe or drill your drives depending on the device, following UK HMG IS5 and NIST SP 800-88 Rev. 1 standards, backed by certificates.</p>
 
-                <div class="hero-v2-actions"><a href="Book.html#form-section" class="hero-v2-btn hero-v2-btn-solid">Book a collection</a></div>
+                <div class="hero-v2-actions"><a href="Book.html#form-section" class="hero-v2-btn hero-v2-btn-solid">Book a collection <span aria-hidden="true">&rarr;</span></a><a href="tel:07904010708" class="hero-v2-btn hero-v2-btn-outline">Call 07904010708</a></div>
 
                 <p class="hero-subtext hero-v2-note">Collection is free for 10 or more laptops, PCs or servers, mixed however you like. Most other business IT can be recycled free of charge too.</p>
+                <ul class="hero-v2-badges">
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><span>HMG IS5 &amp; NIST SP 800-88 Rev. 1</span></li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg><span>Certificates always provided</span></li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 4h13v11H1z"/><path d="M14 8h4l4 4v3h-8z"/><circle cx="5.5" cy="17.5" r="2"/><circle cx="17.5" cy="17.5" r="2"/></svg><span>Nationwide collection</span></li>
+                </ul>
             </div>
         </section>
 
         <!-- Main Content Section -->
         <section class="content-container">
-            <h2 class="section-heading">Which method we use for each device</h2>
-
-            <!-- 3 Destruction Methods Grid -->
-            <div class="methods-grid">
-                <!-- Data Wiping -->
-                <div class="method-card">
-                    <svg class="method-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
-                    <h3>Data Wiping</h3>
-                    <p>Where a device is suitable for reuse, secure data wiping is our preferred method. We use certified professional data erasure software to securely overwrite storage devices and prevent the original data from being recovered.</p>
-                    <p>The software provides a range of recognised and configurable data erasure methods, allowing the appropriate certified or industry-recognised sanitisation method to be selected based on the storage device and the requirements of the customer. A detailed erasure report can be generated for each device, providing evidence of the method used and the successful completion of the wiping process.</p>
-                </div>
-
-                <!-- Physical Data Destruction  -->
-                <div class="method-card">
-                    <svg class="method-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 15a6 6 0 1 0 12 0V4H6v11z"/><path d="M6 9h12"/></svg>
-                    <h3>Physical Data Destruction </h3>
-                    <p>When a storage device cannot be securely wiped, or physical destruction is requested, we can destroy the storage media by drilling through the drive. This physically damages the internal storage components, making the device unusable and preventing the stored data from being accessed.</p>
-                </div>
+            <div class="er-intro">
+                <h2>Why your old drives need more than deleting</h2>
+                <p class="er-lead">Computers, laptops, servers and storage devices can hold customer records, staff details, passwords and other confidential files. Deleting files or formatting a drive doesn't remove them.</p>
+                <p>We deal with every data-bearing device we collect, either by wiping it or by drilling it. The method depends on the type and condition of the drive, and you get paperwork either way.</p>
             </div>
 
-            <!-- Evidence Section -->
-            <div class="evidence-section">
-                <div class="evidence-topic">
-                    <h3>Secure Data Sanitisation</h3>
-                    <p>Protecting the information stored on redundant IT equipment is an essential part of responsible IT disposal. Computers, laptops, servers and storage devices can contain confidential business information, customer records, employee data, passwords and other sensitive files.</p>
-                    <p>At SavingTech, we securely process data-bearing equipment before it is reused, recycled or physically destroyed. The appropriate method depends on the type and condition of the storage device and whether the equipment is suitable for reuse.</p>
+            <section class="er-methods" aria-labelledby="er-methods-title">
+                <h2 id="er-methods-title">Which method we use</h2>
+                <div class="er-compare">
+                    <div class="er-method">
+                        <div class="er-top"><span class="er-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/><path d="m9 10 2 2 4-4"/></svg></span><span class="er-tag">Healthy drives</span></div>
+                        <h3>Data wiping</h3>
+                        <p>We use certified professional erasure software to overwrite the drive, so the original data can't be recovered. The method is chosen to suit the drive and your requirements, in line with <strong>UK HMG Infosec Standard 5</strong> and <strong>NIST SP 800-88 Rev. 1</strong>.</p>
+                        <p>An erasure report can be produced for each device, showing the method used and that the wipe completed.</p>
+                        <p class="er-cert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg><span>You get a <strong>Certificate of Erasure</strong></span></p>
+                    </div>
+                    <div class="er-method er-method-red">
+                        <div class="er-top"><span class="er-icon er-icon-red"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="m4 4 16 16"/></svg></span><span class="er-tag er-tag-red">Faulty, unreadable or on request</span></div>
+                        <h3>Drive drilling</h3>
+                        <p>If a drive can't be wiped, or you ask for physical destruction, we drill through it. This damages the internal storage parts so the data can't be accessed.</p>
+                        <p>If a computer is dead, we take its drive out and drill it, so the data is destroyed either way.</p>
+                        <p class="er-cert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg><span>You get a <strong>Certificate of Destruction</strong></span></p>
+                    </div>
                 </div>
+            </section>
 
-                <div class="evidence-topic">
-                    <h3>Secure Data Wiping</h3>
-                    <p>Where a device is suitable for reuse, secure data wiping is our preferred method. The storage device is securely overwritten using recognised data erasure methods designed to prevent the original information from being recovered.</p>
-                    <p>Once the process has been completed, an erasure report can be produced, providing a record of the device and the sanitisation process. Secure wiping allows suitable equipment to be reused rather than unnecessarily destroyed, helping us maximise reuse and reduce electronic waste.</p>
-                </div>
-
-                <div class="evidence-topic">
-                    <h3>Physical Data Destruction</h3>
-                    <p>Where a storage device cannot be securely wiped, or where physical destruction is required, we can physically destroy the storage media by drilling through the drive.</p>
-                    <p>This physically damages the internal storage components, making the drive unusable and preventing the stored information from being accessed through normal means. The destroyed storage devices can then be processed through our responsible recycling service.</p>
-                </div>
-
-                <div class="evidence-topic">
-                    <h3>Data Erasure Reports</h3>
-                    <p>For equipment processed through secure data wiping, an erasure report can provide an audit trail of the sanitisation process. This can include details such as the device identification, erasure method, date and result of the operation.</p>
-                    <p>This documentation provides businesses with evidence that their data-bearing equipment has been securely processed before being reused or recycled.</p>
-                </div>
-
-                <div class="evidence-topic">
-                    <h3>Certificate of Data Destruction</h3>
-                    <p>We provide a Certificate of Data Destruction for equipment processed through our secure data destruction service. This gives you formal documentation for your records and helps demonstrate that redundant data-bearing hardware has been securely handled.</p>
-                </div>
-
-                <div class="evidence-topic">
-                    <h3>Secure Data Destruction and Responsible Recycling</h3>
-                    <p>Data sanitisation is an important part of our wider ITAD service. Once data has been securely removed or storage media has been physically destroyed, equipment can be assessed for reuse, refurbishment or responsible recycling.</p>
-                    <p>Our approach is designed to protect your information while maximising the recovery and reuse of valuable IT equipment and materials.</p>
-                </div>
+            <div class="accept-band">
+                <section class="er-docs" aria-labelledby="er-docs-title">
+                    <h2 id="er-docs-title">The paperwork you get</h2>
+                    <p>Sent after every collection, at no extra cost. Keep it on file in case an auditor or customer ever asks.</p>
+                    <ul class="er-doc-list">
+                        <li><span class="er-doc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg></span><div><h3>Certificate of Erasure</h3><p>Confirms wiped drives were sanitised to NIST SP 800-88 Rev. 1 and HMG IS5.</p></div></li>
+                        <li><span class="er-doc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg></span><div><h3>Certificate of Destruction</h3><p>Confirms drives that couldn't be wiped were physically destroyed.</p></div></li>
+                        <li><span class="er-doc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13"/><path d="M8 12h13"/><path d="M8 18h13"/><path d="M3 6h.01"/><path d="M3 12h.01"/><path d="M3 18h.01"/></svg></span><div><h3>Data Sanitisation Summary</h3><p>Lists the wiping and destruction carried out across your drives.</p></div></li>
+                        <li class="er-doc-extra"><span class="er-doc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.6 2.6 21.4 11.4a2 2 0 0 1 0 2.8l-7.2 7.2a2 2 0 0 1-2.8 0L2.6 12.6A2 2 0 0 1 2 11.2V4a2 2 0 0 1 2-2h7.2a2 2 0 0 1 1.4.6z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></span><div><h3>Per-drive certificate <span class="er-optional">Optional</span></h3><p>A serial-tracked certificate for each drive, £5 + VAT per drive. Ask when you book.</p></div></li>
+                    </ul>
+                    <p class="er-docs-link"><a href="Documentscertificates.html" class="inline-link">See example certificates &rarr;</a></p>
+                </section>
             </div>
         </section>
 
@@ -642,40 +684,40 @@
             <div class="faq-container">
                 <h2>Frequently asked questions</h2>
 
-                <div class="faq-item">
-                    <h3>How do data wiping and drilling differ?</h3>
-                    <p>Wiping using erasure methods such as UK HMG IS5 and NIST SP 800-88 Rev 1 is done so healthy drives can be reused. Drilling physically pierces the drive to permanently disable it when wiping isn't suitable or reuse isn't possible.</p>
-                </div>
+                <details class="faq-item" open>
+                    <summary><h3>How do data wiping and drilling differ?</h3></summary>
+                    <p>Wiping overwrites a healthy drive using methods aligned with UK HMG IS5 and NIST SP 800-88 Rev. 1, and leaves the drive working. Drilling physically pierces the drive to disable it, and is used when wiping isn't suitable or physical destruction is requested.</p>
+                </details>
 
-                <div class="faq-item">
-                    <h3>Can data be recovered after wiping?</h3>
-                    <p>No. Erasure software overwrites addressable sectors to UK HMG IS5 and NIST SP 800-88 Rev 1 standards while leaving the drive usable.</p>
-                </div>
+                <details class="faq-item">
+                    <summary><h3>Can data be recovered after wiping?</h3></summary>
+                    <p>No. Erasure software overwrites the addressable areas of the drive to UK HMG IS5 and NIST SP 800-88 Rev. 1 standards, so the original data can't be recovered.</p>
+                </details>
 
-                <div class="faq-item">
-                    <h3>Do you provide proof of erasure?</h3>
-                    <p>Yes. Wiped drives can generate erasure reports, and we provide a <a href="Documentscertificates.html" class="inline-link">Certificate of Data Erasure</a>.</p>
-                </div>
+                <details class="faq-item">
+                    <summary><h3>Do you provide proof of erasure?</h3></summary>
+                    <p>Yes. You get a <a href="Documentscertificates.html" class="inline-link">Certificate of Erasure</a> for wiped drives, a Certificate of Destruction for drilled drives and a Data Sanitisation Summary. Erasure reports can also be produced for each wiped device.</p>
+                </details>
 
-                <div class="faq-item">
-                    <h3>What happens to drives that can't be wiped?</h3>
-                    <p>Drives that can't be wiped&mdash;or where physical destruction is requested&mdash;are drilled to damage internal components.</p>
-                </div>
+                <details class="faq-item">
+                    <summary><h3>What happens to drives that can't be wiped?</h3></summary>
+                    <p>Drives that can't be wiped, or where physical destruction is requested, are drilled to damage the internal storage parts.</p>
+                </details>
 
-                <div class="faq-item">
-                    <h3>Are your methods suitable for regulated organisations?</h3>
-                    <p>Yes. Our erasure processes follow UK HMG IS5 and NIST SP 800-88 Rev 1 standards, backed by erasure reports and a Certificate of Data Erasure.</p>
-                </div>
+                <details class="faq-item">
+                    <summary><h3>Are your methods suitable for regulated organisations?</h3></summary>
+                    <p>Yes. Our erasure follows UK HMG IS5 and NIST SP 800-88 Rev. 1, backed by certificates and a Data Sanitisation Summary. If you need a certificate for each drive, we offer serial-tracked per-drive certificates for £5 + VAT per drive.</p>
+                </details>
 
-                <div class="faq-item">
-                    <h3>Can you destroy data on dead or damaged devices?</h3>
+                <details class="faq-item">
+                    <summary><h3>Can you destroy data on dead or damaged devices?</h3></summary>
                     <p>Yes. If a computer is dead, we take its drive out and drill it, so the data is destroyed either way.</p>
-                </div>
+                </details>
 
-                <div class="faq-item">
-                    <h3>Do you offer free collections?</h3>
-                    <p>Yes. Collections are free with 10+ laptops, PCs, or servers (any mix), and most IT recycling is free. <a href="Book.html#form-section" class="inline-link">Book a Collection</a> to arrange pickup.</p>
-                </div>
+                <details class="faq-item">
+                    <summary><h3>Do you offer free collections?</h3></summary>
+                    <p>Yes. Collection is free for 10 or more laptops, PCs or servers, in any mix, and most other business IT can be recycled free of charge. <a href="Book.html#form-section" class="inline-link">Book a collection</a> to arrange a pickup.</p>
+                </details>
             </div>
         </section>
 

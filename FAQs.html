@@ -135,6 +135,56 @@
                 padding: 1.75rem 1rem;
             }
         }
+    
+        /* --- Page improvements --- */
+        .main-content { padding: 3rem 0 3.5rem; }
+        .faq-topics { margin-bottom: 2.5rem; padding: 1.5rem; border-radius: 0.75rem; background: #FFFFFF; border: 1px solid #E5E7EB; box-shadow: 0 6px 18px rgba(17,24,39,0.05); }
+        .faq-topics p { margin: 0 0 0.85rem; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #6B7280; }
+        .faq-topics ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.75rem; }
+        .faq-topics a { display: flex; align-items: center; gap: 0.6rem; padding: 0.8rem 1rem; border-radius: 0.6rem; background: #EAF6EF; border: 1px solid #CFE8DA; color: #1F2937; font-weight: 700; text-decoration: none; transition: background-color 0.2s ease, transform 0.2s ease; }
+        .faq-topics a:hover { background: #D9F0E2; transform: translateY(-2px); }
+        .faq-topics svg { width: 1.25rem; height: 1.25rem; color: #287A4C; flex-shrink: 0; }
+
+        .faq-group { margin-bottom: 2.75rem; scroll-margin-top: 7rem; }
+        .faq-group-head { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem; }
+        .faq-group-head h2 { margin: 0; font-size: clamp(1.4rem, 1.2vw + 1rem, 1.9rem); font-weight: 800; color: #1F2937; }
+        .faq-group-icon { width: 2.75rem; height: 2.75rem; border-radius: 50%; background: #EAF6EF; color: #287A4C; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .faq-group-icon svg { width: 1.4rem; height: 1.4rem; }
+        .faq-list { display: flex; flex-direction: column; gap: 0.75rem; }
+
+        details.faq-item { border-radius: 0.75rem; overflow: hidden; }
+        details.faq-item summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.2rem 1.5rem; }
+        details.faq-item summary::-webkit-details-marker { display: none; }
+        details.faq-item summary h3 { margin: 0; font-size: 1.1rem; font-weight: 700; color: #1F2937; }
+        details.faq-item summary::after { content: "+"; flex-shrink: 0; width: 2rem; height: 2rem; border-radius: 50%; color: #287A4C; font-size: 1.4rem; font-weight: 700; line-height: 2rem; text-align: center; transition: transform 0.2s ease; }
+        details.faq-item[open] summary::after { transform: rotate(45deg); }
+        details.faq-item summary:focus-visible { outline: 3px solid #2E8B57; outline-offset: -3px; border-radius: 0.75rem; }
+        .faq-answer { padding: 0 1.5rem 1.3rem; }
+        .faq-answer p { margin: 0 0 0.75rem; font-size: 1rem; line-height: 1.6; color: #4B5563; }
+        .faq-answer p:last-child { margin-bottom: 0; }
+
+        .faq-contact { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; padding: 1.75rem 2rem; border-radius: 0.75rem; background: #FFFFFF; border: 1px solid #E5E7EB; border-left: 0.3rem solid #2E8B57; box-shadow: 0 6px 18px rgba(17,24,39,0.05); }
+        .faq-contact h2 { margin: 0 0 0.25rem; font-size: 1.35rem; font-weight: 800; color: #1F2937; }
+        .faq-contact p { margin: 0; color: #4B5563; }
+        .faq-contact-links { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+        .faq-contact-btn { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.25rem; border-radius: 0.5rem; border: 2px solid #2E8B57; color: #287A4C; font-weight: 700; text-decoration: none; white-space: nowrap; transition: background-color 0.2s ease, color 0.2s ease; }
+        .faq-contact-btn svg { width: 1.1rem; height: 1.1rem; }
+        .faq-contact-btn:hover { background: #EAF6EF; }
+        .faq-contact-solid { background: #2E8B57; color: #FFFFFF; }
+        .faq-contact-solid:hover { background: #287A4C; color: #FFFFFF; }
+
+        @media (max-width: 900px) {
+            .faq-topics ul { grid-template-columns: 1fr 1fr; }
+            .faq-contact { flex-direction: column; align-items: flex-start; }
+        }
+        @media (max-width: 600px) {
+            .faq-topics ul { grid-template-columns: 1fr; }
+            details.faq-item summary { padding: 1.1rem 1rem; }
+            .faq-answer { padding: 0 1rem 1.1rem; }
+            .faq-contact { padding: 1.5rem 1.25rem; }
+            .faq-contact-links, .faq-contact-btn { width: 100%; justify-content: center; }
+            .faq-contact-btn span { overflow-wrap: anywhere; white-space: normal; }
+        }
     </style>
 
 
@@ -158,14 +208,6 @@
     },
     {
       "@type": "Question",
-      "name": "What can you take?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Almost any business IT: computers, laptops, servers, phones, tablets, screens, printers and network kit. Our full list has the details."
-      }
-    },
-    {
-      "@type": "Question",
       "name": "Where do you collect from?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -182,34 +224,10 @@
     },
     {
       "@type": "Question",
-      "name": "What industries do you serve?",
+      "name": "What can you take?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We support businesses and organisations across a wide range of industries, including healthcare, finance, government, retail, education, and professional services."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is your recycling rate?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We put reuse first: working equipment is refurbished and reused wherever possible. Equipment that cannot be reused or refurbished is processed through appropriate recycling channels to maximise recovery and minimise environmental impact."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you charge extra for certificates?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. Our data-erasure certificates are provided at no additional cost with every collection. These certificates confirm that the relevant storage media has been securely sanitised."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are your ITAD services compliant with GDPR?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Our ITAD processes are designed to support compliance with applicable data protection requirements, including the UK GDPR. We maintain a clear audit trail for data-bearing assets and provide data-erasure certificates to help you demonstrate that your equipment has been securely processed."
+        "text": "Almost any business IT: computers, laptops, servers, phones, tablets, screens, printers and network kit. Our full list has the details. WHAT WE COLLECT"
       }
     },
     {
@@ -222,10 +240,10 @@
     },
     {
       "@type": "Question",
-      "name": "What is the difference between ITAD and general recycling?",
+      "name": "What industries do you serve?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "General recycling focuses primarily on the disposal and recovery of materials. ITAD (IT Asset Disposition) is a comprehensive process that includes secure data erasure, asset tracking, value recovery, reuse, refurbishment, and responsible recycling. Our process provides chain-of-custody records and documentation, helping organisations maintain control and accountability throughout the lifecycle of their IT assets."
+        "text": "We support businesses and organisations across a wide range of industries, including healthcare, finance, government, retail, education, and professional services."
       }
     },
     {
@@ -233,7 +251,39 @@
       "name": "What data-wiping methods and standards do you use?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We use NIST SP 800-88 Rev. 1 and follow British HMG IS5 alongside current UK Government/NCSC guidance for the secure sanitisation and disposal of data-bearing devices. Getting rid of old business IT, done properly and without the hassle. Book Fill in the form and book a collection date. Free qualifying collections for 10+ devices. Collect We securely collect your IT equipment directly from your premises, ensuring every device is handled safely and transported. We handle the data All data is securely erased. Devices that cannot be securely erased are securely destroyed and disposed of responsibly. Certifications provided We provide all the certificates and records for your compliance. Recycle & Reuse Suitable equipment is refurbished, reused or responsibly recycled. Tell us what you have and we'll handle the collection, the data and the paperwork:"
+        "text": "We use NIST SP 800-88 Rev. 1 and follow British HMG IS5 alongside current UK Government/NCSC guidance for the secure sanitisation and disposal of data-bearing devices."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you charge extra for certificates?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. A certificate and a Data Sanitisation Summary come with every collection at no extra cost. They confirm the storage media has been securely sanitised. If you need an individual certificate for each drive, these are £5 + VAT per drive."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are your ITAD services compliant with GDPR?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Our ITAD processes are designed to support compliance with applicable data protection requirements, including the UK GDPR. We maintain a clear audit trail for data-bearing assets and provide data-erasure certificates to help you demonstrate that your equipment has been securely processed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is your recycling rate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We put reuse first: working equipment is refurbished and reused wherever possible. Equipment that cannot be reused or refurbished is processed through appropriate recycling channels to maximise recovery and minimise environmental impact."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between ITAD and general recycling?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "General recycling focuses primarily on the disposal and recovery of materials. ITAD (IT Asset Disposition) is a comprehensive process that includes secure data erasure, asset tracking, value recovery, reuse, refurbishment, and responsible recycling. Our process provides chain-of-custody records and documentation, helping organisations maintain control and accountability throughout the lifecycle of their IT assets."
       }
     }
   ]
@@ -333,80 +383,126 @@
                 <p class="breadcrumb hero-v2-crumbs"><a href="/">Home</a> &rarr; <a href="/#services">Our Services</a> &rarr; FAQs</p>
                 <h1>Frequently asked questions</h1>
                 <p class="hero-v2-text">Answers to the questions we hear most about <a href="FreeITDisposal.html">how we work</a> and <a href="Assetswecollectrecycle.html#screens-displays">what we charge</a>. Still unsure? Ring us on <a href="tel:07904010708">07904010708</a>.</p>
-                <div class="hero-v2-actions"><a href="Book.html#form-section" class="hero-v2-btn hero-v2-btn-solid">Book a collection</a></div>
+                <div class="hero-v2-actions"><a href="Book.html#form-section" class="hero-v2-btn hero-v2-btn-solid">Book a collection <span aria-hidden="true">&rarr;</span></a><a href="tel:07904010708" class="hero-v2-btn hero-v2-btn-outline">Call 07904010708</a></div>
             </div>
         </section>
 
     <!-- Main Content Body -->
     <div class="main-content">
       <div class="container">
+        <nav class="faq-topics" aria-label="FAQ topics">
+          <p>Jump to a topic</p>
+          <ul>
+            <li><a href="#collection"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 4h13v11H1z"/><path d="M14 8h4l4 4v3h-8z"/><circle cx="5.5" cy="17.5" r="2"/><circle cx="17.5" cy="17.5" r="2"/></svg><span>Collection and cost</span></a></li>
+            <li><a href="#equipment"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5"/><path d="M12 13v8"/></svg><span>What we take</span></a></li>
+            <li><a href="#data"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><span>Data security</span></a></li>
+            <li><a href="#recycling"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M21 3v5h-5"/><path d="M3 21v-5h5"/></svg><span>Reuse and recycling</span></a></li>
+          </ul>
+        </nav>
 
-        <!-- Top Two Highlight Cards -->
-        <h2 class="visually-hidden">Most popular questions</h2>
-        <div class="grid-2">
-          <div class="faq-card">
-            <h3>When is collection free?</h3>
-            <p>When your laptops, desktop PCs and servers add up to 10 or more, we'll collect them at no cost.</p>
-            <p>You can mix device types, Apple Macs and MacBooks count too, and the address needs to be in mainland UK.</p>
+        <section class="faq-group" id="collection" aria-labelledby="collection-title">
+          <div class="faq-group-head"><span class="faq-group-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 4h13v11H1z"/><path d="M14 8h4l4 4v3h-8z"/><circle cx="5.5" cy="17.5" r="2"/><circle cx="17.5" cy="17.5" r="2"/></svg></span><h2 id="collection-title">Collection and cost</h2></div>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary><h3>When is collection free?</h3></summary>
+              <div class="faq-answer">
+                <p>When your laptops, desktop PCs and servers add up to 10 or more, we'll collect them at no cost.</p>
+                <p>You can mix device types, Apple Macs and MacBooks count too, and the address needs to be in mainland UK.</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary><h3>Where do you collect from?</h3></summary>
+              <div class="faq-answer">
+                <p>Anywhere in the UK.</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary><h3>When are you open?</h3></summary>
+              <div class="faq-answer">
+                <p>Monday to Friday, 9am to 5pm. We're closed at weekends and on bank holidays.</p>
+              </div>
+            </details>
           </div>
-          <div class="faq-card">
-            <h3>What can you take?</h3>
-            <p>Almost any business IT: computers, laptops, servers, phones, tablets, screens, printers and network kit. Our <a href="Assetswecollectrecycle.html">full list</a> has the details.</p>
-            <div class="card-action">
-              <a href="Assetswecollectrecycle.html" class="btn btn-outline">WHAT WE COLLECT</a>
-            </div>
+        </section>
+
+        <section class="faq-group" id="equipment" aria-labelledby="equipment-title">
+          <div class="faq-group-head"><span class="faq-group-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5"/><path d="M12 13v8"/></svg></span><h2 id="equipment-title">What we take</h2></div>
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary><h3>What can you take?</h3></summary>
+              <div class="faq-answer">
+                <p>Almost any business IT: computers, laptops, servers, phones, tablets, screens, printers and network kit. Our <a href="Assetswecollectrecycle.html">full list</a> has the details.</p>
+                <div class="card-action">
+                <a href="Assetswecollectrecycle.html" class="btn btn-outline">WHAT WE COLLECT</a>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary><h3>What types of equipment do you accept?</h3></summary>
+              <div class="faq-answer">
+                <p>We securely manage a wide range of IT and electronic equipment, including desktops, laptops, servers, mobile phones, tablets, printers, monitors, networking equipment, storage devices, and more.</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary><h3>What industries do you serve?</h3></summary>
+              <div class="faq-answer">
+                <p>We support businesses and organisations across a wide range of industries, including healthcare, finance, government, retail, education, and professional services.</p>
+              </div>
+            </details>
           </div>
-        </div>
+        </section>
 
-        <!-- Service FAQs Section -->
-        <h2 class="section-heading">FAQs about our service</h2>
+        <section class="faq-group" id="data" aria-labelledby="data-title">
+          <div class="faq-group-head"><span class="faq-group-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><h2 id="data-title">Data security</h2></div>
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary><h3>What data-wiping methods and standards do you use?</h3></summary>
+              <div class="faq-answer">
+                <p>We use NIST SP 800-88 Rev. 1 and follow British HMG IS5 alongside current UK <a href="https://www.ncsc.gov.uk/guidance/secure-sanitisation-storage-media" target="_blank" rel="noopener noreferrer">Government/NCSC</a> guidance for the secure sanitisation and disposal of data-bearing devices.</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary><h3>Do you charge extra for certificates?</h3></summary>
+              <div class="faq-answer">
+                <p>No. A certificate and a Data Sanitisation Summary come with every collection at no extra cost. They confirm the storage media has been securely sanitised. If you need an individual certificate for each drive, these are £5 + VAT per drive.</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary><h3>Are your ITAD services compliant with GDPR?</h3></summary>
+              <div class="faq-answer">
+                <p>Yes. Our ITAD processes are designed to support compliance with applicable data protection requirements, including the UK GDPR. We maintain a clear audit trail for data-bearing assets and provide data-erasure certificates to help you demonstrate that your equipment has been securely processed.</p>
+              </div>
+            </details>
+          </div>
+        </section>
 
-        <!-- Retained Top 2 FAQs -->
-        <div class="faq-card">
-          <h3>Where do you collect from?</h3>
-          <p>Anywhere in the UK.</p>
-        </div>
+        <section class="faq-group" id="recycling" aria-labelledby="recycling-title">
+          <div class="faq-group-head"><span class="faq-group-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M21 3v5h-5"/><path d="M3 21v-5h5"/></svg></span><h2 id="recycling-title">Reuse and recycling</h2></div>
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary><h3>What is your recycling rate?</h3></summary>
+              <div class="faq-answer">
+                <p>We put reuse first: working equipment is refurbished and reused wherever possible. Equipment that cannot be reused or refurbished is processed through appropriate recycling channels to maximise recovery and minimise environmental impact.</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary><h3>What is the difference between ITAD and general recycling?</h3></summary>
+              <div class="faq-answer">
+                <p>General recycling focuses primarily on the disposal and recovery of materials. ITAD (IT Asset Disposition) is a comprehensive process that includes secure data erasure, asset tracking, value recovery, reuse, refurbishment, and responsible recycling.</p>
+                <p>Our process provides chain-of-custody records and documentation, helping organisations maintain control and accountability throughout the lifecycle of their IT assets.</p>
+              </div>
+            </details>
+          </div>
+        </section>
 
-        <div class="faq-card">
-          <h3>When are you open?</h3>
-          <p>Monday to Friday, 9am to 5pm. We're closed at weekends and on bank holidays.</p>
-        </div>
-
-        <!-- Replaced New FAQs -->
-        <div class="faq-card">
-          <h3>What industries do you serve?</h3>
-          <p>We support businesses and organisations across a wide range of industries, including healthcare, finance, government, retail, education, and professional services.</p>
-        </div>
-
-        <div class="faq-card">
-          <h3>What is your recycling rate?</h3>
-          <p>We put reuse first: working equipment is refurbished and reused wherever possible. Equipment that cannot be reused or refurbished is processed through appropriate recycling channels to maximise recovery and minimise environmental impact.</p>
-        </div>
-
-        <div class="faq-card">
-          <h3>Do you charge extra for certificates?</h3>
-          <p>No. Our data-erasure certificates are provided at no additional cost with every collection. These certificates confirm that the relevant storage media has been securely sanitised.</p>
-        </div>
-
-        <div class="faq-card">
-          <h3>Are your ITAD services compliant with GDPR?</h3>
-          <p>Yes. Our ITAD processes are designed to support compliance with applicable data protection requirements, including the UK GDPR. We maintain a clear audit trail for data-bearing assets and provide data-erasure certificates to help you demonstrate that your equipment has been securely processed.</p>
-        </div>
-
-        <div class="faq-card">
-          <h3>What types of equipment do you accept?</h3>
-          <p>We securely manage a wide range of IT and electronic equipment, including desktops, laptops, servers, mobile phones, tablets, printers, monitors, networking equipment, storage devices, and more.</p>
-        </div>
-
-        <div class="faq-card">
-          <h3>What is the difference between ITAD and general recycling?</h3>
-          <p>General recycling focuses primarily on the disposal and recovery of materials. ITAD (IT Asset Disposition) is a comprehensive process that includes secure data erasure, asset tracking, value recovery, reuse, refurbishment, and responsible recycling.</p>
-          <p>Our process provides chain-of-custody records and documentation, helping organisations maintain control and accountability throughout the lifecycle of their IT assets.</p>
-        </div>
-
-        <div class="faq-card">
-          <h3>What data-wiping methods and standards do you use?</h3>
-          <p>We use NIST SP 800-88 Rev. 1 and follow British HMG IS5 alongside current UK <a href="https://www.ncsc.gov.uk/guidance/secure-sanitisation-storage-media" target="_blank" rel="noopener noreferrer">Government/NCSC</a> guidance for the secure sanitisation and disposal of data-bearing devices.</p>
+        <div class="faq-contact">
+          <div>
+            <h2>Still got a question?</h2>
+            <p>Tell us what you have and we'll tell you what happens next.</p>
+          </div>
+          <div class="faq-contact-links">
+            <a href="tel:07904010708" class="faq-contact-btn faq-contact-solid"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span>07904010708</span></a>
+            <a href="mailto:contact@savingtech.co.uk" class="faq-contact-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><span>contact@savingtech.co.uk</span></a>
+          </div>
         </div>
       </div>
     </div>

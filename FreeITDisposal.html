@@ -279,6 +279,73 @@
                 padding: 2rem 1rem;
             }
         }
+    
+        /* --- Page improvements --- */
+        .free-head { max-width: 75rem; margin: 0 auto 1.75rem; text-align: center; }
+        .free-head h2 { margin: 0 0 0.4rem; font-size: clamp(1.5rem, 1.69vw + 1.12rem, 2.2rem); font-weight: 800; color: #1F2937; }
+        .free-head p { margin: 0; color: #4B5563; font-size: 1.05rem; }
+
+        .services-grid-11 { grid-template-columns: repeat(3, 1fr); }
+        .grid-card { position: relative; display: flex; flex-direction: column; transition: transform 0.25s ease, box-shadow 0.25s ease; }
+        .grid-card:hover { transform: translateY(-0.25rem); box-shadow: 0 14px 28px rgba(17,24,39,0.1); }
+        .grid-card h2 a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+        .grid-card h2 a:focus-visible { outline: none; }
+        .grid-card:focus-within { outline: 3px solid #2E8B57; outline-offset: 2px; }
+        .grid-card img.icon { align-self: flex-start; width: auto; max-width: 100%; object-fit: contain; }
+        .grid-more { margin-top: auto; padding-top: 0.75rem; color: #287A4C; font-weight: 700; font-size: 0.95rem; }
+
+        .free-costs { padding: 3.5rem 2rem; }
+        .free-grid { max-width: 75rem; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+        .free-col { padding: 1.75rem; border-radius: 0.75rem; background: #FFFFFF; border: 1px solid #E5E7EB; border-top: 0.3rem solid #9CA3AF; box-shadow: 0 6px 18px rgba(17,24,39,0.05); }
+        .free-col-yes { border-top-color: #2E8B57; background: #F3FAF6; border-color: #CFE8DA; }
+        .free-col-head { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem; }
+        .free-col-head h3 { margin: 0; font-size: 1.3rem; font-weight: 800; color: #1F2937; }
+        .free-icon { width: 2.6rem; height: 2.6rem; border-radius: 50%; background: #2E8B57; color: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .free-icon svg { width: 1.3rem; height: 1.3rem; }
+        .free-icon-grey { background: #F3F4F6; color: #4B5563; }
+        .free-col ul { list-style: none; margin: 0; padding: 0; }
+        .free-col li { padding: 0.75rem 0; border-top: 1px solid rgba(17,24,39,0.07); color: #4B5563; font-size: 0.98rem; line-height: 1.5; }
+        .free-col li:first-child { border-top: 0; padding-top: 0; }
+        .free-col-yes li { position: relative; padding-left: 1.9rem; }
+        .free-col-yes li::before { content: ""; position: absolute; left: 0; top: 0.95rem; width: 1.2rem; height: 1.2rem; border-radius: 50%; background: #2E8B57 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FFFFFF' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E") center / 0.7rem no-repeat; }
+        .free-col-yes li:first-child::before { top: 0.2rem; }
+        .free-col-yes li strong { color: #1F2937; }
+        .free-col-yes a { color: #287A4C; }
+        .free-col:not(.free-col-yes) li { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+        .free-col:not(.free-col-yes) li strong { flex-shrink: 0; color: #1F2937; font-weight: 800; text-align: right; }
+
+        .esg-banner { background: #FFFFFF; color: #1F2937; border: 1px solid #E5E7EB; border-left: 0.35rem solid #2E8B57; box-shadow: 0 10px 25px rgba(17,24,39,0.07); }
+        .esg-content h2 { color: #1F2937; }
+        .esg-content p { color: #4B5563; }
+        .esg-leaf { display: inline-flex; width: 2.75rem; height: 2.75rem; margin-bottom: 0.75rem; border-radius: 50%; background: #EAF6EF; color: #287A4C; align-items: center; justify-content: center; }
+        .esg-leaf svg { width: 1.4rem; height: 1.4rem; }
+        .esg-content .btn-primary { display: inline-flex; align-items: center; gap: 0.4rem; text-transform: none; border-radius: 0.5rem; }
+
+        .easy-recycle-container h2 { margin-bottom: 0.35rem; }
+        .easy-sub { margin: 0 0 1.5rem; color: #4B5563; font-size: 1.05rem; }
+        .process-card { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 2.25rem 1.75rem 1.75rem; border: 1px solid #E5E7EB; border-top: 0.3rem solid #2E8B57; border-radius: 0.75rem; background: #FFFFFF; box-shadow: 0 6px 18px rgba(17,24,39,0.05); transition: transform 0.25s ease, box-shadow 0.25s ease; }
+        .process-card:hover { transform: translateY(-0.3rem); box-shadow: 0 14px 30px rgba(17,24,39,0.12); }
+        .process-card.is-featured { border-top-color: var(--lime-accent, #4ADE80); box-shadow: 0 10px 28px rgba(46,139,87,0.18); }
+        .pc-ribbon { position: absolute; top: -0.85rem; left: 50%; transform: translateX(-50%); padding: 0.3rem 0.9rem; border-radius: 999px; background: var(--lime-accent, #4ADE80); color: #084C53; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap; }
+        .process-card img.icon { max-width: 5rem; max-height: 4.25rem; width: auto; height: auto; object-fit: contain; margin: 0 auto 1.25rem; }
+        .process-card p { flex-grow: 1; }
+        .process-card a.pc-btn { display: block; width: 100%; margin-top: 0.75rem; padding: 0.8rem 1rem; border-radius: 0.5rem; border: 2px solid #287A4C; color: #287A4C; font-weight: 700; text-decoration: none; transition: background-color 0.2s ease, color 0.2s ease; }
+        .process-card a.pc-btn:hover { background: #287A4C; color: #FFFFFF; text-decoration: none; }
+        .process-card a.pc-btn-solid { background: #287A4C; color: #FFFFFF; }
+        .process-card a.pc-btn-solid:hover { background: #246B43; border-color: #246B43; }
+        .process-card a.pc-link { margin-top: 0.6rem; font-size: 0.92rem; font-weight: 600; color: #287A4C; }
+
+        @media (max-width: 960px) {
+            .services-grid-11 { grid-template-columns: 1fr 1fr; }
+            .free-grid { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 600px) {
+            .services-grid-11 { grid-template-columns: 1fr; }
+            .free-costs { padding: 2.5rem 1rem; }
+            .free-col { padding: 1.4rem 1.1rem; }
+            .free-col:not(.free-col-yes) li { flex-direction: column; gap: 0.15rem; }
+            .free-col:not(.free-col-yes) li strong { text-align: left; }
+        }
     </style>
 
 
@@ -403,62 +470,107 @@
                 <p class="breadcrumb hero-v2-crumbs"><a href="/">Home</a> &rarr; Free IT Disposal</p>
                 <h1>Free IT disposal for UK businesses</h1>
                 <p class="hero-v2-text">From a handful of laptops to a full office clear-out, SavingTech collects your unwanted IT, deals with the data on it and makes sure it's reused or recycled properly.</p>
-                <p><strong>One booking covers the collection, the data and the paperwork.</strong></p>
-                <div class="hero-v2-actions"><a href="Book.html#form-section" class="hero-v2-btn hero-v2-btn-solid">Book a collection</a></div>
+                <div class="hero-v2-actions"><a href="Book.html#form-section" class="hero-v2-btn hero-v2-btn-solid">Book a collection <span aria-hidden="true">&rarr;</span></a><a href="tel:07904010708" class="hero-v2-btn hero-v2-btn-outline">Call 07904010708</a></div>
                 <p class="hero-note hero-v2-note">Collection is free for 10 or more laptops, PCs or servers, mixed however you like. Most other business IT can be <a href="Assetswecollectrecycle.html">recycled free of charge</a> too.</p>
+                <ul class="hero-v2-badges">
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>One booking: collection, data and paperwork</span></li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg><span>Certificates always provided</span></li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 4h13v11H1z"/><path d="M14 8h4l4 4v3h-8z"/><circle cx="5.5" cy="17.5" r="2"/><circle cx="17.5" cy="17.5" r="2"/></svg><span>Nationwide collection</span></li>
+                </ul>
             </div>
         </section>
 
         <!-- Services Grid -->
         <section id="services" class="services-grid-wrapper">
+            <div class="free-head">
+                <h2>What we recycle</h2>
+                <p>Choose a service to see what we take and how it works.</p>
+            </div>
             <div class="services-grid-11">
 
                 <div class="grid-card">
                     <img src="Icons/Computer.png" alt="Computer" class="icon" width="144" height="144">
                     <h2><a href="Computerrecycling.html">Computer recycling</a></h2>
                     <p>Desktop PCs, Macs and older machines, collected and wiped or destroyed.</p>
+                    <span class="grid-more" aria-hidden="true">Find out more &rarr;</span>
                 </div>
 
                 <div class="grid-card">
                     <img src="Icons/hard-drive.png" alt="Hard Drive" class="icon" width="144" height="144">
                     <h2><a href="Harddrivemediadestruction.html">Hard drive &amp; media destruction</a></h2>
                     <p>Drives that can't be wiped are drilled so the data can't be read. We also handle tapes, USB sticks and memory cards.</p>
+                    <span class="grid-more" aria-hidden="true">Find out more &rarr;</span>
                 </div>
 
                 <div class="grid-card">
                     <img src="Icons/Laptop.png" alt="Laptop" class="icon" width="144" height="144">
                     <h2><a href="Laptoprecycling.html">Laptop recycling</a></h2>
                     <p>Windows laptops, MacBooks and Chromebooks of any make, working or not.</p>
+                    <span class="grid-more" aria-hidden="true">Find out more &rarr;</span>
                 </div>
 
                 <div class="grid-card">
                     <img src="Icons/Mobile.png" alt="Mobile" class="icon" width="144" height="144">
                     <h2><a href="Mobiledevicerecycling.html">Mobile device recycling</a></h2>
                     <p>Company phones, tablets and handheld scanners, with the data removed first.</p>
+                    <span class="grid-more" aria-hidden="true">Find out more &rarr;</span>
                 </div>
 
                 <div class="grid-card">
                     <img src="Icons/Monitor.png" alt="Monitor" class="icon" width="144" height="144" loading="lazy" decoding="async">
                     <h2><a href="Monitorscreenrecycling.html">Monitor &amp; screen recycling</a></h2>
                     <p>Monitors, TVs and digital signage, collected from anywhere in the UK.</p>
+                    <span class="grid-more" aria-hidden="true">Find out more &rarr;</span>
                 </div>
 
                 <div class="grid-card">
                     <img src="Icons/Server.png" alt="Server" class="icon" width="144" height="144" loading="lazy" decoding="async">
                     <h2><a href="ServerRecycling.html">Server recycling</a></h2>
                     <p>Servers, storage arrays and network kit from comms rooms and data centres.</p>
+                    <span class="grid-more" aria-hidden="true">Find out more &rarr;</span>
                 </div>
 
             </div>
         </section>
 
-        <!-- ESG Banner -->
+        <!-- What's free -->
+        <section class="free-costs" aria-labelledby="free-title">
+            <div class="free-head">
+                <h2 id="free-title">What's free, and what isn't</h2>
+                <p>No surprises. Here's what you pay for, if anything.</p>
+            </div>
+            <div class="free-grid">
+                <div class="free-col free-col-yes">
+                    <div class="free-col-head"><span class="free-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></span><h3>Free</h3></div>
+                    <ul>
+                        <li><strong>Collection</strong> once you have 10 or more laptops, PCs or servers, in any mix</li>
+                        <li><strong>Recycling</strong> of most other business IT (<a href="Assetswecollectrecycle.html">see what counts</a>)</li>
+                        <li><strong>A certificate and Data Sanitisation Summary</strong> with every collection</li>
+                        <li><strong>Working screens</strong> up to 30 inches</li>
+                        <li><strong>Saving Post</strong>, our postal option for a few items, with a prepaid label</li>
+                    </ul>
+                </div>
+                <div class="free-col">
+                    <div class="free-col-head"><span class="free-icon free-icon-grey"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.6 2.6 21.4 11.4a2 2 0 0 1 0 2.8l-7.2 7.2a2 2 0 0 1-2.8 0L2.6 12.6A2 2 0 0 1 2 11.2V4a2 2 0 0 1 2-2h7.2a2 2 0 0 1 1.4.6z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></span><h3>Small charges</h3></div>
+                    <ul>
+                        <li><span>Damaged or cracked screens up to 30"</span><strong>£7 each + VAT</strong></li>
+                        <li><span>Screens over 30" and interactive whiteboards</span><strong>£1 per inch + VAT</strong></li>
+                        <li><span>Individual per-drive certificates</span><strong>£5 per drive + VAT</strong></li>
+                        <li><span>A Saving Bin for your office</span><strong>From £165 inc. VAT</strong></li>
+                        <li><span>Collections of fewer than 10 items</span><strong>Priced before you book</strong></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Paperwork banner -->
         <section class="esg-banner-wrapper">
             <div class="esg-banner">
                 <div class="esg-content">
-                    <h2>Hitting your sustainability targets?</h2>
-                    <p>Our reuse-first approach keeps working equipment in use for longer, so less of it is scrapped.</p>
-                    <a href="AboutUs.html" class="btn-primary">FIND OUT HOW</a>
+                    <span class="esg-leaf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg></span>
+                    <h2>Need proof for an audit?</h2>
+                    <p>After every collection we send you a Certificate of Erasure, a Certificate of Destruction and a Data Sanitisation Summary, at no extra cost. Keep them on file in case an auditor or customer ever asks.</p>
+                    <a href="Documentscertificates.html" class="btn-primary">See the paperwork <span aria-hidden="true">&rarr;</span></a>
                 </div>
                 <div class="esg-icon-wrapper">
                     <img src="Images/saving-tech-icon.png" alt="SavingTech logo" class="esg-icon" width="422" height="324" loading="lazy" decoding="async">
@@ -470,6 +582,7 @@
         <section class="easy-recycle-section">
             <div class="easy-recycle-container">
                 <h2>Three ways to get rid of old IT</h2>
+                <p class="easy-sub">Pick whichever suits how much you have.</p>
 
                 <ul class="recycle-checklist">
                     <li>No collection charge once you have 10 or more laptops, PCs or servers between them (<a href="Assetswecollectrecycle.html">see what counts</a>).</li>
@@ -478,27 +591,28 @@
 
                 <div class="process-cards">
 
-                    <div class="process-card">
+                    <div class="process-card is-featured">
+                        <span class="pc-ribbon">Most popular</span>
                         <img src="Icons/collect.jpg" alt="Collection Icon" class="icon" width="361" height="256" loading="lazy" decoding="async">
                         <h3>Book a collection</h3>
                         <p>We send a team to pick up your equipment on a date you choose. You get full paperwork, and there's no charge when you have 10 or more laptops, PCs or servers.</p>
-                        <a href="Book.html#form-section">&rarr; Book a business collection</a>
-                        <a href="Book.html#form-section">&rarr; Book a home collection</a>
+                        <a href="Book.html#form-section" class="pc-btn pc-btn-solid">Book a business collection</a>
+                        <a href="Book.html#form-section" class="pc-link">Or book a home collection &rarr;</a>
                     </div>
 
                     <div class="process-card">
                         <img src="Icons/bin.jpg" alt="Bin Icon" class="icon" width="263" height="256" loading="lazy" decoding="async">
                         <h3>Saving Bin</h3>
                         <p>Keep a lockable Saving Bin at your office and drop old kit in as it comes up. You pay once for the bin, and emptying it is free once it holds 10 or more qualifying devices.</p>
-                        <a href="Book.html#form-section">&rarr; Get a Saving Bin</a>
-                        <a href="Book.html#form-section">&rarr; Ask us to empty my bin</a>
+                        <a href="Book.html#form-section" class="pc-btn">Get a Saving Bin</a>
+                        <a href="Book.html#form-section" class="pc-link">Already have one? Ask us to empty it &rarr;</a>
                     </div>
 
                     <div class="process-card">
                         <img src="Icons/post.png" alt="Post Icon" class="icon" width="241" height="256" loading="lazy" decoding="async">
                         <h3>Saving Post</h3>
                         <p>Only got a few items? Use Saving Post, our free postal option. We email you a prepaid label, you box up the kit, and a courier brings it to us.</p>
-                        <a href="Book.html#form-section">&rarr; Send IT by post</a>
+                        <a href="Book.html#form-section" class="pc-btn">Send IT by post</a>
                     </div>
 
                 </div>

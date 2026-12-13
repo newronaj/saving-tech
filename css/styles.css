@@ -2178,3 +2178,69 @@ body.lightbox-open {
         right: 0.9rem;
     }
 }
+
+
+/* One page background everywhere: the warm cream (#FFF9ED)
+   ========================================================================== */
+
+html body {
+    background-color: #FFF9ED;
+}
+
+/* Full-width sections that used their own white, grey or peach background
+   now let the cream show through, so every page matches. */
+html body .related-reading,
+html body .faq-section,
+html body .content-section,
+html body .booking-callout-section,
+html body .recycling-overview,
+html body .services,
+html body .easy-recycle-section,
+html body .trust-section,
+html body .services-grid-wrapper,
+html body .esg-banner-wrapper,
+html body .bottom-features,
+html body .value-props-section,
+html body .articles-section {
+    background-color: transparent;
+}
+
+/* FAQ answers sit on white cards so they stand out from the cream */
+html body .faq-item {
+    background-color: #FFFFFF;
+    border: 1px solid #EDE6D6;
+}
+
+html body details.faq-item summary::after {
+    background-color: #EAF6EF;
+}
+
+/* White and cream mix: the page is cream, and every other full section
+   (counting from the hero) is a white band that runs edge to edge.
+   Sections with their own strong colour keep it. */
+html body main > :nth-child(odd):not(:first-child):not(.hero-v2):not(.why-section):not(.form-container-section) {
+    background-color: #FFFFFF;
+    box-shadow: 0 0 0 100vmax #FFFFFF;
+    clip-path: inset(0 -100vmax);
+}
+
+/* White bands whose content would otherwise touch the band's edge */
+html body main > .section-container:nth-child(odd),
+html body main > section.container:nth-child(odd):not(:first-child) {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+/* "What we take" panels: a full-width white band behind the green box */
+html body .accept-band {
+    position: relative;
+    margin: 3rem 0;
+    padding: 3rem 0;
+    background-color: #FFFFFF;
+    box-shadow: 0 0 0 100vmax #FFFFFF;
+    clip-path: inset(0 -100vmax);
+}
+
+html body .accept-band > * {
+    margin: 0;
+}

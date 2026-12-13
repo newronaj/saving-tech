@@ -20,7 +20,7 @@
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <meta name="theme-color" content="#2E8B57">
     <link rel="preload" as="image" href="Images/computer-recycling-hero.webp" fetchpriority="high">
-    <link rel="stylesheet" href="css/styles.css?v=20261213h">
+    <link rel="stylesheet" href="css/styles.css?v=20261213m">
 
     <!-- Styles used only on this page -->
     <style>
@@ -309,6 +309,45 @@
                 padding: 1.75rem 1rem;
             }
         }
+    
+        /* --- Page improvements --- */
+        .text-block .section-title { margin-top: 0; }
+        .text-block .pc-lead { font-size: 1.1rem; }
+        .grid-2-col { align-items: center; }
+        .feature-img-box img { border-radius: 0.75rem; }
+
+        .pc-accept { margin: 3rem 0 2rem; padding: 2rem 2.25rem; border-radius: 0.75rem; background: #EAF6EF; border: 1px solid #CFE8DA; }
+        .pc-accept h2 { font-size: clamp(1.4rem, 1.2vw + 1rem, 1.9rem); font-weight: 800; color: var(--dark-grey); margin: 0 0 0.3rem; }
+        .pc-accept > p { color: var(--text-grey); margin: 0 0 1.1rem; }
+        .accept-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.6rem; }
+        .accept-chips li { position: relative; padding: 0.5rem 1rem 0.5rem 2.1rem; border-radius: 999px; background: var(--white); border: 1px solid #CFE8DA; color: var(--dark-grey); font-weight: 600; font-size: 0.95rem; }
+        .accept-chips li::before { content: ""; position: absolute; left: 0.75rem; top: 50%; width: 0.95rem; height: 0.95rem; transform: translateY(-50%); border-radius: 50%; background: var(--primary-green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FFFFFF' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E") center / 0.6rem no-repeat; }
+
+        .pc-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+        .pc-card { padding: 1.5rem; border: 1px solid #E5E7EB; border-top: 0.3rem solid var(--primary-green); border-radius: 0.75rem; background: var(--white); box-shadow: 0 6px 18px rgba(17,24,39,0.05); transition: transform 0.25s ease, box-shadow 0.25s ease; }
+        .pc-card:hover { transform: translateY(-0.25rem); box-shadow: 0 14px 28px rgba(17,24,39,0.1); }
+        .pc-card h3 { font-size: 1.15rem; font-weight: 700; color: var(--dark-grey); margin: 0.75rem 0 0.4rem; }
+        .pc-card p { font-size: 0.98rem; line-height: 1.55; color: var(--text-grey); margin: 0; }
+        .pc-icon { width: 2.75rem; height: 2.75rem; border-radius: 50%; background: #EAF6EF; color: var(--primary-green-text); display: flex; align-items: center; justify-content: center; }
+        .pc-icon svg { width: 1.4rem; height: 1.4rem; }
+
+        details.faq-item { padding: 0; }
+        details.faq-item summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.3rem 1.75rem; }
+        details.faq-item summary::-webkit-details-marker { display: none; }
+        details.faq-item summary h3 { margin: 0; }
+        details.faq-item summary::after { content: "+"; flex-shrink: 0; width: 2rem; height: 2rem; border-radius: 50%; background: var(--white); color: var(--primary-green-text); font-size: 1.4rem; font-weight: 700; line-height: 2rem; text-align: center; transition: transform 0.2s ease; }
+        details.faq-item[open] summary::after { transform: rotate(45deg); }
+        details.faq-item > p { padding: 0 1.75rem 1.4rem; }
+        details.faq-item summary:focus-visible { outline: 3px solid var(--primary-green); outline-offset: 2px; border-radius: 0.5rem; }
+
+        @media (max-width: 900px) {
+            .pc-cards { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 600px) {
+            .pc-accept { padding: 1.5rem 1.25rem; }
+            details.faq-item summary { padding: 1.2rem 1rem; }
+            details.faq-item > p { padding: 0 1rem 1.25rem; }
+        }
     </style>
 
 
@@ -327,20 +366,20 @@
       "name": "Is desktop PC disposal free for our business?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Collections are completely free when you recycle 10 or more major units (desktops, laptops, or servers in any combination)."
+        "text": "Collection is free when you have 10 or more laptops, PCs or servers, in any mix. For fewer items, we'll tell you the price before you book."
       }
     },
     {
       "@type": "Question",
-      "name": "How do you wipe data from our desktop drives?",
+      "name": "How do you remove the data from our PCs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We purge every 3.5\" SATA drive, 2.5\" SSD, and NVMe stick using NIST SP 800-88 Rev. 1 and HMG IS5 sanitisation protocols. Non-responsive or physically damaged drives undergo total physical destruction."
+        "text": "Every hard drive and SSD is wiped to NIST SP 800-88 Rev. 1 and HMG IS5 standards. Drives that are damaged or won't respond are physically destroyed."
       }
     },
     {
       "@type": "Question",
-      "name": "What proof do we receive for GDPR and audit compliance?",
+      "name": "What happens to the computers after the data is removed?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Once the data is gone, we check whether each machine can be used again. Working PCs are refurbished, and the rest are stripped down so their materials can be recycled."
@@ -359,7 +398,7 @@
       "name": "Which desktop form factors do you accept?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We collect all desktop hardware—full towers, Small Form Factor (SFF) workstations, micro PCs, Intel NUCs, All-in-One (AIO) units, and Apple iMacs, regardless of age or working condition."
+        "text": "We collect all desktop hardware: full towers, Small Form Factor (SFF) workstations, micro PCs, Intel NUCs, All-in-One (AIO) units, and Apple iMacs, regardless of age or working condition."
       }
     },
     {
@@ -367,7 +406,7 @@
       "name": "Can we include monitors and desk cabling in the collection?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. You don't need to separate your setup—we collect complete desk environments, including dual monitors, power leads, docking stations, keyboards, and mice alongside the PC towers."
+        "text": "Yes. You don't need to separate your setup. We collect complete desk environments, including dual monitors, power leads, docking stations, keyboards, and mice alongside the PC towers."
       }
     },
     {
@@ -375,7 +414,7 @@
       "name": "What if a PC won't turn on or has a dead power supply?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A non-booting PC still holds intact data. We extract the internal storage drives directly from the chassis and sanitize them using standalone hardware wiping bays or physically destroy them if unreadable."
+        "text": "A PC that won't start still has its data on the drive. We take the drive out and wipe it separately, or destroy it if it can't be read."
       }
     }
   ]
@@ -503,33 +542,61 @@
                 <h1>Computer recycling for businesses</h1>
                 <p class="hero-v2-text">Old desktops taking up space? We'll collect them from anywhere in the UK, remove the data and find each one a sensible next step, whether that's a new home or recycling.</p>
 
-                <div class="hero-v2-actions"><a href="Book.html#form-section" class="hero-v2-btn hero-v2-btn-solid">Book a collection</a></div>
+                <div class="hero-v2-actions"><a href="Book.html#form-section" class="hero-v2-btn hero-v2-btn-solid">Book a collection <span aria-hidden="true">&rarr;</span></a><a href="tel:07904010708" class="hero-v2-btn hero-v2-btn-outline">Call 07904010708</a></div>
 
                 <p class="hero-note hero-v2-note">Collection is free for 10 or more laptops, PCs or servers, mixed however you like. Most other business IT can be <a href="FreeITDisposal.html" class="inline-link">recycled free of charge</a> too.</p>
+                <ul class="hero-v2-badges">
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><span>Wiped to NIST SP 800-88 Rev. 1</span></li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg><span>Certificates always provided</span></li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 4h13v11H1z"/><path d="M14 8h4l4 4v3h-8z"/><circle cx="5.5" cy="17.5" r="2"/><circle cx="17.5" cy="17.5" r="2"/></svg><span>Nationwide collection</span></li>
+                </ul>
             </div>
         </section>
 
         <!-- Main Content Section -->
         <div class="container">
             <section class="content-section">
-                <h2 class="section-title">Secure & Sustainable Computer Disposal </h2>
-
-                <p class="key-takeaways-label">► KEY TAKEAWAYS</p>
-
                 <div class="grid-2-col">
                     <div class="text-block">
-                        <h3>The law says computers can't just be thrown away</h3>
-                        <p>Unwanted desktop computers can contain valuable components and sensitive business data. At SavingTech, we securely collect and process <strong>desktop PCs, tower computers, workstations and all-in-one systems</strong>, helping businesses dispose of their equipment responsibly.</p>
-                        <p>Whether you have a small number of computers or a large-scale clearance, we manage the process from <strong>collection and secure data destruction through to reuse and responsible recycling</strong>.</p>
-                        <h3>Secure Data Destruction</h3>
-                        <p>We follow documented data-erasure procedures aligned with <strong>NIST SP 800-88 Rev. 1</strong> and <strong>UK Government HMG Information Security standards</strong>, helping ensure data is securely removed before equipment is reused or recycled. </p>
-                        <p>Data-erasure certificates and device-level reports are available for your records. </p>
-                        <h3>Environment friendly  </h3>
-                        <p>Under UK WEEE regulations, businesses are required to process retired desktop computers through certified e-waste channels. At <strong>SavingTech</strong>, we handle that for you: working PCs are refurbished and reused, and the rest are taken apart and recycled in the UK. </p>
+                        <h2 class="section-title">Secure, responsible computer disposal</h2>
+                        <p class="pc-lead">Unwanted desktop computers can still hold sensitive business data, and they contain valuable parts and materials. We collect and process <strong>desktop PCs, tower computers, workstations and all-in-one systems</strong> so you can get rid of them properly.</p>
+                        <p>A handful of computers or a whole office clearance, we manage it from <strong>collection and data destruction through to reuse and recycling</strong>.</p>
                     </div>
 
                     <div class="feature-img-box">
                         <img src="Images/computer-disassembly.webp" alt="Inside of a desktop computer, showing the motherboard, cooling fans and cables" width="800" height="600" srcset="Images/computer-disassembly-400.webp 400w, Images/computer-disassembly.webp 800w" sizes="(max-width: 600px) 95vw, (max-width: 1080px) 93vw, (max-width: 1920px) 430px, 23vw">
+                    </div>
+                </div>
+
+                <div class="accept-band"><div class="pc-accept" aria-labelledby="pc-accept-title">
+                    <h2 id="pc-accept-title">Computers we take</h2>
+                    <p>Any age, working or not.</p>
+                    <ul class="accept-chips">
+                        <li>Full towers</li>
+                        <li>Small form factor PCs</li>
+                        <li>Micro PCs &amp; Intel NUCs</li>
+                        <li>Workstations</li>
+                        <li>All-in-ones</li>
+                        <li>Apple iMacs</li>
+                        <li>Monitors, docks, keyboards &amp; mice</li>
+                    </ul>
+                </div></div>
+
+                <div class="pc-cards">
+                    <div class="pc-card">
+                        <div class="pc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/><path d="m9 10 2 2 4-4"/></svg></div>
+                        <h3>Secure data destruction</h3>
+                        <p>We follow documented data-erasure procedures aligned with <strong>NIST SP 800-88 Rev. 1</strong> and <strong>UK Government HMG Information Security standards</strong>, so data is removed before any computer is reused or recycled.</p>
+                    </div>
+                    <div class="pc-card">
+                        <div class="pc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg></div>
+                        <h3>Proof for your records</h3>
+                        <p>You receive data-erasure certificates and device-level reports. See <a href="Documentscertificates.html" class="inline-link">example certificates</a>.</p>
+                    </div>
+                    <div class="pc-card">
+                        <div class="pc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M21 3v5h-5"/><path d="M3 21v-5h5"/></svg></div>
+                        <h3>Reuse first, then recycling</h3>
+                        <p>Under UK WEEE regulations, retired computers must go through proper e-waste channels. We handle that for you: working PCs are refurbished and reused, and the rest are taken apart and recycled in the UK.</p>
                     </div>
                 </div>
             </section>
@@ -625,40 +692,40 @@
                 <h2 class="section-title">Frequently asked questions</h2>
 
                 <div class="faq-list">
-                    <div class="faq-item">
-                        <h3>Is desktop PC disposal free for our business?</h3>
-                        <p>Yes. Collections are completely free when you recycle 10 or more major units (desktops, laptops, or servers in any combination).</p>
-                    </div>
+                    <details class="faq-item" open>
+                        <summary><h3>Is desktop PC disposal free for our business?</h3></summary>
+                        <p>Collection is free when you have 10 or more laptops, PCs or servers, in any mix. For fewer items, we'll tell you the price before you book.</p>
+                    </details>
 
-                    <div class="faq-item">
-                        <h3>How do you wipe data from our desktop drives?</h3>
-                        <p>We purge every 3.5" SATA drive, 2.5" SSD, and NVMe stick using NIST SP 800-88 Rev. 1 and HMG IS5 sanitisation protocols. Non-responsive or physically damaged drives undergo total physical destruction.</p>
-                    </div>
+                    <details class="faq-item">
+                        <summary><h3>How do you remove the data from our PCs?</h3></summary>
+                        <p>Every hard drive and SSD is wiped to NIST SP 800-88 Rev. 1 and HMG IS5 standards. Drives that are damaged or won't respond are physically destroyed.</p>
+                    </details>
 
-                    <div class="faq-item">
-                        <h3>What proof do we receive for GDPR and audit compliance? </h3>
+                    <details class="faq-item">
+                        <summary><h3>What happens to the computers after the data is removed?</h3></summary>
                         <p>Once the data is gone, we check whether each machine can be used again. Working PCs are refurbished, and the rest are stripped down so their materials can be recycled.</p>
-                    </div>
+                    </details>
 
-                    <div class="faq-item">
-                        <h3>Will I get proof of what happened to my computers?</h3>
+                    <details class="faq-item">
+                        <summary><h3>Will I get proof of what happened to my computers?</h3></summary>
                         <p>Yes. You receive a <a href="Documentscertificates.html" class="inline-link">Certificate of Erasure or Destruction</a> and a Data Sanitisation Summary listing every drive by serial number, ready for your records.</p>
-                    </div>
+                    </details>
 
-                    <div class="faq-item">
-                        <h3>Which desktop form factors do you accept?</h3>
-                        <p>We collect all desktop hardware—full towers, Small Form Factor (SFF) workstations, micro PCs, Intel NUCs, All-in-One (AIO) units, and Apple iMacs, regardless of age or working condition.</p>
-                    </div>
+                    <details class="faq-item">
+                        <summary><h3>Which desktop form factors do you accept?</h3></summary>
+                        <p>We collect all desktop hardware: full towers, Small Form Factor (SFF) workstations, micro PCs, Intel NUCs, All-in-One (AIO) units, and Apple iMacs, regardless of age or working condition.</p>
+                    </details>
 
-                    <div class="faq-item">
-                        <h3>Can we include monitors and desk cabling in the collection?</h3>
-                        <p>Yes. You don't need to separate your setup—we collect complete desk environments, including dual monitors, power leads, docking stations, keyboards, and mice alongside the PC towers.</p>
-                    </div>
+                    <details class="faq-item">
+                        <summary><h3>Can we include monitors and desk cabling in the collection?</h3></summary>
+                        <p>Yes. You don't need to separate your setup. We collect complete desk environments, including dual monitors, power leads, docking stations, keyboards, and mice alongside the PC towers.</p>
+                    </details>
 
-                    <div class="faq-item">
-                        <h3>What if a PC won't turn on or has a dead power supply?</h3>
-                        <p>A non-booting PC still holds intact data. We extract the internal storage drives directly from the chassis and sanitize them using standalone hardware wiping bays or physically destroy them if unreadable.</p>
-                    </div>
+                    <details class="faq-item">
+                        <summary><h3>What if a PC won't turn on or has a dead power supply?</h3></summary>
+                        <p>A PC that won't start still has its data on the drive. We take the drive out and wipe it separately, or destroy it if it can't be read.</p>
+                    </details>
                 </div>
             </section>
         </div>
@@ -723,6 +790,6 @@
         <p>&copy; <span id="year">2026</span> SavingTech Ltd, Birmingham. Registered in England and Wales, company number 17621927. IT recycling and data destruction for businesses across the UK.</p>
     </footer>
 
-    <script src="js/main.js?v=20261213h"></script>
+    <script src="js/main.js?v=20261213m"></script>
 </body>
 </html>

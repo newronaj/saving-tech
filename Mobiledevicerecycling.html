@@ -20,7 +20,7 @@
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <meta name="theme-color" content="#2E8B57">
     <link rel="preload" as="image" href="Images/mobile-recycling-hero.webp" fetchpriority="high">
-    <link rel="stylesheet" href="css/styles.css?v=20261213h">
+    <link rel="stylesheet" href="css/styles.css?v=20261213m">
 
     <!-- Styles used only on this page -->
     <style>
@@ -338,6 +338,64 @@
                 padding: 1.75rem 1rem;
             }
         }
+    
+        /* --- Page improvements --- */
+        .split-grid { align-items: center; }
+        .split-grid h2 { margin-top: 0; }
+        .split-grid .mob-lead { font-size: 1.12rem; color: var(--dark-grey); }
+        .image-box img { border-radius: 0.75rem; }
+
+        .mob-accept { margin: 2.5rem 0 1.75rem; padding: 2rem 2.25rem; border-radius: 0.75rem; background: #EAF6EF; border: 1px solid #CFE8DA; }
+        .content-block .mob-accept h2 { font-size: clamp(1.4rem, 1.2vw + 1rem, 1.9rem); margin: 0 0 0.3rem; }
+        .mob-accept > p { color: var(--text-grey); margin: 0 0 1.1rem; }
+        .accept-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.6rem; }
+        .accept-chips li { position: relative; padding: 0.5rem 1rem 0.5rem 2.1rem; border-radius: 999px; background: var(--white); border: 1px solid #CFE8DA; color: var(--dark-grey); font-weight: 600; font-size: 0.95rem; }
+        .accept-chips li::before { content: ""; position: absolute; left: 0.75rem; top: 50%; width: 0.95rem; height: 0.95rem; transform: translateY(-50%); border-radius: 50%; background: var(--primary-green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FFFFFF' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E") center / 0.6rem no-repeat; }
+
+        .mob-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+        .mob-card { padding: 1.5rem; border: 1px solid #E5E7EB; border-top: 0.3rem solid var(--primary-green); border-radius: 0.75rem; background: var(--white); box-shadow: 0 6px 18px rgba(17,24,39,0.05); transition: transform 0.25s ease, box-shadow 0.25s ease; }
+        .mob-card:hover { transform: translateY(-0.25rem); box-shadow: 0 14px 28px rgba(17,24,39,0.1); }
+        .mob-card h3 { font-size: 1.15rem; font-weight: 700; color: var(--dark-grey); margin: 0.75rem 0 0.4rem; }
+        .mob-card p { font-size: 0.98rem; line-height: 1.55; color: var(--text-grey); margin: 0; }
+        .mob-icon, .prep-icon { width: 2.75rem; height: 2.75rem; border-radius: 50%; background: #EAF6EF; color: var(--primary-green-text); display: flex; align-items: center; justify-content: center; }
+        .mob-icon svg, .prep-icon svg { width: 1.4rem; height: 1.4rem; }
+
+        .prep-box { margin: 2.5rem 0 1rem; }
+        .content-block .prep-box h2 { font-size: clamp(1.4rem, 1.2vw + 1rem, 1.9rem); margin: 0 0 1.25rem; }
+        .prep-steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+        .prep-steps li { padding: 1.5rem; border-radius: 0.75rem; background: #F9FAFB; border: 1px dashed #CBD5E1; }
+        .prep-top { display: flex; align-items: center; justify-content: space-between; }
+        .prep-num { width: 2rem; height: 2rem; border-radius: 50%; background: var(--primary-green); color: var(--white); font-weight: 800; display: flex; align-items: center; justify-content: center; }
+        .prep-steps h3 { font-size: 1.1rem; font-weight: 700; color: var(--dark-grey); margin: 0.85rem 0 0.35rem; }
+        .prep-steps p { font-size: 0.98rem; line-height: 1.55; color: var(--text-grey); margin: 0; }
+
+        details.faq-item { padding: 0; }
+        details.faq-item summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.3rem 1.75rem; }
+        details.faq-item summary::-webkit-details-marker { display: none; }
+        details.faq-item summary h3 { margin: 0; }
+        details.faq-item summary::after { content: "+"; flex-shrink: 0; width: 2rem; height: 2rem; border-radius: 50%; background: var(--white); color: var(--primary-green-text); font-size: 1.4rem; font-weight: 700; line-height: 2rem; text-align: center; transition: transform 0.2s ease; }
+        details.faq-item[open] summary::after { transform: rotate(45deg); }
+        details.faq-item > p { padding: 0 1.75rem 1.4rem; }
+        details.faq-item summary:focus-visible { outline: 3px solid var(--primary-green); outline-offset: 2px; border-radius: 0.5rem; }
+
+        @media (max-width: 900px) {
+            .mob-cards, .prep-steps { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 600px) {
+            .mob-accept { padding: 1.5rem 1.25rem; }
+            details.faq-item summary { padding: 1.2rem 1rem; }
+            details.faq-item > p { padding: 0 1rem 1.25rem; }
+        }
+    
+        /* Order: checklist, then cards */
+        .prep-box { margin: 0 0 2.5rem; }
+        .mob-cards { margin-bottom: 1rem; }
+    
+        /* Separate the cards from the checklist above */
+        .prep-box { margin: 0; padding-bottom: 3rem; border-bottom: 1px solid #E5E7EB; }
+        .mob-handle { margin: 3rem 0 1.25rem; }
+        .content-block .mob-handle h2 { font-size: clamp(1.4rem, 1.2vw + 1rem, 1.9rem); margin: 0 0 0.3rem; }
+        .mob-handle p { margin: 0; color: var(--text-grey); }
     </style>
 
 
@@ -356,7 +414,7 @@
       "name": "How much does mobile phone disposal cost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Free collection may be available if you have 10 qualifying items."
+        "text": "Collection is free once you have 10 or more laptops, PCs or servers, and phones and tablets can be added to it. For smaller numbers, we'll tell you the price before you book."
       }
     },
     {
@@ -536,27 +594,25 @@
                 <h1>Phone and tablet recycling for businesses</h1>
                 <p class="hero-v2-text">Company phones, tablets and handheld scanners often hold more data than a laptop. We collect them from anywhere in the UK, remove the data and reuse or recycle them in line with the WEEE Regulations.</p>
 
-                <div class="hero-v2-actions"><a href="Book.html#form-section" class="hero-v2-btn hero-v2-btn-solid">Book a collection</a></div>
+                <div class="hero-v2-actions"><a href="Book.html#form-section" class="hero-v2-btn hero-v2-btn-solid">Book a collection <span aria-hidden="true">&rarr;</span></a><a href="tel:07904010708" class="hero-v2-btn hero-v2-btn-outline">Call 07904010708</a></div>
 
                 <p class="hero-note hero-v2-note">Collection is free for 10 or more laptops, PCs or servers, mixed however you like. Most other business IT can be <a href="FreeITDisposal.html" class="inline-link">recycled free of charge</a> too.</p>
+                <ul class="hero-v2-badges">
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><span>Data removed from every device</span></li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg><span>Certificates always provided</span></li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 4h13v11H1z"/><path d="M14 8h4l4 4v3h-8z"/><circle cx="5.5" cy="17.5" r="2"/><circle cx="17.5" cy="17.5" r="2"/></svg><span>Nationwide collection</span></li>
+                </ul>
             </div>
         </section>
 
         <div class="container">
             <!-- Main Content Grid -->
             <section class="content-block">
-                <h2>When your business upgrades, what happens to the old devices? </h2>
-
                 <div class="split-grid">
                     <div>
-                        <h3 class="intro-subheading">It's in good hands, if it's handheld</h3>
-                        <p>New phones go to your team. Old phones shouldn't end up forgotten in a drawer. </p>
-
-                        <p>SavingTech helps businesses clear out unwanted mobiles, tablets and handheld equipment without the hassle of figuring out what to do with them. </p>
-
-                        <p>Whether you've got 10 phones from an employee upgrade or hundreds of devices from a company-wide refresh, we can take them off your hands. </p>
-
-                        <p>We'll handle the equipment, deal with the data securely and make sure each device is directed towards the most appropriate next step. </p>
+                        <h2>What happens to your old phones and tablets?</h2>
+                        <p class="mob-lead">New phones go to your team. The old ones shouldn't end up forgotten in a drawer, still full of business data.</p>
+                        <p>Whether you've got 10 phones from a staff upgrade or hundreds of devices from a company-wide refresh, we'll take them off your hands, deal with the data securely and send each device to the most sensible next step.</p>
                     </div>
 
                     <div class="image-box">
@@ -564,23 +620,58 @@
                     </div>
                 </div>
 
-                <!-- 3 Simple Steps Checklist Box -->
-                <div class="steps-box">
-                    <h3>Before you hand them over</h3>
+                <div class="accept-band"><div class="mob-accept" aria-labelledby="mob-accept-title">
+                    <h2 id="mob-accept-title">Devices we take</h2>
+                    <p>Small or bulk quantities, working or not.</p>
+                    <ul class="accept-chips">
+                        <li>Smartphones</li>
+                        <li>Tablets</li>
+                        <li>Handheld scanners</li>
+                        <li>Damaged or faulty devices</li>
+                        <li>Locked devices</li>
+                    </ul>
+                </div></div>
 
-                    <div class="step-item">
-                        <div class="check-icon">&#10003;</div>
-                        <p><strong>Save what matters</strong> Move any business files, contacts, photos or other information you still need to a secure location. </p>
+                <div class="prep-box">
+                    <h2>Before you hand them over</h2>
+                    <ol class="prep-steps">
+                        <li>
+                            <div class="prep-top"><span class="prep-num">1</span><span class="prep-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg></span></div>
+                            <h3>Save what matters</h3>
+                            <p>Move any business files, contacts, photos or other information you still need to a secure location.</p>
+                        </li>
+                        <li>
+                            <div class="prep-top"><span class="prep-num">2</span><span class="prep-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.8 13.4 21 11.2a5 5 0 0 0-7.1-7.1l-2.2 2.2"/><path d="m5.2 10.6-2.2 2.2a5 5 0 0 0 7.1 7.1l2.2-2.2"/><path d="m3 3 18 18"/></svg></span></div>
+                            <h3>Disconnect the device</h3>
+                            <p>Remove company and personal accounts, including email, cloud services and business apps. If you don't get round to it, don't worry: we'll remove everything for you.</p>
+                        </li>
+                        <li>
+                            <div class="prep-top"><span class="prep-num">3</span><span class="prep-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H8a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V6z"/><rect x="9" y="11" width="6" height="7" rx="1"/></svg></span></div>
+                            <h3>Remove SIM and memory cards</h3>
+                            <p>Take out SIM cards and removable memory cards before handing over the device. If you leave a SIM card in, we'll securely dispose of it for you.</p>
+                        </li>
+                    </ol>
+                </div>
+
+                <div class="mob-handle">
+                    <h2>How we handle your devices</h2>
+                    <p>Once they're with us, here's what happens.</p>
+                </div>
+                <div class="mob-cards">
+                    <div class="mob-card">
+                        <div class="mob-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+                        <h3>Data removed securely</h3>
+                        <p>We use manufacturer-approved reset and erasure methods. Devices that can't be wiped, such as locked phones, may be physically destroyed.</p>
                     </div>
-
-                    <div class="step-item">
-                        <div class="check-icon">&#10003;</div>
-                        <p><strong>Disconnect the device</strong> Remove company and personal accounts, including email, cloud services and business applications. </p>
+                    <div class="mob-card">
+                        <div class="mob-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M21 3v5h-5"/><path d="M3 21v-5h5"/></svg></div>
+                        <h3>Reuse comes first</h3>
+                        <p>Suitable devices are refurbished and reused. The rest are recycled in line with the WEEE Regulations.</p>
                     </div>
-
-                    <div class="step-item">
-                        <div class="check-icon">&#10003;</div>
-                        <p><strong> Remove your SIM & storage</strong> Take out SIM cards and removable memory cards before handing over the device. </p>
+                    <div class="mob-card">
+                        <div class="mob-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg></div>
+                        <h3>Paperwork for your records</h3>
+                        <p>You receive the <a href="Documentscertificates.html" class="inline-link">documents and certificates</a> you need to show the devices were handled properly.</p>
                     </div>
                 </div>
             </section>
@@ -668,40 +759,40 @@
                 <h2 class="faq-title">Frequently asked questions</h2>
 
                 <div class="faq-list">
-                    <div class="faq-item">
-                        <h3>How much does mobile phone disposal cost?</h3>
-                        <p>Free collection may be available if you have 10 qualifying items.</p>
-                    </div>
+                    <details class="faq-item" open>
+                        <summary><h3>How much does mobile phone disposal cost?</h3></summary>
+                        <p>Collection is free once you have 10 or more laptops, PCs or servers, and phones and tablets can be added to it. For smaller numbers, we'll tell you the price before you book.</p>
+                    </details>
 
-                    <div class="faq-item">
-                        <h3>What happens to my mobile phones once collected?</h3>
+                    <details class="faq-item">
+                        <summary><h3>What happens to my mobile phones once collected?</h3></summary>
                         <p>Devices are assessed for reuse, refurbishment or responsible recycling, with data securely handled throughout the process.</p>
-                    </div>
+                    </details>
 
-                    <div class="faq-item">
-                        <h3>How do you erase data from mobile phones?</h3>
+                    <details class="faq-item">
+                        <summary><h3>How do you erase data from mobile phones?</h3></summary>
                         <p>We use manufacturer-approved reset and erasure methods to remove personal and business data from eligible devices.</p>
-                    </div>
+                    </details>
 
-                    <div class="faq-item">
-                        <h3>Do you accept damaged or faulty mobile phones?</h3>
+                    <details class="faq-item">
+                        <summary><h3>Do you accept damaged or faulty mobile phones?</h3></summary>
                         <p>Yes, we accept working, damaged, faulty and end-of-life mobile phones.</p>
-                    </div>
+                    </details>
 
-                    <div class="faq-item">
-                        <h3>Do you accept bulk quantities of mobile phones?</h3>
+                    <details class="faq-item">
+                        <summary><h3>Do you accept bulk quantities of mobile phones?</h3></summary>
                         <p>Yes, we offer collection and processing for both small and bulk quantities.</p>
-                    </div>
+                    </details>
 
-                    <div class="faq-item">
-                        <h3>Can you process locked mobile phones?</h3>
+                    <details class="faq-item">
+                        <summary><h3>Can you process locked mobile phones?</h3></summary>
                         <p>Yes, although security restrictions may limit data erasure options. Physical destruction may be required.</p>
-                    </div>
+                    </details>
 
-                    <div class="faq-item">
-                        <h3>Do you refurbish and reuse mobile phones?</h3>
+                    <details class="faq-item">
+                        <summary><h3>Do you refurbish and reuse mobile phones?</h3></summary>
                         <p>Yes, suitable devices are prioritised for reuse and refurbishment to reduce electronic waste.</p>
-                    </div>
+                    </details>
                 </div>
             </section>
 
@@ -776,6 +867,6 @@
         <p>&copy; <span id="year">2026</span> SavingTech Ltd, Birmingham. Registered in England and Wales, company number 17621927. IT recycling and data destruction for businesses across the UK.</p>
     </footer>
 
-    <script src="js/main.js?v=20261213h"></script>
+    <script src="js/main.js?v=20261213m"></script>
 </body>
 </html>

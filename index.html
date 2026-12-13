@@ -356,7 +356,6 @@
             display: grid;
             grid-template-columns: repeat(3, 1fr);
             gap: 1.5rem;
-            counter-reset: option;
         }
 
         .process-row-card {
@@ -372,7 +371,6 @@
             border-radius: 0.75rem;
             box-shadow: 0 6px 18px rgba(17, 24, 39, 0.06);
             transition: transform 0.25s ease, box-shadow 0.25s ease;
-            counter-increment: option;
         }
 
         .process-row-card:hover {
@@ -380,21 +378,6 @@
             box-shadow: 0 14px 30px rgba(17, 24, 39, 0.12);
         }
 
-        /* Small "1, 2, 3" badge in the corner */
-        .process-row-card::before {
-            content: counter(option);
-            position: absolute;
-            top: 1rem;
-            left: 1rem;
-            width: 1.75rem;
-            height: 1.75rem;
-            border-radius: 50%;
-            background-color: var(--light-bg);
-            color: var(--primary-green-text);
-            font-size: 0.85rem;
-            font-weight: 800;
-            line-height: 1.75rem;
-        }
 
         .process-row-card .icon-box {
             width: 7.5rem;

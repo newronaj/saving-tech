@@ -20,7 +20,7 @@
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <meta name="theme-color" content="#2E8B57">
     <link rel="preload" as="image" href="Images/hero-split.webp" fetchpriority="high">
-    <link rel="stylesheet" href="css/styles.css?v=20261213m">
+    <link rel="stylesheet" href="css/styles.css?v=20261213n">
 
     <!-- Styles used only on this page -->
     <style>
@@ -52,7 +52,7 @@
         }
 
         .btn-lime:hover {
-            background-color: #C3E239;
+            background-color: #22C55E;
         }
 
         /* --- Hero Section --- */
@@ -251,6 +251,55 @@
                 padding: 2.5rem 1rem;
             }
         }
+    
+        /* --- Page improvements --- */
+        .content-container { max-width: 64rem; }
+        .content-container h2 { margin-top: 0; }
+        .hd-intro { margin-bottom: 2.5rem; }
+        .hd-intro p { color: var(--text-grey); }
+        .hd-intro .hd-lead { font-size: 1.12rem; color: var(--dark-grey); }
+
+        .hd-media { padding: 2rem 2.25rem; border-radius: 0.75rem; background: #EAF6EF; border: 1px solid #CFE8DA; }
+        .hd-media > p { color: var(--text-grey); margin-bottom: 1.25rem; }
+        .hd-media .media-grid { margin: 0; }
+        .hd-media .media-card { background: #FFFFFF; border: 1px solid #CFE8DA; border-radius: 0.75rem; }
+
+        .hd-methods, .hd-prep { margin: 3rem 0; }
+        .hd-compare { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin-top: 1.25rem; }
+        .hd-method { display: flex; flex-direction: column; padding: 1.6rem; border-radius: 0.75rem; background: #FFFFFF; border: 1px solid #E5E7EB; border-top: 0.3rem solid var(--primary-green); box-shadow: 0 6px 18px rgba(17,24,39,0.05); }
+        .hd-method:nth-child(2) { border-top-color: #DC2626; }
+        .hd-method-top, .hd-step-top { display: flex; align-items: center; justify-content: space-between; }
+        .content-container .hd-method h3 { margin: 0.9rem 0 0.4rem; font-size: 1.25rem; }
+        .content-container .hd-method p { font-size: 1rem; color: var(--text-grey); }
+        .content-container .hd-method .hd-cert { display: flex; align-items: center; gap: 0.5rem; margin: auto 0 0; padding-top: 0.9rem; border-top: 1px solid #F0F1F3; color: var(--dark-grey); }
+        .hd-cert svg { width: 1.2rem; height: 1.2rem; color: var(--primary-green-text); flex-shrink: 0; }
+        .hd-icon { width: 2.75rem; height: 2.75rem; border-radius: 50%; background: #EAF6EF; color: var(--primary-green-text); display: flex; align-items: center; justify-content: center; }
+        .hd-icon svg { width: 1.4rem; height: 1.4rem; }
+        .hd-icon-red { background: #FEE2E2; color: #B91C1C; }
+        .hd-tag { padding: 0.25rem 0.75rem; border-radius: 999px; background: #EAF6EF; color: var(--primary-green-text); font-size: 0.8rem; font-weight: 700; }
+        .hd-tag-red { background: #FEE2E2; color: #B91C1C; }
+        .content-container .hd-summary { margin-top: 1rem; color: var(--text-grey); }
+
+        .hd-steps { list-style: none; margin: 1.25rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+        .hd-steps li { padding: 1.5rem; border-radius: 0.75rem; background: #FFFFFF; border: 1px dashed #CBD5E1; }
+        .hd-num { width: 2rem; height: 2rem; border-radius: 50%; background: var(--primary-green); color: #FFFFFF; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+        .content-container .hd-steps h3 { margin: 0.85rem 0 0.35rem; font-size: 1.1rem; }
+        .content-container .hd-steps p { margin: 0; font-size: 0.98rem; color: var(--text-grey); }
+
+        .hd-cost { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0.4rem 1.5rem; margin-bottom: 1rem; padding: 1.5rem 1.75rem; border-radius: 0.75rem; background: #FFFFFF; border: 1px solid #E5E7EB; border-left: 0.3rem solid var(--primary-green); box-shadow: 0 6px 18px rgba(17,24,39,0.05); }
+        .content-container .hd-cost h3 { margin: 0; font-size: 1.15rem; }
+        .content-container .hd-cost p { margin: 0; grid-column: 1; color: var(--text-grey); }
+        .hd-cost-btn { grid-column: 2; grid-row: 1 / span 2; display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.8rem 1.4rem; border-radius: 0.5rem; background: var(--primary-green); color: #FFFFFF; font-weight: 700; text-decoration: none; white-space: nowrap; }
+        .hd-cost-btn:hover { background: var(--primary-green-text); }
+
+        @media (max-width: 900px) {
+            .hd-compare, .hd-steps { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 600px) {
+            .hd-media { padding: 1.5rem 1.25rem; }
+            .hd-cost { grid-template-columns: 1fr; }
+            .hd-cost-btn { grid-column: 1; grid-row: auto; justify-content: center; margin-top: 0.75rem; }
+        }
     </style>
 
 
@@ -385,28 +434,30 @@
                 <h1>Hard drive and media destruction</h1>
                 <p class="hero-v2-text">Old drives keep their data until someone deals with it properly. We wipe them, or drill them when wiping isn't possible, so nothing can be recovered.</p>
 
-                <div class="hero-v2-actions"><a href="Book.html#form-section" class="hero-v2-btn hero-v2-btn-solid">Book a collection</a></div>
+                <div class="hero-v2-actions"><a href="Book.html#form-section" class="hero-v2-btn hero-v2-btn-solid">Book a collection <span aria-hidden="true">&rarr;</span></a><a href="tel:07904010708" class="hero-v2-btn hero-v2-btn-outline">Call 07904010708</a></div>
 
                 <p class="hero-note hero-v2-note">Collection is free for 10 or more laptops, PCs or servers, mixed however you like. Most other business IT can be <a href="FreeITDisposal.html" class="inline-link">recycled free of charge</a> too.</p>
+                <ul class="hero-v2-badges">
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><span>Wiped to NIST SP 800-88 Rev. 1</span></li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg><span>Certificates always provided</span></li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 4h13v11H1z"/><path d="M14 8h4l4 4v3h-8z"/><circle cx="5.5" cy="17.5" r="2"/><circle cx="17.5" cy="17.5" r="2"/></svg><span>Nationwide collection</span></li>
+                </ul>
             </div>
         </section>
 
         <!-- Main Content Article -->
         <article class="content-container">
-
-            <h2>What media can we handle?</h2>
-
-            <div class="key-takeaways">
-                <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-                KEY TAKEAWAYS
+            <div class="hd-intro">
+                <h2>Every kind of drive and storage media</h2>
+                <p class="hd-lead">Stored information stays on retired drives and media unless it is properly wiped or destroyed. We deal with all of it, as a standalone job or as part of a wider IT recycling collection.</p>
+                <p>Our <a href="SecureDataDestruction.html" class="inline-link">secure data destruction page</a> sets out our overall security controls, and our <a href="DataDestructionMethods.html" class="inline-link">data erasure page</a> covers the methods in detail.</p>
             </div>
 
-            <p>Stored information stays on retired drives and media unless it is properly wiped or destroyed. We destroy data on every kind of storage, from hard drives and SSDs to tapes and memory cards, both as standalone items and as part of a broader IT recycling pickup. Our main <a href="SecureDataDestruction.html" class="inline-link">secure data destruction page</a> sets out our overall security controls, while our <a href="DataDestructionMethods.html" class="inline-link">data erasure page</a> covers the specific sanitisation methods we use. Below is everything you need to know about drive and media destruction, covering accepted hardware, our workflow, and the documentation we provide.</p>
-
-            <h3>Which storage devices can you process?</h3>
-            <p>We handle internal drives and SSDs from desktops, laptops, and servers, along with USB flash drives, memory cards, backup tapes, storage arrays, networking kit, phones, tablets, and EPOS hardware. Everything is processed through compliant waste channels under WEEE rules.</p>
-
-            <div class="media-grid">
+            <div class="accept-band">
+                <div class="hd-media">
+                    <h2>Media we handle</h2>
+                    <p>Everything is processed through compliant waste channels under the WEEE Regulations.</p>
+                    <div class="media-grid">
                 <div class="media-card">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"></rect><circle cx="12" cy="14" r="4"></circle><line x1="12" y1="6" x2="12.01" y2="6"></line></svg>
                     <p>Drives taken out of PCs, laptops and servers, both spinning disks and SSDs</p>
@@ -424,21 +475,36 @@
                     <p>Phones, tablets and till systems</p>
                 </div>
             </div>
+                </div>
+            </div>
 
-            <h3>How do you wipe drives without destroying reusable hardware?</h3>
-            <p>Healthy drives are overwritten using erasure methods aligned with <strong>UK HMG Infosec Standard 5</strong> and <strong>NIST SP 800-88 Rev 1</strong>. This clears existing data while keeping working drives intact for reuse or resale, cutting down on replacement manufacturing waste.</p>
+            <section class="hd-methods" aria-labelledby="methods-title">
+                <h2 id="methods-title">Wipe or drill: how we decide</h2>
+                <div class="hd-compare">
+                    <div class="hd-method">
+                        <div class="hd-method-top"><span class="hd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/><path d="m9 10 2 2 4-4"/></svg></span><span class="hd-tag">Healthy drives</span></div>
+                        <h3>We wipe it</h3>
+                        <p>Working drives are overwritten using methods aligned with <strong>UK HMG Infosec Standard 5</strong> and <strong>NIST SP 800-88 Rev. 1</strong>. The data is overwritten so it can't be recovered.</p>
+                        <p class="hd-cert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg><span>You get a <strong>Certificate of Erasure</strong></span></p>
+                    </div>
+                    <div class="hd-method">
+                        <div class="hd-method-top"><span class="hd-icon hd-icon-red"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="m4 4 16 16"/></svg></span><span class="hd-tag hd-tag-red">Faulty or unreadable</span></div>
+                        <h3>We drill it</h3>
+                        <p>If a drive can't be wiped, or is faulty or won't start, we drill through it and its storage parts so the data can't be accessed.</p>
+                        <p class="hd-cert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg><span>You get a <strong>Certificate of Destruction</strong></span></p>
+                    </div>
+                </div>
+                <p class="hd-summary">Either way, you also receive a <a href="Documentscertificates.html" class="inline-link">Data Sanitisation Summary</a> listing each drive.</p>
+            </section>
 
-            <h3>When do you drill a drive instead of wiping it?</h3>
-            <p>We use physical drilling when a drive cannot be software-wiped, is faulty or unbootable, or cannot be reused. Drilling pierces the drive and internal storage components so data cannot be accessed.</p>
-
-            <h3>What should we do before handing over storage media?</h3>
-            <p>List the items being sent&mdash;especially anything holding sensitive or business-critical files&mdash;back up anything you still need to a verified location and check the backup first, and store the media safely until collection.</p>
-
-            <h3>What paperwork do you provide after collection and wiping?</h3>
-            <p>You receive a <strong>Certificate of Erasure</strong> for wiped drives or a <strong>Certificate of Destruction</strong> for drilled drives, plus a Data Sanitisation Summary listing each drive.</p>
-
-            <h3>How do collections and free recycling work?</h3>
-            <p>Collections are free when sending at least 10 laptops, PCs, and servers in any combination, and most waste IT recycling is free. You can arrange a pickup through <a href="Book.html#form-section" class="inline-link">Book a Collection</a>, and any non-wipeable drives are routed through our <a href="FreeITDisposal.html" class="inline-link">responsible recycling service</a>.</p>
+            <section class="hd-prep" aria-labelledby="prep-title">
+                <h2 id="prep-title">Before you hand them over</h2>
+                <ol class="hd-steps">
+                    <li><div class="hd-step-top"><span class="hd-num">1</span><span class="hd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6h11"/><path d="M9 12h11"/><path d="M9 18h11"/><path d="M4 6h.01"/><path d="M4 12h.01"/><path d="M4 18h.01"/></svg></span></div><h3>List what you're sending</h3><p>Especially anything holding sensitive or business-critical files.</p></li>
+                    <li><div class="hd-step-top"><span class="hd-num">2</span><span class="hd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg></span></div><h3>Back up and check</h3><p>Copy anything you still need to a verified location, and check the backup works.</p></li>
+                    <li><div class="hd-step-top"><span class="hd-num">3</span><span class="hd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span></div><h3>Store it safely</h3><p>Keep the media somewhere secure until we collect it.</p></li>
+                </ol>
+            </section>
         </article>
 
         <!-- Ready to book: the ITAD process box (the same on every page, styled in css/styles.css) -->
@@ -584,6 +650,6 @@
         <p>&copy; <span id="year">2026</span> SavingTech Ltd, Birmingham. Registered in England and Wales, company number 17621927. IT recycling and data destruction for businesses across the UK.</p>
     </footer>
 
-    <script src="js/main.js?v=20261213m"></script>
+    <script src="js/main.js?v=20261213n"></script>
 </body>
 </html>

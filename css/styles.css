@@ -1483,3 +1483,166 @@ body.lightbox-open {
 }
 .doc-card .doc-zoom img { width: 100%; margin: 0; }
 .doc-card .doc-zoom.doc-zoom-tall { max-width: 28rem; }
+
+
+/* Announcement bar above the header
+   ========================================================================== */
+
+.promo-bar {
+    background: linear-gradient(90deg, var(--dark-teal), #0A5E66 50%, var(--dark-teal));
+    color: var(--white);
+    border-bottom: 2px solid var(--lime-accent);
+}
+
+.promo-inner {
+    max-width: 75rem;
+    margin: 0 auto;
+    padding: 0.4rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    min-height: 2.6rem;
+}
+
+.promo-message {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin: 0;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+/* The messages take turns, flipping over top to bottom */
+.promo-flip {
+    display: grid;
+    perspective: 400px;
+}
+
+.promo-flip .promo-message {
+    grid-area: 1 / 1;
+    backface-visibility: hidden;
+    transform-origin: 50% 50%;
+    animation: promo-flip 8s ease-in-out infinite both;
+}
+
+.promo-flip .promo-message:nth-child(2) {
+    animation-delay: 4s;
+}
+
+@keyframes promo-flip {
+    0%   { transform: rotateX(90deg);  opacity: 0; }
+    6%   { transform: rotateX(0deg);   opacity: 1; }
+    44%  { transform: rotateX(0deg);   opacity: 1; }
+    50%  { transform: rotateX(-90deg); opacity: 0; }
+    100% { transform: rotateX(-90deg); opacity: 0; }
+}
+
+/* People who turn off motion see the first message, still */
+@media (prefers-reduced-motion: reduce) {
+    .promo-flip .promo-message {
+        animation: none;
+    }
+    .promo-flip .promo-message + .promo-message {
+        display: none;
+    }
+}
+
+.promo-message strong {
+    color: var(--lime-accent);
+    font-weight: 800;
+}
+
+.promo-bar svg {
+    width: 1.3rem;
+    height: 1.3rem;
+    flex-shrink: 0;
+    color: var(--lime-accent);
+}
+
+.promo-actions {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+}
+
+.promo-phone {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    color: var(--white);
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.promo-phone svg {
+    width: 1.05rem;
+    height: 1.05rem;
+}
+
+.promo-phone:hover span {
+    text-decoration: underline;
+}
+
+.promo-book {
+    padding: 0.3rem 0.9rem;
+    border-radius: 999px;
+    background-color: var(--lime-accent);
+    color: var(--dark-teal);
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background-color 0.2s ease;
+}
+
+.promo-book:hover {
+    background-color: var(--white);
+}
+
+.promo-phone:focus-visible,
+.promo-book:focus-visible {
+    outline: 2px solid var(--lime-accent);
+    outline-offset: 3px;
+}
+
+/* Phones: delivery message on the left, a tap-to-call icon on the right */
+@media (max-width: 1080px) {
+    .promo-inner {
+        padding: 0.4rem 1.25rem;
+    }
+    .promo-book {
+        display: none;
+    }
+}
+
+@media (max-width: 600px) {
+    .promo-actions {
+        gap: 0.5rem;
+    }
+    .promo-message {
+        font-size: 0.72rem;
+        letter-spacing: 0.08em;
+    }
+    .promo-phone span {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        white-space: nowrap;
+    }
+    .promo-phone {
+        padding: 0.35rem;
+        border: 1px solid rgba(212, 243, 74, 0.6);
+        border-radius: 50%;
+    }
+}

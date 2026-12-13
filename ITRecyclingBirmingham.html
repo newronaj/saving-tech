@@ -302,6 +302,21 @@
                 padding: 1.8rem 1rem;
             }
         }
+    
+        /* Collapsible FAQs */
+        details.faq-item { padding: 0; }
+        details.faq-item summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.3rem 1.75rem; }
+        details.faq-item summary::-webkit-details-marker { display: none; }
+        details.faq-item summary h3 { margin: 0; }
+        details.faq-item summary::after { content: "+"; flex-shrink: 0; width: 2rem; height: 2rem; border-radius: 50%; background: #EAF6EF; color: var(--primary-green-text); font-size: 1.4rem; font-weight: 700; line-height: 2rem; text-align: center; transition: transform 0.2s ease; }
+        details.faq-item[open] summary::after { transform: rotate(45deg); }
+        details.faq-item > p { padding: 0 1.75rem 1.4rem; }
+        details.faq-item summary:focus-visible { outline: 3px solid var(--primary-green); outline-offset: 2px; border-radius: 0.5rem; }
+        @media (max-width: 600px) {
+            details.faq-item summary { padding: 1.2rem 1rem; }
+            details.faq-item summary h3 { font-size: 1.05rem; }
+            details.faq-item > p { padding: 0 1rem 1.25rem; }
+        }
     </style>
 
 
@@ -599,8 +614,8 @@
                                 <path d="M3 12a9 9 0 0 0 15 6.7l3-3.7"/>
                                 <path d="M21 19v-4h-4"/>
                             </svg>
-                            <h3>Reuse &amp; recycle</h3>
-                            <p>Suitable equipment is refurbished, reused or responsibly recycled.</p>
+                            <h3>Recycled responsibly</h3>
+                            <p>Equipment is recycled in line with the WEEE Regulations.</p>
                         </div>
                     </div>
 
@@ -627,30 +642,30 @@
         <section class="faq-section">
             <div class="faq-container">
                 <h2>Frequently asked questions</h2>
-                <div class="faq-item">
-                    <h3>Do you collect IT equipment in Birmingham?</h3>
+                <details class="faq-item" open>
+                    <summary><h3>Do you collect IT equipment in Birmingham?</h3></summary>
                     <p>Yes. We're based in Birmingham and collect from businesses across the city and the wider West Midlands, as well as the rest of mainland UK.</p>
-                </div>
+                </details>
 
-                <div class="faq-item">
-                    <h3>Is IT recycling free in Birmingham?</h3>
+                <details class="faq-item">
+                    <summary><h3>Is IT recycling free in Birmingham?</h3></summary>
                     <p>Collection is free when your laptops, desktop PCs and servers add up to 10 or more. For smaller amounts we'll tell you the price before you book, or you can send items to us by post.</p>
-                </div>
+                </details>
 
-                <div class="faq-item">
-                    <h3>Do you wipe the data before recycling?</h3>
+                <details class="faq-item">
+                    <summary><h3>Do you wipe the data before recycling?</h3></summary>
                     <p>Yes. Drives are wiped with certified software to NIST SP 800-88 Rev. 1 and HMG IS5, or drilled if they can't be wiped. You get a certificate for every job.</p>
-                </div>
+                </details>
 
-                <div class="faq-item">
-                    <h3>What paperwork do I get?</h3>
+                <details class="faq-item">
+                    <summary><h3>What paperwork do I get?</h3></summary>
                     <p>A Certificate of Erasure or Certificate of Destruction, plus a Data Sanitisation Summary listing each device and drive serial number.</p>
-                </div>
+                </details>
 
-                <div class="faq-item">
-                    <h3>How do I book a collection in Birmingham?</h3>
+                <details class="faq-item">
+                    <summary><h3>How do I book a collection in Birmingham?</h3></summary>
                     <p>Use our <a href="Book.html#form-section" class="inline-link">online booking form</a> or call 07904010708. We're open Monday to Friday, 9am to 5pm.</p>
-                </div>
+                </details>
             </div>
         </section>
     </main>

@@ -303,6 +303,40 @@
                 padding: 2rem 1rem;
             }
         }
+    
+        /* --- Page improvements --- */
+        .dc-flow { display: grid; grid-template-columns: 1fr 1.25fr; gap: 1.5rem; align-items: start; margin: 1rem 0 1.5rem; }
+        .dc-stage { padding: 1.75rem; border-radius: 0.75rem; background: #FFFFFF; border: 1px solid #E5E7EB; box-shadow: 0 6px 18px rgba(17,24,39,0.05); }
+        .dc-before { border-top: 0.3rem solid #9CA3AF; }
+        .dc-after { border-top: 0.3rem solid var(--primary-green); }
+        .dc-label { display: flex; align-items: center; gap: 0.5rem; margin: 0 0 0.4rem; font-size: 0.8rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #6B7280; }
+        .dc-num { width: 1.6rem; height: 1.6rem; border-radius: 50%; background: #1F2937; color: #FFFFFF; display: inline-flex; align-items: center; justify-content: center; font-size: 0.8rem; letter-spacing: 0; }
+        .dc-after .dc-num { background: var(--primary-green); }
+        .dc-stage > h2 { margin: 0 0 1.1rem; font-size: 1.45rem; color: #1F2937; }
+        .dc-doc { display: flex; gap: 0.9rem; align-items: flex-start; padding: 1rem 0; border-top: 1px solid #F0F1F3; }
+        .dc-stage > h2 + .dc-doc { border-top: 0; padding-top: 0; }
+        .dc-doc h3 { margin: 0 0 0.25rem; font-size: 1.05rem; color: #1F2937; }
+        .dc-doc p { margin: 0; font-size: 0.96rem; line-height: 1.55; color: #4B5563; }
+        .dc-icon { width: 2.5rem; height: 2.5rem; border-radius: 50%; background: #EAF6EF; color: var(--primary-green-text); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .dc-icon svg { width: 1.25rem; height: 1.25rem; }
+        .dc-icon-grey { background: #F3F4F6; color: #4B5563; }
+        .dc-ticks { list-style: none; margin: 0.75rem 0 0; padding: 0; }
+        .dc-ticks li { position: relative; padding-left: 1.6rem; margin-bottom: 0.45rem; font-size: 0.95rem; color: #4B5563; }
+        .dc-ticks li::before { content: ""; position: absolute; left: 0; top: 0.2rem; width: 1rem; height: 1rem; border-radius: 50%; background: #6B7280 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FFFFFF' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E") center / 0.6rem no-repeat; }
+        .dc-optional { margin-top: 0.5rem; padding: 1rem; border: 1px dashed #CBD5E1; border-radius: 0.6rem; background: #FAFAFA; }
+        .dc-pill { display: inline-block; margin-left: 0.35rem; padding: 0.15rem 0.6rem; border-radius: 999px; background: #EAF6EF; color: var(--primary-green-text); font-size: 0.75rem; font-weight: 700; vertical-align: middle; }
+        .dc-keep { display: flex; gap: 1rem; align-items: flex-start; margin: 0 0 3rem; padding: 1.4rem 1.75rem; border-radius: 0.75rem; background: #FFFFFF; border: 1px solid #E5E7EB; border-left: 0.3rem solid var(--primary-green); box-shadow: 0 6px 18px rgba(17,24,39,0.05); }
+        .dc-keep h2 { margin: 0 0 0.25rem; font-size: 1.2rem; color: #1F2937; }
+        .dc-keep p { margin: 0; color: #4B5563; }
+
+        @media (max-width: 900px) {
+            .dc-flow { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 600px) {
+            .dc-stage { padding: 1.4rem 1.1rem; }
+            .dc-keep { padding: 1.25rem 1.1rem; }
+            .dc-pill { margin: 0.35rem 0 0; }
+        }
     </style>
 
 
@@ -404,50 +438,69 @@
                 <p class="breadcrumb hero-v2-crumbs"><a href="/">Home</a> &rarr; <a href="/#services">Our Services</a> &rarr; Documents &amp; certificates</p>
                 <h1>Collection documents &amp; certificates</h1>
                 <p class="hero-v2-text">Before we collect, you fill in one document so we know what we're picking up. After collection, we send you certificates proving what happened to your equipment and your data, at no extra cost. Keep them on file in case an auditor or customer ever asks.</p>
-                <div class="hero-v2-actions"><a href="Book.html#form-section" class="hero-v2-btn hero-v2-btn-solid">Book a free collection</a></div>
+                <div class="hero-v2-actions"><a href="Book.html#form-section" class="hero-v2-btn hero-v2-btn-solid">Book a free collection <span aria-hidden="true">&rarr;</span></a><a href="tel:07904010708" class="hero-v2-btn hero-v2-btn-outline">Call 07904010708</a></div>
                 <p class="hero-note hero-v2-note">Collection is free for 10 or more laptops, PCs or servers, mixed however you like. Most other business IT can be <a href="FreeITDisposal.html">recycled free of charge</a> too.</p>
+                <ul class="hero-v2-badges">
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg><span>Certificates at no extra cost</span></li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><span>NIST SP 800-88 &amp; HMG IS5</span></li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="5" rx="1"/><path d="M4 9v9a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9"/><path d="M10 13h4"/></svg><span>Ready for audits</span></li>
+                </ul>
             </div>
         </section>
 
         <!-- Main Content Area -->
         <div class="container">
 
-            <div class="content-block">
-                <h2>Before collection: a document you fill in</h2>
-
-                <div class="doc-item">
-                    <h3>Asset Disposal Request Form</h3>
-                    <p>This is a form, not a certificate. Before your collection, we send you an Asset Disposal Request Form to complete and return. It records your site contact details, a list of the equipment being collected (quantities, descriptions and approximate age) and a few practical checks, such as lift access, whether devices are disconnected, and confirmation that they've been removed from your device management system.</p>
-                </div>
-            </div>
-			
-			<div class="content-block">
-                <h2>After collection: the certificates and records we send you</h2>
-
-                <div class="doc-item">
-                    <h3>Certificate of Erasure</h3>
-                    <p>Confirms software-wiped drives were sanitised to NIST SP 800-88 Rev. 1 and UK HMG Infosec Standard 5.</p>
-                </div>
-
-                <div class="doc-item">
-                    <h3>Certificate of Destruction</h3>
-                    <p>Confirms drives that could not be wiped were physically destroyed (such as by drilling) rather than degaussed.</p>
+            <section class="dc-flow" aria-label="The paperwork, before and after collection">
+                <div class="dc-stage dc-before">
+                    <p class="dc-label"><span class="dc-num">1</span>Before collection</p>
+                    <h2>A form you fill in</h2>
+                    <div class="dc-doc">
+                        <span class="dc-icon dc-icon-grey"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8"/><path d="M8 17h5"/></svg></span>
+                        <div>
+                            <h3>Asset Disposal Request Form</h3>
+                            <p>This is a form, not a certificate. We send it to you before your collection to complete and return.</p>
+                            <ul class="dc-ticks">
+                                <li>Your site contact details</li>
+                                <li>A list of the equipment going: quantities, descriptions and rough age</li>
+                                <li>Practical checks, such as lift access</li>
+                                <li>Confirmation devices are disconnected and removed from your device management system</li>
+                            </ul>
+                        </div>
+                    </div>
                 </div>
 
-                <div class="doc-item">
-                    <h3>Data Sanitisation Summary</h3>
-                    <p>Summarises the data wiping and physical destruction carried out across collected storage devices.</p>
+                <div class="dc-stage dc-after">
+                    <p class="dc-label"><span class="dc-num">2</span>After collection</p>
+                    <h2>The records we send you</h2>
+                    <div class="dc-doc">
+                        <span class="dc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg></span>
+                        <div><h3>Certificate of Erasure</h3><p>Confirms wiped drives were sanitised to NIST SP 800-88 Rev. 1 and UK HMG Infosec Standard 5.</p></div>
+                    </div>
+                    <div class="dc-doc">
+                        <span class="dc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg></span>
+                        <div><h3>Certificate of Destruction</h3><p>Confirms drives that could not be wiped were physically destroyed, such as by drilling.</p></div>
+                    </div>
+                    <div class="dc-doc">
+                        <span class="dc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13"/><path d="M8 12h13"/><path d="M8 18h13"/><path d="M3 6h.01"/><path d="M3 12h.01"/><path d="M3 18h.01"/></svg></span>
+                        <div><h3>Data Sanitisation Summary</h3><p>Summarises the wiping and physical destruction carried out across your storage devices.</p></div>
+                    </div>
+                    <div class="dc-doc dc-optional">
+                        <span class="dc-icon dc-icon-grey"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.6 2.6 21.4 11.4a2 2 0 0 1 0 2.8l-7.2 7.2a2 2 0 0 1-2.8 0L2.6 12.6A2 2 0 0 1 2 11.2V4a2 2 0 0 1 2-2h7.2a2 2 0 0 1 1.4.6z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></span>
+                        <div>
+                            <h3>Per-drive certificate <span class="dc-pill">Optional &middot; &pound;5 + VAT per drive</span></h3>
+                            <p>An Individual Asset-Level Enhanced Data Destruction Certificate: a serial-tracked certificate and detailed sanitisation log for each drive. Ask for it when you book.</p>
+                        </div>
+                    </div>
                 </div>
+            </section>
 
-                <div class="doc-item">
-                    <h3>Optional Individual Asset-Level Enhanced Data Destruction Certificate</h3>
-                    <p>Available for <strong>£5 + VAT per drive</strong>, providing an individual, serial-tracked certificate and detailed per-drive sanitisation log. Request at the time of booking.</p>
+            <div class="dc-keep">
+                <span class="dc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+                <div>
+                    <h2>How long should you keep this paperwork?</h2>
+                    <p>We'd suggest keeping your certificates and summaries for at least three years, or longer if your industry or your customers expect it.</p>
                 </div>
-            </div>
-
-            <div class="content-block">
-                <h2>How long should you keep this paperwork?</h2>
-                <p>We'd suggest keeping your certificates and summaries for at least three years, or longer if your industry or your customers expect it.</p>
             </div>
 
             <h2 class="examples-title">Example document: filled in before collection</h2>
@@ -574,8 +627,8 @@
                             <path d="M3 12a9 9 0 0 0 15 6.7l3-3.7"/>
                             <path d="M21 19v-4h-4"/>
                         </svg>
-                        <h3>Reuse &amp; recycle</h3>
-                        <p>Suitable equipment is refurbished, reused or responsibly recycled.</p>
+                        <h3>Recycled responsibly</h3>
+                        <p>Equipment is recycled in line with the WEEE Regulations.</p>
                     </div>
                 </div>
 

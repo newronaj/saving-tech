@@ -321,7 +321,6 @@
             border: none;
             cursor: pointer;
             width: 100%;
-            text-transform: uppercase;
             text-align: center;
             transition: background-color 0.2s;
             margin-top: 0.5rem;
@@ -655,6 +654,21 @@
                 grid-template-columns: 1fr;
             }
         }
+    
+        /* Collapsible FAQs */
+        details.faq-item { padding: 0; }
+        details.faq-item summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.3rem 1.75rem; }
+        details.faq-item summary::-webkit-details-marker { display: none; }
+        details.faq-item summary h3 { margin: 0; }
+        details.faq-item summary::after { content: "+"; flex-shrink: 0; width: 2rem; height: 2rem; border-radius: 50%; background: #EAF6EF; color: var(--primary-green-text); font-size: 1.4rem; font-weight: 700; line-height: 2rem; text-align: center; transition: transform 0.2s ease; }
+        details.faq-item[open] summary::after { transform: rotate(45deg); }
+        details.faq-item > p { padding: 0 1.75rem 1.4rem; }
+        details.faq-item summary:focus-visible { outline: 3px solid var(--primary-green); outline-offset: 2px; border-radius: 0.5rem; }
+        @media (max-width: 600px) {
+            details.faq-item summary { padding: 1.2rem 1rem; }
+            details.faq-item summary h3 { font-size: 1.08rem; }
+            details.faq-item > p { padding: 0 1rem 1.25rem; }
+        }
     </style>
 
 
@@ -745,7 +759,7 @@
       "name": "What happens to equipment after data destruction?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Equipment is assessed for reuse, refurbishment or responsible recycling, depending on its condition."
+        "text": "Equipment is recycled responsibly in line with the WEEE Regulations."
       }
     },
     {
@@ -901,7 +915,7 @@
         <section class="intro-section">
             <div class="container">
                 <h2>Why data destruction matters</h2>
-                <p>Pressing delete or reformatting a drive only hides your files. With free recovery software, almost anyone can bring them back. Think about what sits on your old machines: payroll, client records, emails, contracts, saved passwords. If a device turns up second-hand with that data still on it, your business is responsible for the breach. Proper data destruction means overwriting or physically destroying the storage so the information is gone for good, and having a certificate that proves it.</p>
+                <p>Pressing delete or reformatting a drive only hides your files. With free recovery software, almost anyone can bring them back. Think about what sits on your old machines: payroll, client records, emails, contracts, saved passwords. If a device turns up somewhere with that data still on it, your business is responsible for the breach. Proper data destruction means overwriting or physically destroying the storage so the information is gone for good, and having a certificate that proves it.</p>
                 <figure class="content-figure">
                     <img src="Images/savingtech-workshop.webp" alt="A SavingTech technician taking apart a server on a workbench, surrounded by shelves of computers" width="1408" height="768" loading="lazy" decoding="async" srcset="Images/savingtech-workshop-400.webp 400w, Images/savingtech-workshop-800.webp 800w, Images/savingtech-workshop.webp 1408w" sizes="(max-width: 1080px) 92vw, 800px">
                 </figure>
@@ -1015,7 +1029,7 @@
                                     <span class="form-note form-note-legal">Our <a href="TermsAndConditions.html" target="_blank" rel="noopener">Terms and Conditions</a> and <a href="PrivacyNotice.html" target="_blank" rel="noopener">Privacy Notice</a>.</span>
                                 </div>
 
-                                <button type="submit" class="btn-submit-green">REQUEST MY COLLECTION</button>
+                                <button type="submit" class="btn-submit-green">Request my collection <span aria-hidden="true">&rarr;</span></button>
                             </form>
                         </div>
                     </div>
@@ -1085,65 +1099,65 @@
             <div class="container">
                 <h2>Frequently asked questions</h2>
 
-                <div class="faq-item">
-                    <h3>What is secure data destruction?</h3>
+                <details class="faq-item" open>
+                    <summary><h3>What is secure data destruction?</h3></summary>
                     <p>Secure data destruction permanently removes information stored on electronic devices, preventing unauthorised access or recovery.</p>
-                </div>
+                </details>
 
-                <div class="faq-item">
-                    <h3>Is deleting files or formatting a hard drive enough?</h3>
+                <details class="faq-item">
+                    <summary><h3>Is deleting files or formatting a hard drive enough?</h3></summary>
                     <p>No. Deleted or formatted data can often be recovered. Secure destruction ensures information cannot be accessed again.</p>
-                </div>
+                </details>
 
-                <div class="faq-item">
-                    <h3>What types of equipment can you collect?</h3>
+                <details class="faq-item">
+                    <summary><h3>What types of equipment can you collect?</h3></summary>
                     <p>We collect laptops, desktops, servers, hard drives, SSDs and other IT equipment containing data.</p>
-                </div>
+                </details>
 
-                <div class="faq-item">
-                    <h3>How do you physically destroy hard drives?</h3>
+                <details class="faq-item">
+                    <summary><h3>How do you physically destroy hard drives?</h3></summary>
                     <p>We physically damage hard drives by drilling into the plates to make them unusable and prevent access to stored information.</p>
-                </div>
+                </details>
 
-                <div class="faq-item">
-                    <h3>Can data be recovered from a physically damaged hard drive?</h3>
+                <details class="faq-item">
+                    <summary><h3>Can data be recovered from a physically damaged hard drive?</h3></summary>
                     <p>It depends on the extent of the damage. Proper physical destruction makes data recovery significantly more difficult or impossible.</p>
-                </div>
+                </details>
 
-                <div class="faq-item">
-                    <h3>Do you provide a Certificate of Destruction?</h3>
+                <details class="faq-item">
+                    <summary><h3>Do you provide a Certificate of Destruction?</h3></summary>
                     <p>Yes. A Certificate of Destruction provides written confirmation that the agreed destruction process has been completed.</p>
-                </div>
+                </details>
 
-                <div class="faq-item">
-                    <h3>Do you destroy data on-site?</h3>
+                <details class="faq-item">
+                    <summary><h3>Do you destroy data on-site?</h3></summary>
                     <p>No. All data destruction takes place at our processing facility after collection.</p>
-                </div>
+                </details>
 
-                <div class="faq-item">
-                    <h3>Is secure data destruction required under GDPR?</h3>
+                <details class="faq-item">
+                    <summary><h3>Is secure data destruction required under GDPR?</h3></summary>
                     <p>Businesses must ensure personal data is securely erased or destroyed when it is no longer required.</p>
-                </div>
+                </details>
 
-                <div class="faq-item">
-                    <h3>Who is responsible for data stored on redundant equipment?</h3>
+                <details class="faq-item">
+                    <summary><h3>Who is responsible for data stored on redundant equipment?</h3></summary>
                     <p>Your organisation remains responsible for protecting personal data until it has been securely destroyed.</p>
-                </div>
+                </details>
 
-                <div class="faq-item">
-                    <h3>What happens to equipment after data destruction?</h3>
-                    <p>Equipment is assessed for reuse, refurbishment or responsible recycling, depending on its condition.</p>
-                </div>
+                <details class="faq-item">
+                    <summary><h3>What happens to equipment after data destruction?</h3></summary>
+                    <p>Equipment is recycled responsibly in line with the WEEE Regulations.</p>
+                </details>
 
-                <div class="faq-item">
-                    <h3>Do you offer UK-wide collections?</h3>
+                <details class="faq-item">
+                    <summary><h3>Do you offer UK-wide collections?</h3></summary>
                     <p>Yes. Contact us to discuss collection arrangements for your location and equipment volume.</p>
-                </div>
+                </details>
 
-                <div class="faq-item">
-                    <h3>What are the risks of improper data destruction?</h3>
+                <details class="faq-item">
+                    <summary><h3>What are the risks of improper data destruction?</h3></summary>
                     <p>Improper destruction can lead to data breaches, financial losses, regulatory action and reputational damage.</p>
-                </div>
+                </details>
 
             </div>
         </section>

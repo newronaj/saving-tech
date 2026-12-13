@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recovering and Disposing of Remote Staff IT | SavingTech</title>
+    <meta name="description" content="How to get company laptops and phones back from leavers and remote workers, and dispose of them securely without losing track of your data.">
+    <link rel="canonical" href="https://savingtech.co.uk/RemoteAndLeaverDevices.html">
+
+    <!-- Share previews (LinkedIn, Teams, WhatsApp, Facebook, X) -->
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="SavingTech">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:title" content="What to Do With Laptops and Phones When Staff Leave or Work Remotely">
+    <meta property="og:description" content="How to get company laptops and phones back from leavers and remote workers, and dispose of them securely without losing track of your data.">
+    <meta property="og:url" content="https://savingtech.co.uk/RemoteAndLeaverDevices.html">
+    <meta property="og:image" content="https://savingtech.co.uk/Images/article-disposal-policy.jpeg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta name="theme-color" content="#2E8B57">
+    <link rel="stylesheet" href="css/styles.css?v=20261213n">
+
+    <!-- Styles used only on this page -->
+    <style>
+        :root {
+            --cream-bg: #fff9ed;
+        }
+
+        body {
+            background-color: var(--cream-bg);
+        }
+
+        /* Lime Button Class */
+        .btn-lime {
+            background-color: var(--lime-accent);
+            color: var(--dark-grey);
+            padding: 0.85rem 1.75rem;
+            border-radius: 0.25rem;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 1.1rem;
+            display: inline-block;
+            border: none;
+            cursor: pointer;
+            text-transform: uppercase;
+            transition: background 0.2s;
+            margin: 1rem 0;
+        }
+
+        .btn-lime:hover {
+            background-color: #22C55E;
+        }
+
+        /* Article Hero Header */
+        .article-hero-container {
+            max-width: 68.75rem;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 2.5rem;
+            align-items: center;
+        }
+
+        .breadcrumbs {
+            font-size: 0.9rem;
+            color: #b2dfdb;
+            margin-bottom: 1.2rem;
+        }
+
+        .breadcrumbs a {
+            color: #b2dfdb;
+            text-decoration: none;
+        }
+
+        .article-hero h1 {
+            font-size: clamp(1.75rem, 1.81vw + 1.343rem, 2.5rem);
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+            color: #ffffff;
+        }
+
+        .article-hero p.subtitle {
+            font-size: 1.1rem;
+            color: #e0f2f1;
+            line-height: 1.5;
+            margin-bottom: 1.5rem;
+        }
+
+        .read-time {
+            font-size: 0.9rem;
+            color: #b2dfdb;
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        .hero-image-wrapper {
+            width: 100%;
+            height: 17.5rem;
+            border-radius: 0.75rem;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+        }
+
+        .hero-image-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Article Main Content Layout */
+        .article-container {
+            max-width: 53.75rem;
+            margin: 0 auto;
+            padding: 3rem 1.5rem;
+        }
+
+        .key-takeaways {
+            background-color: #f1f8e9;
+            border: 1px solid #c8e6c9;
+            border-radius: 0.375rem;
+            padding: 1rem 1.25rem;
+            margin-bottom: 2.5rem;
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: #2e7d32;
+            cursor: pointer;
+        }
+
+        .article-content h2 {
+            font-size: clamp(1.5rem, 0.72vw + 1.337rem, 1.8rem);
+            font-weight: 800;
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--dark-grey);
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 0.4rem;
+        }
+
+        .article-content h3 {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-top: 1.8rem;
+            margin-bottom: 0.75rem;
+            color: var(--dark-grey);
+        }
+
+        .article-content p {
+            margin-bottom: 1.2rem;
+            font-size: 1.05rem;
+            color: var(--text-grey);
+            line-height: 1.7;
+        }
+
+        .table-scroll {
+            overflow-x: auto;
+            margin-bottom: 1.5rem;
+        }
+
+        .flow {
+            font-weight: 600;
+            color: var(--dark-grey);
+        }
+
+        .article-content ol {
+            margin-left: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .article-content ol li {
+            margin-bottom: 0.5rem;
+            font-size: 1.05rem;
+            color: var(--text-grey);
+        }
+
+        .article-content ul {
+            margin-left: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .article-content li {
+            margin-bottom: 0.5rem;
+            font-size: 1.05rem;
+            color: var(--text-grey);
+        }
+
+        /* Policy Requirement Callout Box */
+        .policy-requirement {
+            background-color: #ffffff;
+            border-left: 0.25rem solid var(--primary-green);
+            padding: 1rem 1.25rem;
+            margin: 1.2rem 0 2rem 0;
+            font-style: italic;
+            color: #1f2937;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+            border-radius: 0 0.375rem 0.375rem 0;
+        }
+
+        .policy-requirement strong {
+            font-style: normal;
+            color: var(--primary-green-text);
+        }
+
+        .divider {
+            height: 1px;
+            background-color: #e5e7eb;
+            margin: 3rem 0;
+        }
+
+        /* FAQ Section */
+        .faq-section {
+            margin-top: 3.5rem;
+        }
+
+        .faq-section h2 {
+            font-size: clamp(1.5rem, 1.2vw + 1.229rem, 2rem);
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            border-bottom: none;
+        }
+
+        .faq-card {
+            background-color: #ffffff;
+            border-radius: 0.5rem;
+            padding: 1.5rem;
+            margin-bottom: 1.2rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            border: 1px solid #f3f4f6;
+        }
+
+        .faq-card h3 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            margin-top: 0;
+            margin-bottom: 0.75rem;
+            color: var(--dark-grey);
+        }
+
+        .faq-card p {
+            margin-bottom: 0;
+            font-size: 1rem;
+            color: #4b5563;
+        }
+
+        /* Newsletter Section */
+        .newsletter-box {
+            background-color: var(--dark-teal);
+            color: var(--white);
+            border-radius: 0.5rem;
+            padding: 2.5rem 2rem;
+            margin: 3.5rem 0;
+        }
+
+        .newsletter-box h3 {
+            font-size: 1.6rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+            color: #ffffff;
+        }
+
+        .newsletter-box p {
+            color: #b2dfdb;
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .newsletter-form {
+            display: grid;
+            grid-template-columns: 1fr 1fr auto;
+            gap: 1rem;
+        }
+
+        .newsletter-form input {
+            padding: 0.8rem 1rem;
+            border-radius: 0.25rem;
+            border: none;
+            font-size: 0.95rem;
+            width: 100%;
+        }
+
+        .btn-subscribe {
+            background-color: var(--lime-accent);
+            color: var(--dark-grey);
+            font-weight: 800;
+            padding: 0.8rem 1.5rem;
+            border-radius: 0.25rem;
+            border: none;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: background-color 0.2s;
+        }
+
+        .btn-subscribe:hover {
+            background-color: var(--lime-accent);
+        }
+
+        /* Footer */
+        @media (max-width: 768px) {
+            .article-hero-container {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-image-wrapper {
+                height: 13.75rem;
+            }
+
+            .newsletter-form {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .share-bar {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 4rem;
+            font-size: 0.95rem;
+            color: #4B5563;
+        }
+
+        .share-bar a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 2rem;
+            height: 2rem;
+            background-color: #0077B5;
+            color: var(--white);
+            border-radius: 0.25rem;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Formerly inline styles */
+        .share-bar a[data-share="teams"] {
+            background-color: #5B5FC7;
+        }
+
+        .share-bar a[data-share="whatsapp"] {
+            background-color: #25D366;
+        }
+
+        .share-bar a[data-share="copy"] {
+            background-color: #6B7280;
+        }
+
+        /* Phones */
+        @media (max-width: 600px) {
+            .btn-lime {
+                padding: 0.85rem 1rem;
+            }
+
+            .article-hero-container {
+                gap: 1.5rem;
+            }
+
+            .article-container {
+                padding: 2rem 1.5rem;
+            }
+
+            .newsletter-box {
+                padding: 2.5rem 1rem;
+            }
+        }
+    </style>
+
+
+
+
+
+
+    <!-- page-schema -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://savingtech.co.uk/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Data Destruction",
+      "item": "https://savingtech.co.uk/DataDestruction.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Data Security Articles",
+      "item": "https://savingtech.co.uk/DataSecurityArticles.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "What to do with laptops and phones when staff leave or work remotely",
+      "item": "https://savingtech.co.uk/RemoteAndLeaverDevices.html"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What to do with laptops and phones when staff leave or work remotely",
+  "description": "How to get company laptops and phones back from leavers and remote workers, and dispose of them securely without losing track of your data.",
+  "image": "https://savingtech.co.uk/Images/article-disposal-policy.jpeg",
+  "mainEntityOfPage": "https://savingtech.co.uk/RemoteAndLeaverDevices.html",
+  "datePublished": "2026-12-13",
+  "dateModified": "2026-12-13",
+  "inLanguage": "en-GB",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://savingtech.co.uk/#organization",
+    "name": "SavingTech",
+    "url": "https://savingtech.co.uk/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://savingtech.co.uk/#organization",
+    "name": "SavingTech",
+    "url": "https://savingtech.co.uk/"
+  }
+}
+    </script>
+    <!-- /page-schema -->
+    <link rel="preload" as="image" href="Images/article-disposal-policy.webp" fetchpriority="high">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Site header (identical on every page) -->
+    <div class="promo-bar" role="region" aria-label="Announcement">
+        <div class="promo-inner">
+            <div class="promo-flip">
+                <p class="promo-message"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M1 4h13v11H1z"/><path d="M14 8h4l4 4v3h-8z"/><circle cx="5.5" cy="17.5" r="2"/><circle cx="17.5" cy="17.5" r="2"/></svg><span><strong>Nationwide</strong> collection</span></p>
+                <p class="promo-message"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg><span><strong>Certificates</strong> always provided</span></p>
+            </div>
+            <div class="promo-actions">
+                <a class="promo-phone" href="tel:07904010708" aria-label="Call SavingTech on 07904010708"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span>07904010708</span></a>
+                <a class="promo-phone promo-email" href="mailto:contact@savingtech.co.uk" aria-label="Email SavingTech at contact@savingtech.co.uk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><span>contact@savingtech.co.uk</span></a>
+            </div>
+        </div>
+    </div>
+    <header class="site-header">
+        <div class="nav-container">
+            <a href="/" class="logo">
+                <img src="Images/saving-tech-logo.png" alt="SavingTech" width="200" height="40">
+            </a>
+            <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="site-nav" id="site-nav" aria-label="Main">
+                <div class="nav-item has-menu">
+                    <a href="FreeITDisposal.html" class="nav-link">Free IT Disposal</a>
+                    <div class="nav-menu">
+                        <a href="Computerrecycling.html">Computer recycling</a>
+                        <a href="Laptoprecycling.html">Laptop recycling</a>
+                        <a href="Mobiledevicerecycling.html">Mobile device recycling</a>
+                        <a href="Monitorscreenrecycling.html">Monitor &amp; screen recycling</a>
+                        <a href="ServerRecycling.html">Server recycling</a>
+                    </div>
+                </div>
+                <div class="nav-item has-menu">
+                    <a href="/#services" class="nav-link">Our Services</a>
+                    <div class="nav-menu">
+                        <a href="Assetswecollectrecycle.html">Assets we collect &amp; recycle</a>
+                        <a href="Documentscertificates.html">Documents &amp; certificates</a>
+                        <a href="FAQs.html">FAQs</a>
+                        <a href="ITRecyclingBirmingham.html">IT recycling in Birmingham</a>
+                    </div>
+                </div>
+                <div class="nav-item has-menu">
+                    <a href="DataDestruction.html" class="nav-link">Data Destruction</a>
+                    <div class="nav-menu">
+                        <a href="DataDestructionMethods.html">Secure data erasure</a>
+                        <a href="DataSecurityArticles.html">Data security articles</a>
+                        <a href="Harddrivemediadestruction.html">Hard drive &amp; media destruction</a>
+                        <a href="SecureDataDestruction.html">Secure data destruction</a>
+                    </div>
+                </div>
+                <a href="Book.html#form-section" class="nav-cta">Book a Collection</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Article Hero Header Banner -->
+        <section class="hero-v2 hero-v2-page" style="--hero-image: url('/Images/article-disposal-policy.webp')">
+            <div class="hero-v2-inner">
+                <div class="breadcrumbs hero-v2-crumbs">
+                <a href="/">Home</a> &rsaquo; <a href="DataDestruction.html">Data Destruction</a> &rsaquo; <a href="DataSecurityArticles.html">Data Security Articles</a> &rsaquo; What to do with laptops and phones when staff leave or work remotely
+                </div>
+                <h1>What to do with laptops and phones when staff leave or work remotely</h1>
+                <p class="subtitle hero-v2-text">How to keep track of company devices that never come into the office.</p>
+                <div class="read-time hero-v2-meta">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span>Estimated reading time: 4 minutes</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Article Body -->
+        <div class="article-container">
+
+
+            <article class="article-content">
+                <p>When everyone worked in one office, getting rid of old IT was straightforward. Now laptops and phones are spread across kitchen tables all over the country, and they're easy to lose track of, especially when someone leaves.</p>
+                <p>A forgotten laptop in a drawer is still full of company data. Here's how to keep control of it.</p>
+                <div class="divider"></div>
+                <h2>Keep an up-to-date list of who has what</h2>
+                <p>You can't recover what you don't know about. Keep a simple register of every device you've issued, recording:</p>
+                <ul>
+                    <li>who has it</li>
+                    <li>the make, model and serial number</li>
+                    <li>the date it was issued</li>
+                    <li>whether it holds sensitive data</li>
+                </ul>
+                <p>Update it whenever a device is issued, swapped or returned. A spreadsheet is fine if it's kept up to date.</p>
+                <div class="divider"></div>
+                <h2>Build device returns into your leavers' process</h2>
+                <p>The best time to get a device back is before someone's last day. Add it to your leavers' checklist alongside removing system access and collecting keys and passes.</p>
+                <p>Give the person a clear deadline and an easy way to send it back. If you leave it until after they've gone, it gets much harder.</p>
+                <div class="divider"></div>
+                <h2>Lock it down remotely first</h2>
+                <p>Before a device comes back, use your device management system to:</p>
+                <ul>
+                    <li>remove the person's access to company systems</li>
+                    <li>lock the device, or wipe it remotely if it's lost or not coming back</li>
+                </ul>
+                <p>A remote wipe is a useful first step, but it isn't the same as certified data erasure. The drive should still be properly sanitised when the device is retired, and you'll want paperwork to show it was.</p>
+                <div class="divider"></div>
+                <h2>Make returning it easy</h2>
+                <p>The simpler you make it, the more likely the device comes back. Options include:</p>
+                <ul>
+                    <li>asking staff to bring it in on their last office day</li>
+                    <li>sending them a box and a prepaid label</li>
+                    <li>collecting a batch of devices from one location once enough have built up</li>
+                </ul>
+                <p>For a handful of devices, our Saving Post service sends you a prepaid label, you pack the equipment, and a courier brings it to us.</p>
+                <div class="divider"></div>
+                <h2>Don't let returned devices pile up</h2>
+                <p>Returned laptops often end up in a cupboard &ldquo;just in case&rdquo;. Every month they sit there is another month of risk if the cupboard is ever cleared out carelessly or a device goes missing.</p>
+                <p>Set a regular point, perhaps every quarter, when anything not being reissued goes for secure disposal.</p>
+                <div class="divider"></div>
+                <h2>Keep the paperwork with your records</h2>
+                <p>When the devices are processed, match the certificates you get back against your register. Mark each device as disposed of, with the date and the certificate it appears on. If an auditor, customer or regulator ever asks what happened to a particular laptop, you'll have the answer.</p>
+                <div class="divider"></div>
+                <h2>How we can help</h2>
+                <p>We collect from anywhere in mainland UK and deal with the data on every device, either by wiping it to NIST SP 800-88 Rev. 1 and HMG IS5 or by drilling drives that can't be wiped. You get <a href="Documentscertificates.html" class="inline-link">certificates</a> for every collection.</p>
+                <p>Collection is free for 10 or more laptops, PCs or servers. For smaller numbers, Saving Post is a simple postal option. <a href="Book.html#form-section" class="inline-link">Book a collection</a> or call <a href="tel:07904010708" class="inline-link">07904010708</a>.</p>
+            </article>
+
+            <!-- Newsletter Subscription Box -->
+            <div class="newsletter-box">
+                <h3>Get occasional emails from SavingTech about IT recycling and keeping data safe.</h3>
+                <p>We won't email often, and you can unsubscribe whenever you like. See our <a href="PrivacyNotice.html" class="privacy-link" target="_blank" rel="noopener">Privacy Notice</a>.</p>
+                <form class="newsletter-form" action="https://api.web3forms.com/submit" method="POST">
+                    <!-- Sent by Web3Forms (web3forms.com) to SavingTech by email; see js/main.js -->
+                    <input type="hidden" name="access_key" value="75728efb-e138-49dd-b502-c568396bc09e">
+                    <input type="hidden" name="subject" value="New email list sign-up (savingtech.co.uk)">
+                    <input type="hidden" name="redirect" value="https://savingtech.co.uk/ThankYou.html?form=newsletter">
+                    <input type="hidden" name="sent_from" value="savingtech.co.uk/RemoteAndLeaverDevices.html">
+                    <div class="form-honeypot" aria-hidden="true"><label>Leave this box unticked <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></div>
+                    <div>
+                        <input type="text" placeholder="First name *" required name="first_name" autocomplete="given-name" aria-label="First name">
+                    </div>
+                    <div>
+                        <input type="email" placeholder="Email: *" required name="email" autocomplete="email" aria-label="Email address">
+                    </div>
+                    <button type="submit" class="btn-subscribe">SUBSCRIBE</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Ready to book: the ITAD process box (the same on every page, styled in css/styles.css) -->
+        <section class="book-cta" id="book">
+            <h2 class="book-cta-title">Ready to book?</h2>
+
+            <div class="cta-banner">
+                <h2>Our IT disposal process, step by step</h2>
+                <p class="sub-heading">Getting rid of old business IT, done properly and without the hassle.</p>
+
+                <div class="cta-grid">
+                    <!-- Card 1 -->
+                    <div class="cta-card">
+                        <svg class="cta-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M2 12h20"/>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                        </svg>
+                        <h3>Book</h3>
+                        <p>Fill in the form and choose a collection date. Free for 10 or more laptops, PCs or servers.</p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="cta-card">
+                        <svg class="cta-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M1 3h15v13H1z"/>
+                            <path d="M16 8h4l3 3v5h-7V8z"/>
+                            <circle cx="5.5" cy="18.5" r="2.5"/>
+                            <circle cx="18.5" cy="18.5" r="2.5"/>
+                        </svg>
+                        <h3>Collect</h3>
+                        <p>We collect your IT equipment from your premises and transport every device securely.</p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="cta-card">
+                        <svg class="cta-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                        </svg>
+                        <h3>We handle the data</h3>
+                        <p>All <a href="DataDestructionMethods.html" class="inline-link">data is securely erased.</a> Devices that cannot be securely erased are <a href="SecureDataDestruction.html" class="inline-link">securely destroyed</a> and disposed of responsibly.</p>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="cta-card">
+                        <svg class="cta-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22 4 12 14.01 9 11.01"/>
+                        </svg>
+                        <h3>Certificates provided</h3>
+                        <p>We provide <a href="Documentscertificates.html" class="inline-link">all the certificates and records</a> for your compliance.</p>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="cta-card">
+                        <svg class="cta-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M7 19H3v-4"/>
+                            <path d="M21 12a9 9 0 0 0-15-6.7L3 9"/>
+                            <path d="M3 5v4h4"/>
+                            <path d="M17 5h4v4"/>
+                            <path d="M3 12a9 9 0 0 0 15 6.7l3-3.7"/>
+                            <path d="M21 19v-4h-4"/>
+                        </svg>
+                        <h3>Recycled responsibly</h3>
+                        <p>Equipment is recycled in line with the WEEE Regulations.</p>
+                    </div>
+                </div>
+
+                <p class="cta-footer-text">Tell us what you have and we'll handle the collection, the data and the paperwork:</p>
+
+                <div class="cta-actions">
+                    <a href="Book.html#form-section" class="btn-lime">Book a collection <span aria-hidden="true">&rarr;</span></a>
+                    <a href="tel:07904010708" class="btn-phone">07904010708</a>
+                </div>
+            </div>
+
+            <div class="share-bar">
+                <span>Share this:</span>
+                <a href="#" data-share="linkedin" title="Share on LinkedIn">in</a>
+                <a href="#" data-share="teams" title="Share on Teams">T</a>
+                <a href="#" data-share="whatsapp" title="Share on WhatsApp">WA</a>
+                <a href="#" data-share="copy" role="button" title="Copy Link">&#128279;</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Site footer (identical on every page) -->
+    <footer class="site-footer">
+        <nav class="footer-sitemap" aria-label="Site map">
+            <a href="/" class="sitemap-home"><svg class="sitemap-home-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3 10.5 12 3l9 7.5M5.5 8.5V21h5v-6h3v6h5V8.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Home</a>
+            <ul class="sitemap-branches">
+                <li class="sitemap-branch">
+                    <a href="FreeITDisposal.html" class="sitemap-node">Free IT Disposal</a>
+                    <ul class="sitemap-pages">
+                        <li><a href="Computerrecycling.html">Computer recycling</a></li>
+                        <li><a href="Laptoprecycling.html">Laptop recycling</a></li>
+                        <li><a href="Mobiledevicerecycling.html">Mobile device recycling</a></li>
+                        <li><a href="Monitorscreenrecycling.html">Monitor &amp; screen recycling</a></li>
+                        <li><a href="ServerRecycling.html">Server recycling</a></li>
+                    </ul>
+                </li>
+                <li class="sitemap-branch">
+                    <a href="/#services" class="sitemap-node">Our Services</a>
+                    <ul class="sitemap-pages">
+                        <li><a href="Assetswecollectrecycle.html">Assets we collect &amp; recycle</a></li>
+                        <li><a href="Documentscertificates.html">Documents &amp; certificates</a></li>
+                        <li><a href="FAQs.html">FAQs</a></li>
+                        <li><a href="ITRecyclingBirmingham.html">IT recycling in Birmingham</a></li>
+                    </ul>
+                </li>
+                <li class="sitemap-branch">
+                    <a href="DataDestruction.html" class="sitemap-node">Data Destruction</a>
+                    <ul class="sitemap-pages">
+                        <li><a href="DataDestructionMethods.html">Secure data erasure</a></li>
+                        <li><a href="DataSecurityArticles.html">Data security articles</a></li>
+                        <li><a href="Harddrivemediadestruction.html">Hard drive &amp; media destruction</a></li>
+                        <li><a href="SecureDataDestruction.html">Secure data destruction</a></li>
+                    </ul>
+                </li>
+                <li class="sitemap-branch sitemap-branch-book">
+                    <a href="Book.html#form-section" class="sitemap-node">Book a Collection</a>
+                    <ul class="sitemap-pages">
+                        <li class="sitemap-call">Call us on <a href="tel:07904010708">07904010708</a><br>or Email <a href="mailto:contact@savingtech.co.uk">contact@savingtech.co.uk</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+        <nav class="footer-links" aria-label="Company">
+            <a href="AboutUs.html">About us</a>
+            <a href="PrivacyNotice.html">Privacy Notice</a>
+            <a href="TermsAndConditions.html">Terms and Conditions</a>
+        </nav>
+        <p>&copy; <span id="year">2026</span> SavingTech Ltd, Birmingham. Registered in England and Wales, company number 17621927. IT recycling and data destruction for businesses across the UK.</p>
+    </footer>
+
+    <script src="js/main.js?v=20261213n"></script>
+</body>
+</html>

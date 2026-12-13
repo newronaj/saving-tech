@@ -452,6 +452,22 @@
             text-decoration: underline;
         }
 
+
+        /* Card extras: best-for label, price hint, buttons, most-popular ribbon */
+        .process-row-card { overflow: visible; }
+        .process-row-card.is-featured { border-top-color: var(--lime-accent); box-shadow: 0 10px 28px rgba(46, 139, 87, 0.18); }
+        .card-ribbon { position: absolute; top: -0.85rem; left: 50%; transform: translateX(-50%); padding: 0.3rem 0.9rem; border-radius: 999px; background: var(--lime-accent); color: var(--dark-teal); font-size: 0.72rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap; box-shadow: 0 4px 10px rgba(0,0,0,0.12); }
+        .best-for { display: inline-block; align-self: center; margin-bottom: 0.6rem !important; padding: 0.2rem 0.75rem; border-radius: 999px; background: #EAF6EF; color: var(--primary-green-text) !important; font-size: 0.78rem !important; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
+        .price-hint { margin-top: -0.4rem; color: var(--dark-grey) !important; font-size: 0.95rem !important; }
+        .price-hint strong { color: var(--primary-green-text); font-size: 1.15rem; font-weight: 800; }
+        .process-links { gap: 0.6rem; align-items: center; }
+        .card-btn { display: block; width: 100%; padding: 0.8rem 1rem; border-radius: 0.5rem; font-weight: 700; text-decoration: none; transition: background-color 0.2s ease, color 0.2s ease; }
+        .card-btn-solid { background: var(--primary-green-text); color: var(--white); border: 2px solid var(--primary-green-text); }
+        .card-btn-solid:hover { background: #246B43; border-color: #246B43; }
+        .card-btn-outline { background: transparent; color: var(--primary-green-text); border: 2px solid var(--primary-green-text); }
+        .card-btn-outline:hover { background: var(--primary-green-text); color: var(--white); }
+        .process-vertical-stack { padding-top: 1rem; }
+
         @media (max-width: 960px) {
             .process-vertical-stack {
                 grid-template-columns: 1fr;
@@ -826,51 +842,55 @@
 
                 <div class="process-vertical-stack">
 
-                    <!-- Row 1: Book a collection -->
-                    <div class="process-row-card">
+                    <div class="process-row-card is-featured">
+                        <span class="card-ribbon">Most popular</span>
                         <div class="icon-box">
-                            <img src="Icons/collect.jpg" alt="Collection Icon" class="icon" width="361" height="256" loading="lazy" decoding="async">
+                            <img src="Icons/collect.jpg" alt="" class="icon" width="361" height="256" loading="lazy" decoding="async">
                         </div>
                         <div class="content-box">
+                            <p class="best-for">Best for 10+ items</p>
                             <h3>Book a collection</h3>
-                            <p>We collect unwanted IT from your premises at a time that suits you. It's free for 10 or more laptops, PCs or servers.</p>
+                            <p>We collect unwanted IT from your premises at a time that suits you.</p>
+                            <p class="price-hint"><strong>Free</strong> for 10+ laptops, PCs or servers</p>
                             <div class="process-links">
-                                <a href="Book.html#form-section" class="process-link">→ Arrange a business collection</a>
-                                <a href="Book.html#form-section" class="process-link">→ Arrange a home collection</a>
+                                <a href="Book.html#form-section" class="card-btn card-btn-solid">Arrange a collection</a>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Row 2: Saving Bin -->
                     <div class="process-row-card">
                         <div class="icon-box">
-                            <img src="Icons/bin.jpg" alt="Bin Icon" class="icon" width="263" height="256" loading="lazy" decoding="async">
+                            <img src="Icons/bin.jpg" alt="" class="icon" width="263" height="256" loading="lazy" decoding="async">
                         </div>
                         <div class="content-box">
+                            <p class="best-for">Best for ongoing clear-outs</p>
                             <h3><a href="SavingBin.html">Saving Bin</a></h3>
-                            <p>A bin kept on site for e-waste as it builds up. You pay for the bin, and processing is free once it holds 10 or more qualifying items.</p>
+                            <p>A bin kept on site for e-waste as it builds up. Processing is free once it holds 10 or more qualifying items.</p>
+                            <p class="price-hint">From <strong>£165</strong> inc. VAT</p>
                             <div class="process-links">
-                                <a href="Book.html#form-section" class="process-link">→ Purchase a Saving Bin</a>
-                                <a href="Book.html#form-section" class="process-link">→ Schedule bin clearance</a>
+                                <a href="Book.html#form-section" class="card-btn card-btn-outline">Order a Saving Bin</a>
+                                <a href="Book.html#form-section" class="process-link">Schedule bin clearance</a>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Row 3: Saving Post -->
                     <div class="process-row-card">
                         <div class="icon-box">
-                            <img src="Icons/post.png" alt="Post Icon" class="icon" width="241" height="256" loading="lazy" decoding="async">
+                            <img src="Icons/post.png" alt="" class="icon" width="241" height="256" loading="lazy" decoding="async">
                         </div>
                         <div class="content-box">
+                            <p class="best-for">Best for a few items</p>
                             <h3>Saving Post</h3>
-                            <p>For a few items. We send you a prepaid label, you pack the equipment, and a courier brings it to us.</p>
+                            <p>We send you a label, you pack the equipment, and a courier brings it to us.</p>
+                            <p class="price-hint"><strong>Prepaid</strong> label</p>
                             <div class="process-links">
-                                <a href="Book.html#form-section" class="process-link">→ Mail-in IT recycling</a>
+                                <a href="Book.html#form-section" class="card-btn card-btn-outline">Mail-in IT recycling</a>
                             </div>
                         </div>
                     </div>
 
                 </div>
+            </div>
             </div>
         </section>
     </main>

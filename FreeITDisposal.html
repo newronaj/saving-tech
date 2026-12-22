@@ -19,7 +19,7 @@
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <meta name="theme-color" content="#2E8B57">
-    <link rel="stylesheet" href="css/styles.css?v=20261213n">
+    <link rel="stylesheet" href="css/styles.css?v=20261222a">
 
     <!-- Styles used only on this page -->
     <style>
@@ -46,7 +46,7 @@
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(min(16.25rem, 100%), 1fr));
             gap: 1.5rem;
-            max-width: 75rem;
+            max-width: var(--page-width);
             margin: 0 auto;
         }
 
@@ -101,7 +101,7 @@
         .esg-banner {
             background-color: var(--dark-navy);
             color: var(--white);
-            max-width: 75rem;
+            max-width: var(--page-width);
             margin: 0 auto;
             border-radius: 0.5rem;
             display: flex;
@@ -149,7 +149,7 @@
         }
 
         .easy-recycle-container {
-            max-width: 75rem;
+            max-width: var(--page-width);
             margin: 0 auto;
         }
 
@@ -281,7 +281,7 @@
         }
     
         /* --- Page improvements --- */
-        .free-head { max-width: 75rem; margin: 0 auto 1.75rem; text-align: center; }
+        .free-head { max-width: var(--page-width); margin: 0 auto 1.75rem; text-align: center; }
         .free-head h2 { margin: 0 0 0.4rem; font-size: clamp(1.5rem, 1.69vw + 1.12rem, 2.2rem); font-weight: 800; color: #1F2937; }
         .free-head p { margin: 0; color: #4B5563; font-size: 1.05rem; }
 
@@ -295,7 +295,7 @@
         .grid-more { margin-top: auto; padding-top: 0.75rem; color: #287A4C; font-weight: 700; font-size: 0.95rem; }
 
         .free-costs { padding: 3.5rem 2rem; }
-        .free-grid { max-width: 75rem; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+        .free-grid { max-width: var(--page-width); margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
         .free-col { padding: 1.75rem; border-radius: 0.75rem; background: #FFFFFF; border: 1px solid #E5E7EB; border-top: 0.3rem solid #9CA3AF; box-shadow: 0 6px 18px rgba(17,24,39,0.05); }
         .free-col-yes { border-top-color: #2E8B57; background: #F3FAF6; border-color: #CFE8DA; }
         .free-col-head { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem; }

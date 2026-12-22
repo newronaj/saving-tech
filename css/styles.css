@@ -19,6 +19,10 @@
    ========================================================================== */
 
 :root {
+    /* Page width: one shared content width, so every section lines up with
+       the header. The padded one is for boxes with 2rem side padding. */
+    --page-width: 65rem;
+    --page-width-padded: 69rem;
     --primary-green: #2E8B57;
     --primary-green-hover: #246B43;
     --primary-green-text: #287A4C;  /* green for text and for buttons with white text (WCAG AA) */
@@ -150,7 +154,7 @@ h4 {
 }
 
 .site-header .nav-container {
-    max-width: 75rem;
+    max-width: var(--page-width-padded);
     margin: 0 auto;
     padding: 0.5rem 2rem;
     display: flex;
@@ -355,7 +359,7 @@ a.inline-link:hover {
 .page-hero-card {
     width: 100%;
     max-width: 40.625rem;
-    margin-left: max(0rem, calc((100vw - 75rem) / 2));
+    margin-left: max(0rem, calc((100vw - var(--page-width)) / 2));
     padding: 3rem;
     background-color: var(--white);
     border-radius: 0.5rem;
@@ -512,7 +516,7 @@ a.inline-link:hover {
 }
 
 .legal-page {
-    max-width: 75rem;
+    max-width: var(--page-width-padded);
     margin: 0 auto;
     padding: 4rem 2rem 5rem;
 }
@@ -697,7 +701,7 @@ a.privacy-link:hover {
     --lime-accent: #4ADE80;
     --dark-grey: #1F2937;
     --white: #FFFFFF;
-    max-width: 75rem;
+    max-width: var(--page-width-padded);
     margin: 0 auto;
     padding: 3rem 2rem;
     color: var(--dark-grey);
@@ -900,7 +904,7 @@ a.privacy-link:hover {
     display: flex;
     flex-direction: column;
     align-items: center;
-    max-width: 75rem;
+    max-width: var(--page-width);
     margin: 0 auto 1.75rem;
     padding: 1.5rem 0 2.75rem;
     border-bottom: 1px solid rgba(255, 255, 255, 0.12);
@@ -1292,7 +1296,7 @@ a.privacy-link:hover {
 }
 
 .related-reading-inner {
-    max-width: 60rem;
+    max-width: var(--page-width);
     margin: 0 auto;
 }
 
@@ -1495,7 +1499,7 @@ body.lightbox-open {
 }
 
 .promo-inner {
-    max-width: 75rem;
+    max-width: var(--page-width-padded);
     margin: 0 auto;
     padding: 0.4rem 2rem;
     display: flex;
@@ -1706,10 +1710,11 @@ body.lightbox-open {
 }
 .hero-v2-inner {
     width: 100%;
-    max-width: 75rem;
+    max-width: var(--page-width);
     margin: 0 auto;
 }
 .hero-v2-inner > * { max-width: 40rem; }
+.hero-v2-inner > .hero-v2-badges { max-width: 46rem; }
 .hero-v2-eyebrow {
     display: inline-block;
     margin-bottom: 1.25rem;
@@ -2243,4 +2248,12 @@ html body .accept-band {
 
 html body .accept-band > * {
     margin: 0;
+}
+
+/* Keep the footer company line within the page width */
+.site-footer > p {
+    max-width: var(--page-width);
+    margin-left: auto;
+    margin-right: auto;
+    text-wrap: balance;
 }

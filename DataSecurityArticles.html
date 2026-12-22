@@ -19,7 +19,7 @@
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <meta name="theme-color" content="#2E8B57">
-    <link rel="stylesheet" href="css/styles.css?v=20261213n">
+    <link rel="stylesheet" href="css/styles.css?v=20261222a">
 
     <!-- Styles used only on this page -->
     <style>
@@ -81,7 +81,7 @@
         }
 
         .articles-container {
-            max-width: 62.5rem;
+            max-width: var(--page-width);
             margin: 0 auto;
             display: flex;
             flex-direction: column;
@@ -125,7 +125,7 @@
 
         /* "3 articles found" / "No articles found" under the search */
         .search-status {
-            max-width: 62.5rem;
+            max-width: var(--page-width);
             margin: 0 auto 1.5rem;
             color: var(--dark-grey);
             font-weight: 600;
